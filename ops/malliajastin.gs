@@ -143,3 +143,10 @@ function gh_(method, path, token, body, accept) {
   if (body) { opt.contentType = 'application/json'; opt.payload = JSON.stringify(body); }
   return UrlFetchApp.fetch('https://api.github.com' + path, opt);
 }
+
+/** Käsin ajettava testi: käynnistää jalkapallomallin pregame-ajon heti. */
+function testi() {
+  var r = gh_('post', '/repos/' + OWNER + '/jalkapallo-malli/actions/workflows/pregame.yml/dispatches', token_(),
+              {ref: 'main'});
+  console.log('jalkapallo-malli/pregame.yml → ' + r.getResponseCode() + (r.getResponseCode() === 204 ? ' (ok)' : ' ' + r.getContentText()));
+}
