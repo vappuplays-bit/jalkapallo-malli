@@ -11,9 +11,12 @@ CLV-seuranta. Kaikki on ilmaista ja pyörii GitHub Actionsissa samalla tavalla k
      (avaus ja sulku: Pinnacle kesään 2025 asti, sen jälkeen Betfair Exchange ja markkinan keskiarvo). Kaudesta
      2026-27 alkaen mukana myös xG.
    - **Unibet (Kambi):** julkinen JSON-syöte. Ottelukohtaisesti 1X2, maalit, kulmat (yhteensä, joukkue, tasoitus),
-     SOT ja laukaukset (ottelu, joukkue) sekä pelaajien laukaus- ja SOT-linjat.
+     SOT ja laukaukset (ottelu, joukkue) sekä pelaajien laukaus- ja SOT-linjat. Samat kertoimet näkyvät Pafilla
+     (Kambin `paf`-syöte, markkina FI).
    - **ESPN (julkinen JSON):** pelaajien ottelutilastot (minuutit, laukaukset, SOT) ja kokoonpanot kaikkiin
-     kohdesarjoihin. Tulevan ottelun kokoonpano ilmestyy noin tunti ennen alkua.
+     kohdesarjoihin. Tulevan ottelun kokoonpano ilmestyy noin tunti ennen alkua. ESPN:n joukkuetilastot ovat
+     samat kuin football-datan (tarkistettu 60 joukkue-ottelusta: SOT ja laukaukset 100 %, kulmat 98 %) ja
+     samat kuin Kambin ratkaisussa käyttämä Opta-data.
 2. **Voimasuhde:** kertoimista (1X2 + maalit yli/alle 2,5) lasketaan kummankin joukkueen markkinan hinnoittelema
    maaliodotus (Dixon–Coles-korjattu Poisson). Kulmamallin löydös oli, että joukkuekulmien ennustettavuus tulee
    lähes kokonaan voimasuhteesta, joten tämä on kaikkien tilastomallien tärkein syöte.
@@ -53,6 +56,11 @@ Rehellisesti:
 - Ilmaisessa datassa ei ole historiallisia kulma-, SOT- tai pelaajakertoimia, joten etua kirjaa vastaan ei voi
   todistaa backtestillä. Totuus selviää CLV:stä ja linjaliiketestistä. Pelaa oikealla rahalla vasta, kun
   keskimääräinen CLV on usean sadan vedon otoksella positiivinen.
+- Kambin (Unibet, Paf) marginaalit 29.11.2026: 1X2 3–7 %, maalit 6–8 %, kulmat yhteensä ja joukkuekohtaiset noin 9 %,
+  eniten kulmia 14–18 %, kulmatasoitus (1X2) noin 17 %. SOT-, laukaus- ja pelaajalinjoista tarjotaan vain yli-puoli,
+  ja niiden hinnoista laskettu odotus on keskimäärin noin 6 % mallia korkeampi (yli-puolen "varjostus"). Siksi
+  arvovetoja tulee Kambilta harvoin. Raportin "Reilut kertoimet" -taulukko kertoo alimman pelattavan kertoimen,
+  jolla saman vedon voi lyödä muualta.
 - Mahdollinen etu syntyy, jos kirjan kulma- tai SOT-linja on ristiriidassa sen omien pää­markkinoiden kanssa,
   jos sivumarkkina ei päivity päämarkkinan liikkeen tai kokoonpanouutisen jälkeen, tai jos pelaajalinja ei
   huomioi poissaoloja.
