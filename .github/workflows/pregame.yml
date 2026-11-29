@@ -1,0 +1,38 @@
+name: pregame
+
+# Ennen ottelua: kertoimet seuraavalle 4 tunnille, ESPN-kokoonpanot, ennusteet (myös pelaajavedot, kun kokoonpano
+# on vahvistettu), arvovetojen kirjaus, sulkukertoimet ja CLV, Telegram. Kokoonpanot julkaistaan noin tunti ennen
+# alkua, joten ajot ovat viikonloppuisin tunnin välein ja arkisin iltaotteluiden kohdalla (ajat UTC).
+on:
+  schedule:
+    - cron: "50 10-19 * * 6,0"
+    - cron: "55 17 * * 1-5"
+    - cron: "5 19 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  pregame:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: bash ops/fetch_data.sh
+      - run: python scripts/run.py --odds --hours 4 --lineups --predict --log-bets --closing --telegram
+      - if: always()
+        run: bash ops/publish_data.sh pregame

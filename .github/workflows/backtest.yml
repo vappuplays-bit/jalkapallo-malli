@@ -1,0 +1,35 @@
+name: backtest
+
+# Walk-forward-testi koko historialla (joukkuemallit) ja pelaajamallille ESPN-datalla.
+# Tulokset data-haaran reports/backtest-hakemistoon.
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: "team, players tai all"
+        default: "all"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: bash ops/fetch_data.sh
+      - run: python scripts/backtest.py --what "${{ github.event.inputs.what }}"
+      - if: always()
+        run: bash ops/publish_data.sh backtest

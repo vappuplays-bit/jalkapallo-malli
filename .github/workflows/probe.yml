@@ -1,0 +1,43 @@
+name: probe
+
+# Luotain: hakee näytteet datalähteistä ja tallentaa ne probe-haaraan.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/probe.py"
+      - "ops/probe.txt"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probe
+  cancel-in-progress: true
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests numpy pandas scipy pyarrow
+      - run: python scripts/probe.py
+        env:
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+      - name: Publish probe results
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          cd probe
+          git init -q
+          git config user.name "jalkapallo-malli-bot"
+          git config user.email "jalkapallo-malli-bot@users.noreply.github.com"
+          git checkout -q -b probe
+          git add -A
+          git commit -q -m "probe $(date -u +%FT%TZ)"
+          git push -q -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" probe
