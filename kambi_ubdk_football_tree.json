@@ -1,0 +1,1540 @@
+[
+ {
+  "name": "UEFA Nations League",
+  "termKey": "uefa_nations_league",
+  "eventCount": 9,
+  "groups": []
+ },
+ {
+  "name": "Champions League",
+  "termKey": "champions_league",
+  "eventCount": 62,
+  "groups": []
+ },
+ {
+  "name": "Europa League",
+  "termKey": "europa_league",
+  "eventCount": 22,
+  "groups": []
+ },
+ {
+  "name": "Conference League",
+  "termKey": "conference_league",
+  "eventCount": 42,
+  "groups": []
+ },
+ {
+  "name": "Denmark",
+  "termKey": "denmark",
+  "eventCount": 26,
+  "groups": [
+   {
+    "name": "Superligaen",
+    "termKey": "superligaen",
+    "eventCount": 15
+   },
+   {
+    "name": "1st Division",
+    "termKey": "1st_division",
+    "eventCount": 8
+   },
+   {
+    "name": "DBU Pokalen",
+    "termKey": "dbu_pokalen",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "England",
+  "termKey": "england",
+  "eventCount": 287,
+  "groups": [
+   {
+    "name": "EFL Cup",
+    "termKey": "efl_cup",
+    "eventCount": 5
+   },
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 86
+   },
+   {
+    "name": "FA Cup",
+    "termKey": "fa_cup",
+    "eventCount": 1
+   },
+   {
+    "name": "The Championship",
+    "termKey": "the_championship",
+    "eventCount": 65
+   },
+   {
+    "name": "League One",
+    "termKey": "league_one",
+    "eventCount": 56
+   },
+   {
+    "name": "League Two",
+    "termKey": "league_two",
+    "eventCount": 54
+   },
+   {
+    "name": "National League (W)",
+    "termKey": "national_league__w_",
+    "eventCount": 4
+   },
+   {
+    "name": "National League North",
+    "termKey": "national_league_north",
+    "eventCount": 3
+   },
+   {
+    "name": "Northern League Premier Division",
+    "termKey": "northern_league_premier_division",
+    "eventCount": 1
+   },
+   {
+    "name": "Premier League 2 U21 (Division 1)",
+    "termKey": "premier_league_2_u21__division_1_",
+    "eventCount": 2
+   },
+   {
+    "name": "Professional Development League",
+    "termKey": "professional_development_league",
+    "eventCount": 4
+   },
+   {
+    "name": "Southern League Premier Division Central",
+    "termKey": "southern_league_premier_division_central",
+    "eventCount": 1
+   },
+   {
+    "name": "Women’s Super League",
+    "termKey": "womens_super_league",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Spain",
+  "termKey": "spain",
+  "eventCount": 169,
+  "groups": [
+   {
+    "name": "La Liga",
+    "termKey": "la_liga",
+    "eventCount": 46
+   },
+   {
+    "name": "Copa del Rey",
+    "termKey": "copa_del_rey",
+    "eventCount": 1
+   },
+   {
+    "name": "La Liga 2",
+    "termKey": "la_liga_2",
+    "eventCount": 42
+   },
+   {
+    "name": "Primera RFEF 1",
+    "termKey": "primera_rfef_1",
+    "eventCount": 2
+   },
+   {
+    "name": "Primera RFEF 2",
+    "termKey": "primera_rfef_2",
+    "eventCount": 3
+   },
+   {
+    "name": "Segunda RFEF 2",
+    "termKey": "segunda_rfef_2",
+    "eventCount": 2
+   },
+   {
+    "name": "Segunda RFEF 3",
+    "termKey": "segunda_rfef_3",
+    "eventCount": null
+   },
+   {
+    "name": "Segunda RFEF 4",
+    "termKey": "segunda_rfef_4",
+    "eventCount": 5
+   },
+   {
+    "name": "Segunda RFEF 5",
+    "termKey": "segunda_rfef_5",
+    "eventCount": 1
+   },
+   {
+    "name": "Tercera RFEF 1",
+    "termKey": "tercera_rfef_1",
+    "eventCount": 4
+   },
+   {
+    "name": "Tercera RFEF 10",
+    "termKey": "tercera_rfef_10",
+    "eventCount": 4
+   },
+   {
+    "name": "Tercera RFEF 11",
+    "termKey": "tercera_rfef_11",
+    "eventCount": 2
+   },
+   {
+    "name": "Tercera RFEF 12",
+    "termKey": "tercera_rfef_12",
+    "eventCount": 1
+   },
+   {
+    "name": "Tercera RFEF 13",
+    "termKey": "tercera_rfef_13",
+    "eventCount": 5
+   },
+   {
+    "name": "Tercera RFEF 14",
+    "termKey": "tercera_rfef_14",
+    "eventCount": 2
+   },
+   {
+    "name": "Tercera RFEF 15",
+    "termKey": "tercera_rfef_15",
+    "eventCount": 1
+   },
+   {
+    "name": "Tercera RFEF 16",
+    "termKey": "tercera_rfef_16",
+    "eventCount": 1
+   },
+   {
+    "name": "Tercera RFEF 17",
+    "termKey": "tercera_rfef_17",
+    "eventCount": 2
+   },
+   {
+    "name": "Tercera RFEF 18",
+    "termKey": "tercera_rfef_18",
+    "eventCount": 2
+   },
+   {
+    "name": "Tercera RFEF 2",
+    "termKey": "tercera_rfef_2",
+    "eventCount": 4
+   },
+   {
+    "name": "Tercera RFEF 3",
+    "termKey": "tercera_rfef_3",
+    "eventCount": 4
+   },
+   {
+    "name": "Tercera RFEF 4",
+    "termKey": "tercera_rfef_4",
+    "eventCount": 2
+   },
+   {
+    "name": "Tercera RFEF 5",
+    "termKey": "tercera_rfef_5",
+    "eventCount": 3
+   },
+   {
+    "name": "Tercera RFEF 6",
+    "termKey": "tercera_rfef_6",
+    "eventCount": 4
+   },
+   {
+    "name": "Tercera RFEF 7",
+    "termKey": "tercera_rfef_7",
+    "eventCount": 3
+   },
+   {
+    "name": "Tercera RFEF 8",
+    "termKey": "tercera_rfef_8",
+    "eventCount": 4
+   },
+   {
+    "name": "Tercera RFEF 9",
+    "termKey": "tercera_rfef_9",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "Germany",
+  "termKey": "germany",
+  "eventCount": 108,
+  "groups": [
+   {
+    "name": "Bundesliga",
+    "termKey": "bundesliga",
+    "eventCount": 35
+   },
+   {
+    "name": "2. Bundesliga",
+    "termKey": "2__bundesliga",
+    "eventCount": 31
+   },
+   {
+    "name": "DFB Pokal",
+    "termKey": "dfb_pokal",
+    "eventCount": 9
+   },
+   {
+    "name": "3. Liga",
+    "termKey": "3__liga",
+    "eventCount": 33
+   }
+  ]
+ },
+ {
+  "name": "France",
+  "termKey": "france",
+  "eventCount": 54,
+  "groups": [
+   {
+    "name": "Ligue 1",
+    "termKey": "ligue_1",
+    "eventCount": 26
+   },
+   {
+    "name": "Coupe de France",
+    "termKey": "coupe_de_france",
+    "eventCount": 4
+   },
+   {
+    "name": "Ligue 2",
+    "termKey": "ligue_2",
+    "eventCount": 19
+   },
+   {
+    "name": "Ligue 3",
+    "termKey": "ligue_3",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Italy",
+  "termKey": "italy",
+  "eventCount": 157,
+  "groups": [
+   {
+    "name": "Serie A",
+    "termKey": "serie_a",
+    "eventCount": 40
+   },
+   {
+    "name": "Serie B",
+    "termKey": "serie_b",
+    "eventCount": 56
+   },
+   {
+    "name": "Coppa Italia",
+    "termKey": "coppa_italia",
+    "eventCount": 6
+   },
+   {
+    "name": "Serie C Girone A",
+    "termKey": "serie_c_girone_a",
+    "eventCount": 5
+   },
+   {
+    "name": "Serie C Girone B",
+    "termKey": "serie_c_girone_b",
+    "eventCount": 7
+   },
+   {
+    "name": "Serie C Girone C",
+    "termKey": "serie_c_girone_c",
+    "eventCount": 5
+   },
+   {
+    "name": "Serie D Girone A",
+    "termKey": "serie_d_girone_a",
+    "eventCount": 3
+   },
+   {
+    "name": "Serie D Girone B",
+    "termKey": "serie_d_girone_b",
+    "eventCount": 7
+   },
+   {
+    "name": "Serie D Girone C",
+    "termKey": "serie_d_girone_c",
+    "eventCount": 1
+   },
+   {
+    "name": "Serie D Girone D",
+    "termKey": "serie_d_girone_d",
+    "eventCount": 2
+   },
+   {
+    "name": "Serie D Girone E",
+    "termKey": "serie_d_girone_e",
+    "eventCount": 6
+   },
+   {
+    "name": "Serie D Girone F",
+    "termKey": "serie_d_girone_f",
+    "eventCount": 5
+   },
+   {
+    "name": "Serie D Girone G",
+    "termKey": "serie_d_girone_g",
+    "eventCount": 3
+   },
+   {
+    "name": "Serie D Girone H",
+    "termKey": "serie_d_girone_h",
+    "eventCount": 2
+   },
+   {
+    "name": "Serie D Girone I",
+    "termKey": "serie_d_girone_i",
+    "eventCount": 6
+   }
+  ]
+ },
+ {
+  "name": "|Esports Football|",
+  "termKey": "esports_football",
+  "eventCount": 1033,
+  "groups": [
+   {
+    "name": "Cyber Live Arena (2x4 min)",
+    "termKey": "cyber_live_arena__2x4_min_",
+    "eventCount": 354
+   },
+   {
+    "name": "Esports Battle (2x4min)",
+    "termKey": "esports_battle__2x4min_",
+    "eventCount": 478
+   },
+   {
+    "name": "eSports Battle (2x6min)",
+    "termKey": "esports_battle__2x6min_",
+    "eventCount": 84
+   },
+   {
+    "name": "eSports Battle World Cup (2x4 min)",
+    "termKey": "esports_battle_world_cup__2x4_min_",
+    "eventCount": 117
+   }
+  ]
+ },
+ {
+  "name": "USA",
+  "termKey": "usa",
+  "eventCount": 10,
+  "groups": [
+   {
+    "name": "MLS",
+    "termKey": "mls",
+    "eventCount": 10
+   }
+  ]
+ },
+ {
+  "name": "Australia",
+  "termKey": "australia",
+  "eventCount": 35,
+  "groups": [
+   {
+    "name": "A-League",
+    "termKey": "a-league",
+    "eventCount": 22
+   }
+  ]
+ },
+ {
+  "name": "Saudi Arabia",
+  "termKey": "saudi_arabia",
+  "eventCount": 40,
+  "groups": [
+   {
+    "name": "Professional League",
+    "termKey": "professional_league",
+    "eventCount": 30
+   },
+   {
+    "name": "Division 1",
+    "termKey": "division_1",
+    "eventCount": 4
+   },
+   {
+    "name": "Division 2",
+    "termKey": "division_2",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Andorra",
+  "termKey": "andorra",
+  "eventCount": 2,
+  "groups": [
+   {
+    "name": "Primera Division",
+    "termKey": "primera_division",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Argentina",
+  "termKey": "argentina",
+  "eventCount": 11,
+  "groups": [
+   {
+    "name": "Copa Argentina",
+    "termKey": "copa_argentina",
+    "eventCount": 2
+   },
+   {
+    "name": "Liga Profesional Argentina",
+    "termKey": "liga_profesional_argentina",
+    "eventCount": 3
+   },
+   {
+    "name": "Primera B Metropolitana",
+    "termKey": "primera_b_metropolitana",
+    "eventCount": 2
+   },
+   {
+    "name": "Primera C",
+    "termKey": "primera_c",
+    "eventCount": 2
+   },
+   {
+    "name": "Torneo Federal A",
+    "termKey": "torneo_federal_a",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Armenia",
+  "termKey": "armenia",
+  "eventCount": 3,
+  "groups": [
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "Austria",
+  "termKey": "austria",
+  "eventCount": 16,
+  "groups": [
+   {
+    "name": "Bundesliga",
+    "termKey": "bundesliga",
+    "eventCount": 16
+   },
+   {
+    "name": "Second League",
+    "termKey": "second_league",
+    "eventCount": null
+   }
+  ]
+ },
+ {
+  "name": "Azerbaijan",
+  "termKey": "azerbaijan",
+  "eventCount": 1,
+  "groups": [
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Bahrain",
+  "termKey": "bahrain",
+  "eventCount": 8,
+  "groups": [
+   {
+    "name": "Division 2",
+    "termKey": "division_2",
+    "eventCount": 6
+   },
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Belgium",
+  "termKey": "belgium",
+  "eventCount": 68,
+  "groups": [
+   {
+    "name": "Beker van Belgie",
+    "termKey": "beker_van_belgie",
+    "eventCount": 1
+   },
+   {
+    "name": "Challenger Pro League",
+    "termKey": "challenger_pro_league",
+    "eventCount": 24
+   },
+   {
+    "name": "Jupiler Pro League",
+    "termKey": "jupiler_pro_league",
+    "eventCount": 35
+   }
+  ]
+ },
+ {
+  "name": "Bolivia",
+  "termKey": "bolivia",
+  "eventCount": 8,
+  "groups": [
+   {
+    "name": "Liga Profesional Bolivia",
+    "termKey": "liga_profesional_bolivia",
+    "eventCount": 8
+   }
+  ]
+ },
+ {
+  "name": "Bosnia & Herzegovina",
+  "termKey": "bosnia___herzegovina",
+  "eventCount": 6,
+  "groups": [
+   {
+    "name": "Premijer Liga",
+    "termKey": "premijer_liga",
+    "eventCount": 6
+   }
+  ]
+ },
+ {
+  "name": "Brazil",
+  "termKey": "brazil",
+  "eventCount": 41,
+  "groups": [
+   {
+    "name": "Brasileirao Serie A",
+    "termKey": "brasileirao_serie_a",
+    "eventCount": 30
+   },
+   {
+    "name": "Copa do Brasil",
+    "termKey": "copa_do_brasil",
+    "eventCount": 2
+   },
+   {
+    "name": "Pernambucano",
+    "termKey": "pernambucano",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Bulgaria",
+  "termKey": "bulgaria",
+  "eventCount": 18,
+  "groups": [
+   {
+    "name": "PFL 1",
+    "termKey": "pfl_1",
+    "eventCount": 13
+   },
+   {
+    "name": "PFL 2",
+    "termKey": "pfl_2",
+    "eventCount": 5
+   }
+  ]
+ },
+ {
+  "name": "CAF Champions League",
+  "termKey": "caf_champions_league",
+  "eventCount": 3,
+  "groups": []
+ },
+ {
+  "name": "CAF Confederations Cup",
+  "termKey": "caf_confederations_cup",
+  "eventCount": 4,
+  "groups": []
+ },
+ {
+  "name": "Cameroon",
+  "termKey": "cameroon",
+  "eventCount": 5,
+  "groups": [
+   {
+    "name": "Elite One",
+    "termKey": "elite_one",
+    "eventCount": 5
+   }
+  ]
+ },
+ {
+  "name": "Chile",
+  "termKey": "chile",
+  "eventCount": 15,
+  "groups": [
+   {
+    "name": "Primera Chile",
+    "termKey": "primera_chile",
+    "eventCount": 15
+   }
+  ]
+ },
+ {
+  "name": "Chinese Taipei",
+  "termKey": "chinese_taipei",
+  "eventCount": 1,
+  "groups": [
+   {
+    "name": "Taiwan Football Premier League",
+    "termKey": "taiwan_football_premier_league",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Colombia",
+  "termKey": "colombia",
+  "eventCount": 11,
+  "groups": [
+   {
+    "name": "Liga Dimayor",
+    "termKey": "liga_betplay_dimayor",
+    "eventCount": 11
+   }
+  ]
+ },
+ {
+  "name": "Costa Rica",
+  "termKey": "costa_rica",
+  "eventCount": 2,
+  "groups": [
+   {
+    "name": "Liga de Ascenso",
+    "termKey": "liga_de_ascenso",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Croatia",
+  "termKey": "croatia",
+  "eventCount": 5,
+  "groups": [
+   {
+    "name": "1. HNL League",
+    "termKey": "1__hnl_league",
+    "eventCount": 5
+   }
+  ]
+ },
+ {
+  "name": "Cyprus",
+  "termKey": "cyprus",
+  "eventCount": 2,
+  "groups": [
+   {
+    "name": "1st Division",
+    "termKey": "1st_division",
+    "eventCount": 1
+   },
+   {
+    "name": "2nd Division",
+    "termKey": "2nd_division",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Czech Republic",
+  "termKey": "czech_republic",
+  "eventCount": 27,
+  "groups": [
+   {
+    "name": "First League",
+    "termKey": "first_league",
+    "eventCount": 24
+   },
+   {
+    "name": "National Football League",
+    "termKey": "national_football_league",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "Ecuador",
+  "termKey": "ecuador",
+  "eventCount": 13,
+  "groups": [
+   {
+    "name": "Liga Pro",
+    "termKey": "liga_pro",
+    "eventCount": 12
+   }
+  ]
+ },
+ {
+  "name": "Egypt",
+  "termKey": "egypt",
+  "eventCount": 6,
+  "groups": [
+   {
+    "name": "2nd Division",
+    "termKey": "2nd_division",
+    "eventCount": 6
+   }
+  ]
+ },
+ {
+  "name": "Ethiopia",
+  "termKey": "ethiopia",
+  "eventCount": 3,
+  "groups": [
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "Euro 2028",
+  "termKey": "euro_2028",
+  "eventCount": 1,
+  "groups": []
+ },
+ {
+  "name": "Georgia",
+  "termKey": "georgia",
+  "eventCount": 1,
+  "groups": [
+   {
+    "name": "Erovnuli Liga",
+    "termKey": "erovnuli_liga",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Greece",
+  "termKey": "greece",
+  "eventCount": 37,
+  "groups": [
+   {
+    "name": "Super League",
+    "termKey": "super_league",
+    "eventCount": 27
+   },
+   {
+    "name": "Super League 2",
+    "termKey": "super_league_2",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "Guatemala",
+  "termKey": "guatemala",
+  "eventCount": 1,
+  "groups": [
+   {
+    "name": "Primera Division de Ascenso",
+    "termKey": "primera_division_de_ascenso",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Hong Kong",
+  "termKey": "hong_kong",
+  "eventCount": null,
+  "groups": [
+   {
+    "name": "1st Division",
+    "termKey": "1st_division",
+    "eventCount": null
+   },
+   {
+    "name": "2nd Division",
+    "termKey": "2nd_division",
+    "eventCount": null
+   }
+  ]
+ },
+ {
+  "name": "Hungary",
+  "termKey": "hungary",
+  "eventCount": 26,
+  "groups": [
+   {
+    "name": "NB 1",
+    "termKey": "nb_1",
+    "eventCount": 22
+   },
+   {
+    "name": "NB 2",
+    "termKey": "nb_2",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "India",
+  "termKey": "india",
+  "eventCount": 5,
+  "groups": [
+   {
+    "name": "I-League",
+    "termKey": "i-league",
+    "eventCount": 1
+   },
+   {
+    "name": "Super League",
+    "termKey": "super_league",
+    "eventCount": 4
+   }
+  ]
+ },
+ {
+  "name": "Indonesia",
+  "termKey": "indonesia",
+  "eventCount": 3,
+  "groups": [
+   {
+    "name": "Liga 1",
+    "termKey": "liga_1",
+    "eventCount": 2
+   },
+   {
+    "name": "Liga 2",
+    "termKey": "liga_2",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "International Friendly Matches (W)",
+  "termKey": "international_friendly_matches__w_",
+  "eventCount": 2,
+  "groups": []
+ },
+ {
+  "name": "Jamaica",
+  "termKey": "jamaica",
+  "eventCount": 6,
+  "groups": [
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 6
+   }
+  ]
+ },
+ {
+  "name": "Japan",
+  "termKey": "japan",
+  "eventCount": 32,
+  "groups": [
+   {
+    "name": "J1-League",
+    "termKey": "j1-league",
+    "eventCount": 32
+   }
+  ]
+ },
+ {
+  "name": "Jordan",
+  "termKey": "jordan",
+  "eventCount": 2,
+  "groups": [
+   {
+    "name": "FA Shield",
+    "termKey": "fa_shield",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Kuwait",
+  "termKey": "kuwait",
+  "eventCount": 4,
+  "groups": [
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 4
+   }
+  ]
+ },
+ {
+  "name": "Luxembourg",
+  "termKey": "luxembourg",
+  "eventCount": 6,
+  "groups": [
+   {
+    "name": "National Division",
+    "termKey": "national_division",
+    "eventCount": 6
+   }
+  ]
+ },
+ {
+  "name": "Malaysia",
+  "termKey": "malaysia",
+  "eventCount": 1,
+  "groups": [
+   {
+    "name": "Super League",
+    "termKey": "super_league",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Mali",
+  "termKey": "mali",
+  "eventCount": 1,
+  "groups": [
+   {
+    "name": "Première Division",
+    "termKey": "premiere_division",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Malta",
+  "termKey": "malta",
+  "eventCount": 2,
+  "groups": [
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Mexico",
+  "termKey": "mexico",
+  "eventCount": 12,
+  "groups": [
+   {
+    "name": "Liga MX",
+    "termKey": "liga_mx",
+    "eventCount": 3
+   },
+   {
+    "name": "Liga MX U21",
+    "termKey": "liga_mx_u21",
+    "eventCount": 2
+   },
+   {
+    "name": "Tercera Division",
+    "termKey": "tercera_division",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Morocco",
+  "termKey": "morocco",
+  "eventCount": 4,
+  "groups": [
+   {
+    "name": "Botola",
+    "termKey": "botola",
+    "eventCount": 2
+   },
+   {
+    "name": "Botola 2",
+    "termKey": "botola_2",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Myanmar",
+  "termKey": "myanmar",
+  "eventCount": null,
+  "groups": [
+   {
+    "name": "National League",
+    "termKey": "national_league",
+    "eventCount": null
+   }
+  ]
+ },
+ {
+  "name": "Netherlands",
+  "termKey": "netherlands",
+  "eventCount": 75,
+  "groups": [
+   {
+    "name": "Eerste Divisie",
+    "termKey": "eerste_divisie",
+    "eventCount": 32
+   },
+   {
+    "name": "Eredivisie",
+    "termKey": "eredivisie",
+    "eventCount": 37
+   },
+   {
+    "name": "KNVB Beker",
+    "termKey": "knvb_beker",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Nigeria",
+  "termKey": "nigeria",
+  "eventCount": 3,
+  "groups": [
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "Norway",
+  "termKey": "norway",
+  "eventCount": 25,
+  "groups": [
+   {
+    "name": "Eliteserien",
+    "termKey": "eliteserien",
+    "eventCount": 24
+   },
+   {
+    "name": "OBOS-ligaen",
+    "termKey": "obos-ligaen",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Oman",
+  "termKey": "oman",
+  "eventCount": 3,
+  "groups": [
+   {
+    "name": "Sultan Qaboos Cup",
+    "termKey": "sultan_qaboos_cup",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "Paraguay",
+  "termKey": "paraguay",
+  "eventCount": 14,
+  "groups": [
+   {
+    "name": "Copa Paraguay",
+    "termKey": "copa_paraguay",
+    "eventCount": 1
+   },
+   {
+    "name": "Primera Paraguay",
+    "termKey": "primera_paraguay",
+    "eventCount": 11
+   }
+  ]
+ },
+ {
+  "name": "Peru",
+  "termKey": "peru",
+  "eventCount": 6,
+  "groups": [
+   {
+    "name": "Liga 1",
+    "termKey": "liga_1",
+    "eventCount": 3
+   },
+   {
+    "name": "Segunda Division",
+    "termKey": "segunda_division",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "Poland",
+  "termKey": "poland",
+  "eventCount": 36,
+  "groups": [
+   {
+    "name": "Ekstraklasa",
+    "termKey": "ekstraklasa",
+    "eventCount": 25
+   },
+   {
+    "name": "I Liga",
+    "termKey": "i_liga",
+    "eventCount": 3
+   },
+   {
+    "name": "II Liga",
+    "termKey": "ii_liga",
+    "eventCount": 4
+   },
+   {
+    "name": "III Liga",
+    "termKey": "iii_liga",
+    "eventCount": 4
+   }
+  ]
+ },
+ {
+  "name": "Portugal",
+  "termKey": "portugal",
+  "eventCount": 56,
+  "groups": [
+   {
+    "name": "Campeonato de Portugal",
+    "termKey": "campeonato_de_portugal",
+    "eventCount": 4
+   },
+   {
+    "name": "Liga 2",
+    "termKey": "liga_2",
+    "eventCount": 4
+   },
+   {
+    "name": "Primeira Liga",
+    "termKey": "primeira_liga",
+    "eventCount": 33
+   }
+  ]
+ },
+ {
+  "name": "Qatar",
+  "termKey": "qatar",
+  "eventCount": 5,
+  "groups": [
+   {
+    "name": "Qatar Stars League",
+    "termKey": "qatar_stars_league",
+    "eventCount": 4
+   },
+   {
+    "name": "Qatargas League",
+    "termKey": "qatargas_league",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Romania",
+  "termKey": "romania",
+  "eventCount": 64,
+  "groups": [
+   {
+    "name": "Cupa Romaniei",
+    "termKey": "cupa_romaniei",
+    "eventCount": 12
+   },
+   {
+    "name": "Liga I",
+    "termKey": "liga_i",
+    "eventCount": 28
+   },
+   {
+    "name": "Liga II",
+    "termKey": "liga_ii",
+    "eventCount": 24
+   }
+  ]
+ },
+ {
+  "name": "Rwanda",
+  "termKey": "rwanda",
+  "eventCount": 2,
+  "groups": [
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Scotland",
+  "termKey": "scotland",
+  "eventCount": 46,
+  "groups": [
+   {
+    "name": "Championship",
+    "termKey": "championship",
+    "eventCount": 8
+   },
+   {
+    "name": "Scottish Premiership",
+    "termKey": "scottish_premiership",
+    "eventCount": 35
+   }
+  ]
+ },
+ {
+  "name": "Serbia",
+  "termKey": "serbia",
+  "eventCount": 2,
+  "groups": [
+   {
+    "name": "Prva Liga",
+    "termKey": "prva_liga",
+    "eventCount": 1
+   },
+   {
+    "name": "Super Liga",
+    "termKey": "super_liga",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Singapore",
+  "termKey": "singapore",
+  "eventCount": 3,
+  "groups": [
+   {
+    "name": "Singapore Premier League",
+    "termKey": "singapore_premier_league",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "Slovakia",
+  "termKey": "slovakia",
+  "eventCount": 2,
+  "groups": [
+   {
+    "name": "Super Liga",
+    "termKey": "super_liga",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Slovenia",
+  "termKey": "slovenia",
+  "eventCount": 3,
+  "groups": [
+   {
+    "name": "Prva Liga",
+    "termKey": "prva_liga",
+    "eventCount": 3
+   }
+  ]
+ },
+ {
+  "name": "South Africa",
+  "termKey": "south_africa",
+  "eventCount": 27,
+  "groups": [
+   {
+    "name": "PSL",
+    "termKey": "psl",
+    "eventCount": 27
+   }
+  ]
+ },
+ {
+  "name": "South Korea",
+  "termKey": "south_korea",
+  "eventCount": 6,
+  "groups": [
+   {
+    "name": "K-League 1",
+    "termKey": "k-league_1",
+    "eventCount": 6
+   }
+  ]
+ },
+ {
+  "name": "Sweden",
+  "termKey": "sweden",
+  "eventCount": 19,
+  "groups": [
+   {
+    "name": "Allsvenskan",
+    "termKey": "allsvenskan",
+    "eventCount": 19
+   }
+  ]
+ },
+ {
+  "name": "Switzerland",
+  "termKey": "switzerland",
+  "eventCount": 22,
+  "groups": [
+   {
+    "name": "Super League",
+    "termKey": "super_league",
+    "eventCount": 22
+   }
+  ]
+ },
+ {
+  "name": "Thailand",
+  "termKey": "thailand",
+  "eventCount": 7,
+  "groups": [
+   {
+    "name": "Thai League 1",
+    "termKey": "thai_league_1",
+    "eventCount": 3
+   },
+   {
+    "name": "Thai League 2",
+    "termKey": "thai_league_2",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Tunisia",
+  "termKey": "tunisia",
+  "eventCount": 1,
+  "groups": [
+   {
+    "name": "Ligue 1",
+    "termKey": "ligue_1",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Turkey",
+  "termKey": "turkey",
+  "eventCount": 42,
+  "groups": [
+   {
+    "name": "1. Lig",
+    "termKey": "1__lig",
+    "eventCount": 3
+   },
+   {
+    "name": "2. Lig",
+    "termKey": "2__lig",
+    "eventCount": 4
+   },
+   {
+    "name": "3. Ligi",
+    "termKey": "3__ligi",
+    "eventCount": 3
+   },
+   {
+    "name": "Süper Lig",
+    "termKey": "super_lig",
+    "eventCount": 32
+   }
+  ]
+ },
+ {
+  "name": "Uganda",
+  "termKey": "uganda",
+  "eventCount": 4,
+  "groups": [
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 4
+   }
+  ]
+ },
+ {
+  "name": "Ukraine",
+  "termKey": "ukraine",
+  "eventCount": 5,
+  "groups": [
+   {
+    "name": "Persha Liga",
+    "termKey": "persha_liga",
+    "eventCount": null
+   },
+   {
+    "name": "Premier League",
+    "termKey": "premier_league",
+    "eventCount": 5
+   }
+  ]
+ },
+ {
+  "name": "United Arab Emirates",
+  "termKey": "united_arab_emirates",
+  "eventCount": 3,
+  "groups": [
+   {
+    "name": "Division 1",
+    "termKey": "division_1",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Uruguay",
+  "termKey": "uruguay",
+  "eventCount": 4,
+  "groups": [
+   {
+    "name": "Campeonato Uruguayo",
+    "termKey": "campeonato_uruguayo",
+    "eventCount": 2
+   }
+  ]
+ },
+ {
+  "name": "Venezuela",
+  "termKey": "venezuela",
+  "eventCount": 1,
+  "groups": [
+   {
+    "name": "Liga FUTVE",
+    "termKey": "liga_futve",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Wales",
+  "termKey": "wales",
+  "eventCount": 1,
+  "groups": [
+   {
+    "name": "Premier Womens League (W)",
+    "termKey": "premier_womens_league__w_",
+    "eventCount": 1
+   }
+  ]
+ },
+ {
+  "name": "Zambia",
+  "termKey": "zambia",
+  "eventCount": 3,
+  "groups": [
+   {
+    "name": "Super League",
+    "termKey": "super_league",
+    "eventCount": 3
+   }
+  ]
+ }
+]

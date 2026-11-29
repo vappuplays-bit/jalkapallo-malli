@@ -1,0 +1,994 @@
+[
+ {
+  "name": "fd_E0_2627",
+  "url": "https://football-data.co.uk/mmz4281/2627/E0.csv",
+  "status": 200,
+  "bytes": 53914,
+  "content_type": "text/csv"
+ },
+ {
+  "name": "fd_E0_2627_info",
+  "url": "-",
+  "n_lines": 111,
+  "header": "ï»¿Div,Date,Time,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HTHG,HTAG,HTR,Referee,HxG,AxG,HS,AS,HST,AST,HF,AF,HC,AC,HY,AY,HR,AR,B365H,B365D,B365A,BFDH,BFDD,BFDA,BVH,BVD,BVA,BWH,BWD,BWA,PPH,PPD,PPA,SKBH,SKBD,SKBA,MaxH,MaxD,MaxA,AvgH,AvgD,AvgA,BFEH,BFED,BFEA,B365>2.5,B365<2.5,Max>2.5,Max<2.5,Avg>2.5,Avg<2.5,BFE>2.5,BFE<2.5,AHh,B365AHH,B365AHA,MaxAHH,MaxAHA,AvgAHH,AvgAHA,BFEAHH,BFEAHA,B365CH,B365CD,B365CA,BFDCH,BFDCD,BFDCA,BVCH,BVCD,BVCA,BWCH,BWCD,BWCA,PPCH,PPCD,PPCA,SKBCH,SKBCD,SKBCA,MaxCH,MaxCD,MaxCA,AvgCH,AvgCD,AvgCA,BFECH,BFECD,BFECA,B365C>2.5,B365C<2.5,MaxC>2.5,MaxC<2.5,AvgC>2.5,AvgC<2.5,BFEC>2.5,BFEC<"
+ },
+ {
+  "name": "fd_E0_1516",
+  "url": "https://football-data.co.uk/mmz4281/1516/E0.csv",
+  "status": 200,
+  "bytes": 100656,
+  "content_type": "text/csv"
+ },
+ {
+  "name": "fd_E0_1516_info",
+  "url": "-",
+  "n_lines": 381,
+  "header": "Div,Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HTHG,HTAG,HTR,Referee,HS,AS,HST,AST,HF,AF,HC,AC,HY,AY,HR,AR,B365H,B365D,B365A,BWH,BWD,BWA,IWH,IWD,IWA,LBH,LBD,LBA,PSH,PSD,PSA,WHH,WHD,WHA,VCH,VCD,VCA,Bb1X2,BbMxH,BbAvH,BbMxD,BbAvD,BbMxA,BbAvA,BbOU,BbMx>2.5,BbAv>2.5,BbMx<2.5,BbAv<2.5,BbAH,BbAHh,BbMxAHH,BbAvAHH,BbMxAHA,BbAvAHA,PSCH,PSCD,PSCA"
+ },
+ {
+  "name": "fd_SP1_1213",
+  "url": "https://football-data.co.uk/mmz4281/1213/SP1.csv",
+  "status": 200,
+  "bytes": 110545,
+  "content_type": "text/csv"
+ },
+ {
+  "name": "fd_SP1_1213_info",
+  "url": "-",
+  "n_lines": 381,
+  "header": "Div,Date,HomeTeam,AwayTeam,FTHG,FTAG,FTR,HTHG,HTAG,HTR,HS,AS,HST,AST,HF,AF,HC,AC,HY,AY,HR,AR,B365H,B365D,B365A,BWH,BWD,BWA,GBH,GBD,GBA,IWH,IWD,IWA,LBH,LBD,LBA,PSH,PSD,PSA,WHH,WHD,WHA,SJH,SJD,SJA,VCH,VCD,VCA,BSH,BSD,BSA,Bb1X2,BbMxH,BbAvH,BbMxD,BbAvD,BbMxA,BbAvA,BbOU,BbMx>2.5,BbAv>2.5,BbMx<2.5,BbAv<2.5,BbAH,BbAHh,BbMxAHH,BbAvAHH,BbMxAHA,BbAvAHA,PSCH,PSCD,PSCA"
+ },
+ {
+  "name": "fd_fixtures",
+  "url": "https://football-data.co.uk/fixtures.csv",
+  "status": 200,
+  "bytes": 49636,
+  "content_type": "text/csv"
+ },
+ {
+  "name": "fd_fixtures_info",
+  "url": "-",
+  "n_lines": 176,
+  "header": "ï»¿Div,Date,Time,HomeTeam,AwayTeam,Referee,B365H,B365D,B365A,BFDH,BFDD,BFDA,BVH,BVD,BVA,BWH,BWD,BWA,PPH,PPD,PPA,SKBH,SKBD,SKBA,MaxH,MaxD,MaxA,AvgH,AvgD,AvgA,BFEH,BFED,BFEA,B365>2.5,B365<2.5,Max>2.5,Max<2.5,Avg>2.5,Avg<2.5,BFE>2.5,BFE<2.5,AHh,B365AHH,B365AHA,MaxAHH,MaxAHA,AvgAHH,AvgAHA,BFEAHH,BFEAHA,B365CH,B365CD,B365CA,BFDCH,BFDCD,BFDCA,BVCH,BVCD,BVCA,BWCH,BWCD,BWCA,PPCH,PPCD,PPCA,SKBCH,SKBCD,SKBCA,MaxCH,MaxCD,MaxCA,AvgCH,AvgCD,AvgCA,BFECH,BFECD,BFECA,B365C>2.5,B365C<2.5,MaxC>2.5,MaxC<2.5,AvgC>2.5,AvgC<2.5,BFEC>2.5,BFEC<2.5,AHCh,B365CAHH,B365CAHA,MaxCAHH,MaxCAHA,AvgCAHH,AvgCAHA,BFECAHH,BFECAHA"
+ },
+ {
+  "name": "fd_new_FIN",
+  "url": "https://football-data.co.uk/new/FIN.csv",
+  "status": 200,
+  "bytes": 331639,
+  "content_type": "text/csv"
+ },
+ {
+  "name": "fd_new_FIN_info",
+  "url": "-",
+  "n_lines": 2724,
+  "header": "ï»¿Country,League,Season,Date,Time,Home,Away,HG,AG,Res,PSCH,PSCD,PSCA,MaxCH,MaxCD,MaxCA,AvgCH,AvgCD,AvgCA,BFECH,BFECD,BFECA,B365CH,B365CD,B365CA,,,,,,,"
+ },
+ {
+  "name": "kambi_group_ubse",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubse/group.json?lang=en_GB&market=SE",
+  "status": 200,
+  "bytes": 83230,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubse_tree",
+  "url": "-",
+  "countries": 76
+ },
+ {
+  "name": "kambi_ubse_epl_list",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubse/listView/football/england/premier_league/all/matches.json?lang=en_GB&market=SE",
+  "status": 200,
+  "bytes": 31545,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubse_epl_events",
+  "url": "-",
+  "n": 16,
+  "first": [
+   [
+    1028072772,
+    "Everton - Liverpool",
+    "2026-11-29T12:00:00Z"
+   ],
+   [
+    1028072770,
+    "Brighton - Newcastle United",
+    "2026-11-29T14:05:00Z"
+   ],
+   [
+    1028072768,
+    "Crystal Palace - Hull City",
+    "2026-11-29T14:05:00Z"
+   ]
+  ]
+ },
+ {
+  "name": "kambi_ubse_epl_event0",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubse/betoffer/event/1028072772.json?lang=en_GB&market=SE&includeParticipants=true",
+  "status": 200,
+  "bytes": 609057,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubse_epl_event0_offers",
+  "url": "-",
+  "n_offers": 684,
+  "n_criteria": 127
+ },
+ {
+  "name": "kambi_ubse_epl_event1",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubse/betoffer/event/1028072770.json?lang=en_GB&market=SE&includeParticipants=true",
+  "status": 200,
+  "bytes": 652606,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubse_epl_event1_offers",
+  "url": "-",
+  "n_offers": 736,
+  "n_criteria": 124
+ },
+ {
+  "name": "kambi_ubse_efl_list",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubse/listView/football/england/the_championship/all/matches.json?lang=en_GB&market=SE",
+  "status": 200,
+  "bytes": 24251,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubse_efl_events",
+  "url": "-",
+  "n": 12,
+  "first": [
+   [
+    1028143031,
+    "Swansea City - Cardiff City",
+    "2026-11-29T12:00:00Z"
+   ],
+   [
+    1028142856,
+    "Sheffield United - West Ham",
+    "2026-12-04T20:00:00Z"
+   ],
+   [
+    1028142861,
+    "Watford - Millwall",
+    "2026-12-05T12:30:00Z"
+   ]
+  ]
+ },
+ {
+  "name": "kambi_ubse_efl_event0",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubse/betoffer/event/1028143031.json?lang=en_GB&market=SE&includeParticipants=true",
+  "status": 200,
+  "bytes": 288735,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubse_efl_event0_offers",
+  "url": "-",
+  "n_offers": 289,
+  "n_criteria": 75
+ },
+ {
+  "name": "kambi_ubse_efl_event1",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubse/betoffer/event/1028142856.json?lang=en_GB&market=SE&includeParticipants=true",
+  "status": 200,
+  "bytes": 253390,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubse_efl_event1_offers",
+  "url": "-",
+  "n_offers": 258,
+  "n_criteria": 66
+ },
+ {
+  "name": "kambi_ubse_bl_list",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubse/listView/football/germany/bundesliga/all/matches.json?lang=en_GB&market=SE",
+  "status": 200,
+  "bytes": 24390,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubse_bl_events",
+  "url": "-",
+  "n": 12,
+  "first": [
+   [
+    1028230567,
+    "SC Freiburg - RB Leipzig",
+    "2026-11-29T14:30:00Z"
+   ],
+   [
+    1028230564,
+    "TSG Hoffenheim - FC Augsburg",
+    "2026-11-29T16:30:00Z"
+   ],
+   [
+    1028230563,
+    "Borussia Dortmund - Bayer Leverkusen",
+    "2026-11-29T18:30:00Z"
+   ]
+  ]
+ },
+ {
+  "name": "kambi_ubse_bl_event0",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubse/betoffer/event/1028230567.json?lang=en_GB&market=SE&includeParticipants=true",
+  "status": 200,
+  "bytes": 453566,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubse_bl_event0_offers",
+  "url": "-",
+  "n_offers": 525,
+  "n_criteria": 96
+ },
+ {
+  "name": "kambi_ubse_bl_event1",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubse/betoffer/event/1028230564.json?lang=en_GB&market=SE&includeParticipants=true",
+  "status": 200,
+  "bytes": 458355,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubse_bl_event1_offers",
+  "url": "-",
+  "n_offers": 523,
+  "n_criteria": 96
+ },
+ {
+  "name": "kambi_ubse_ucl_list",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubse/listView/football/champions_league/all/matches.json?lang=en_GB&market=SE",
+  "status": 404,
+  "bytes": 94,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_group_ub",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ub/group.json?lang=en_GB&market=GB",
+  "status": 200,
+  "bytes": 102393,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ub_tree",
+  "url": "-",
+  "countries": 93
+ },
+ {
+  "name": "kambi_ub_epl_list",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ub/listView/football/england/premier_league/all/matches.json?lang=en_GB&market=GB",
+  "status": 200,
+  "bytes": 31458,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ub_epl_events",
+  "url": "-",
+  "n": 16,
+  "first": [
+   [
+    1028072772,
+    "Everton - Liverpool",
+    "2026-11-29T12:00:00Z"
+   ],
+   [
+    1028072770,
+    "Brighton - Newcastle United",
+    "2026-11-29T14:05:00Z"
+   ],
+   [
+    1028072768,
+    "Crystal Palace - Hull City",
+    "2026-11-29T14:05:00Z"
+   ]
+  ]
+ },
+ {
+  "name": "kambi_ub_epl_event0",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ub/betoffer/event/1028072772.json?lang=en_GB&market=GB&includeParticipants=true",
+  "status": 200,
+  "bytes": 605903,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ub_epl_event0_offers",
+  "url": "-",
+  "n_offers": 669,
+  "n_criteria": 123
+ },
+ {
+  "name": "kambi_ub_epl_event1",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ub/betoffer/event/1028072770.json?lang=en_GB&market=GB&includeParticipants=true",
+  "status": 200,
+  "bytes": 649429,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ub_epl_event1_offers",
+  "url": "-",
+  "n_offers": 721,
+  "n_criteria": 120
+ },
+ {
+  "name": "kambi_group_paf",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/paf/group.json?lang=en_GB&market=FI",
+  "status": 200,
+  "bytes": 102590,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_paf_tree",
+  "url": "-",
+  "countries": 94
+ },
+ {
+  "name": "kambi_paf_epl_list",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/paf/listView/football/england/premier_league/all/matches.json?lang=en_GB&market=FI",
+  "status": 200,
+  "bytes": 31545,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_paf_epl_events",
+  "url": "-",
+  "n": 16,
+  "first": [
+   [
+    1028072772,
+    "Everton - Liverpool",
+    "2026-11-29T12:00:00Z"
+   ],
+   [
+    1028072770,
+    "Brighton - Newcastle United",
+    "2026-11-29T14:05:00Z"
+   ],
+   [
+    1028072768,
+    "Crystal Palace - Hull City",
+    "2026-11-29T14:05:00Z"
+   ]
+  ]
+ },
+ {
+  "name": "kambi_paf_epl_event0",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/paf/betoffer/event/1028072772.json?lang=en_GB&market=FI&includeParticipants=true",
+  "status": 200,
+  "bytes": 617321,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_paf_epl_event0_offers",
+  "url": "-",
+  "n_offers": 684,
+  "n_criteria": 127
+ },
+ {
+  "name": "kambi_paf_epl_event1",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/paf/betoffer/event/1028072770.json?lang=en_GB&market=FI&includeParticipants=true",
+  "status": 200,
+  "bytes": 660056,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_paf_epl_event1_offers",
+  "url": "-",
+  "n_offers": 736,
+  "n_criteria": 124
+ },
+ {
+  "name": "kambi_group_pafse",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/pafse/group.json?lang=en_GB&market=SE",
+  "status": 200,
+  "bytes": 82771,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_pafse_tree",
+  "url": "-",
+  "countries": 76
+ },
+ {
+  "name": "kambi_pafse_epl_list",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/pafse/listView/football/england/premier_league/all/matches.json?lang=en_GB&market=SE",
+  "status": 200,
+  "bytes": 31545,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_pafse_epl_events",
+  "url": "-",
+  "n": 16,
+  "first": [
+   [
+    1028072772,
+    "Everton - Liverpool",
+    "2026-11-29T12:00:00Z"
+   ],
+   [
+    1028072770,
+    "Brighton - Newcastle United",
+    "2026-11-29T14:05:00Z"
+   ],
+   [
+    1028072768,
+    "Crystal Palace - Hull City",
+    "2026-11-29T14:05:00Z"
+   ]
+  ]
+ },
+ {
+  "name": "kambi_pafse_epl_event0",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/pafse/betoffer/event/1028072772.json?lang=en_GB&market=SE&includeParticipants=true",
+  "status": 200,
+  "bytes": 609981,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_pafse_epl_event0_offers",
+  "url": "-",
+  "n_offers": 684,
+  "n_criteria": 127
+ },
+ {
+  "name": "kambi_pafse_epl_event1",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/pafse/betoffer/event/1028072770.json?lang=en_GB&market=SE&includeParticipants=true",
+  "status": 200,
+  "bytes": 652705,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_pafse_epl_event1_offers",
+  "url": "-",
+  "n_offers": 736,
+  "n_criteria": 124
+ },
+ {
+  "name": "kambi_group_ubdk",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubdk/group.json?lang=en_GB&market=DK",
+  "status": 200,
+  "bytes": 94774,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubdk_tree",
+  "url": "-",
+  "countries": 88
+ },
+ {
+  "name": "kambi_ubdk_epl_list",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubdk/listView/football/england/premier_league/all/matches.json?lang=en_GB&market=DK",
+  "status": 200,
+  "bytes": 31545,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubdk_epl_events",
+  "url": "-",
+  "n": 16,
+  "first": [
+   [
+    1028072772,
+    "Everton - Liverpool",
+    "2026-11-29T12:00:00Z"
+   ],
+   [
+    1028072770,
+    "Brighton - Newcastle United",
+    "2026-11-29T14:05:00Z"
+   ],
+   [
+    1028072768,
+    "Crystal Palace - Hull City",
+    "2026-11-29T14:05:00Z"
+   ]
+  ]
+ },
+ {
+  "name": "kambi_ubdk_epl_event0",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubdk/betoffer/event/1028072772.json?lang=en_GB&market=DK&includeParticipants=true",
+  "status": 200,
+  "bytes": 616343,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubdk_epl_event0_offers",
+  "url": "-",
+  "n_offers": 684,
+  "n_criteria": 127
+ },
+ {
+  "name": "kambi_ubdk_epl_event1",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubdk/betoffer/event/1028072770.json?lang=en_GB&market=DK&includeParticipants=true",
+  "status": 200,
+  "bytes": 659962,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubdk_epl_event1_offers",
+  "url": "-",
+  "n_offers": 736,
+  "n_criteria": 124
+ },
+ {
+  "name": "kambi_group_ubnl",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubnl/group.json?lang=en_GB&market=NL",
+  "status": 200,
+  "bytes": 69631,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubnl_tree",
+  "url": "-",
+  "countries": 76
+ },
+ {
+  "name": "kambi_ubnl_epl_list",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubnl/listView/football/england/premier_league/all/matches.json?lang=en_GB&market=NL",
+  "status": 200,
+  "bytes": 31232,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubnl_epl_events",
+  "url": "-",
+  "n": 16,
+  "first": [
+   [
+    1028072772,
+    "Everton - Liverpool",
+    "2026-11-29T12:00:00Z"
+   ],
+   [
+    1028072770,
+    "Brighton - Newcastle United",
+    "2026-11-29T14:05:00Z"
+   ],
+   [
+    1028072768,
+    "Crystal Palace - Hull City",
+    "2026-11-29T14:05:00Z"
+   ]
+  ]
+ },
+ {
+  "name": "kambi_ubnl_epl_event0",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubnl/betoffer/event/1028072772.json?lang=en_GB&market=NL&includeParticipants=true",
+  "status": 200,
+  "bytes": 412261,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubnl_epl_event0_offers",
+  "url": "-",
+  "n_offers": 460,
+  "n_criteria": 83
+ },
+ {
+  "name": "kambi_ubnl_epl_event1",
+  "url": "https://eu-offering-api.kambicdn.com/offering/v2018/ubnl/betoffer/event/1028072770.json?lang=en_GB&market=NL&includeParticipants=true",
+  "status": 200,
+  "bytes": 435363,
+  "content_type": "application/json"
+ },
+ {
+  "name": "kambi_ubnl_epl_event1_offers",
+  "url": "-",
+  "n_offers": 487,
+  "n_criteria": 80
+ },
+ {
+  "name": "understat_home",
+  "url": "https://understat.com/",
+  "status": 200,
+  "bytes": 26719,
+  "content_type": "text/html"
+ },
+ {
+  "name": "understat_league_api",
+  "url": "https://understat.com/getLeagueData/EPL/2026",
+  "status": 200,
+  "bytes": 26719,
+  "content_type": "text/html"
+ },
+ {
+  "name": "understat_league_api_parse",
+  "url": "-",
+  "error": "Expecting value: line 1 column 1 (char 0)"
+ },
+ {
+  "name": "understat_league_page",
+  "url": "https://understat.com/league/EPL/2026",
+  "status": 200,
+  "bytes": 26719,
+  "content_type": "text/html"
+ },
+ {
+  "name": "understat_league_page_vars",
+  "url": "-",
+  "vars": [],
+  "scripts": []
+ },
+ {
+  "name": "espn_month_eng.1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 385493,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_eng.1_month",
+  "url": "-",
+  "n": 32,
+  "states": {
+   "post": 26,
+   "pre": 6
+  }
+ },
+ {
+  "name": "espn_month_eng.2",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.2/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 642675,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_eng.2_month",
+  "url": "-",
+  "n": 60,
+  "states": {
+   "post": 59,
+   "pre": 1
+  }
+ },
+ {
+  "name": "espn_month_eng.3",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.3/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 420678,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_eng.3_month",
+  "url": "-",
+  "n": 42,
+  "states": {
+   "post": 42
+  }
+ },
+ {
+  "name": "espn_month_eng.4",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.4/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 379780,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_eng.4_month",
+  "url": "-",
+  "n": 37,
+  "states": {
+   "post": 37
+  }
+ },
+ {
+  "name": "espn_month_sco.1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/sco.1/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 232261,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_sco.1_month",
+  "url": "-",
+  "n": 21,
+  "states": {
+   "post": 20,
+   "pre": 1
+  }
+ },
+ {
+  "name": "espn_month_ger.1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 323528,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_ger.1_month",
+  "url": "-",
+  "n": 29,
+  "states": {
+   "post": 26,
+   "pre": 3
+  }
+ },
+ {
+  "name": "espn_month_ger.2",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.2/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 320088,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_ger.2_month",
+  "url": "-",
+  "n": 30,
+  "states": {
+   "post": 27,
+   "pre": 3
+  }
+ },
+ {
+  "name": "espn_month_ita.1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 394554,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_ita.1_month",
+  "url": "-",
+  "n": 37,
+  "states": {
+   "post": 31,
+   "pre": 6
+  }
+ },
+ {
+  "name": "espn_month_ita.2",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.2/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 481565,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_ita.2_month",
+  "url": "-",
+  "n": 45,
+  "states": {
+   "post": 40,
+   "pre": 5
+  }
+ },
+ {
+  "name": "espn_month_esp.1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 472502,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_esp.1_month",
+  "url": "-",
+  "n": 35,
+  "states": {
+   "post": 30,
+   "pre": 5
+  }
+ },
+ {
+  "name": "espn_month_esp.2",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.2/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 573892,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_esp.2_month",
+  "url": "-",
+  "n": 48,
+  "states": {
+   "post": 43,
+   "pre": 5
+  }
+ },
+ {
+  "name": "espn_month_fra.1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 337890,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_fra.1_month",
+  "url": "-",
+  "n": 32,
+  "states": {
+   "post": 29,
+   "pre": 3
+  }
+ },
+ {
+  "name": "espn_month_fra.2",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.2/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 217861,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_fra.2_month",
+  "url": "-",
+  "n": 20,
+  "states": {
+   "post": 20
+  }
+ },
+ {
+  "name": "espn_month_ned.1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 359747,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_ned.1_month",
+  "url": "-",
+  "n": 31,
+  "states": {
+   "post": 26,
+   "pre": 5
+  }
+ },
+ {
+  "name": "espn_month_bel.1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 355992,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_bel.1_month",
+  "url": "-",
+  "n": 32,
+  "states": {
+   "post": 28,
+   "pre": 4
+  }
+ },
+ {
+  "name": "espn_month_por.1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 257038,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_por.1_month",
+  "url": "-",
+  "n": 23,
+  "states": {
+   "post": 19,
+   "pre": 4
+  }
+ },
+ {
+  "name": "espn_month_tur.1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 351896,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_tur.1_month",
+  "url": "-",
+  "n": 32,
+  "states": {
+   "post": 27,
+   "in": 1,
+   "pre": 4
+  }
+ },
+ {
+  "name": "espn_month_gre.1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/gre.1/scoreboard?dates=202611",
+  "status": 200,
+  "bytes": 298404,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_gre.1_month",
+  "url": "-",
+  "n": 27,
+  "states": {
+   "post": 23,
+   "pre": 4
+  }
+ },
+ {
+  "name": "espn_summary_finished",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878752",
+  "status": 200,
+  "bytes": 417180,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_summary_finished_keys",
+  "url": "-",
+  "keys": [
+   "boxscore",
+   "format",
+   "gameInfo",
+   "lastFiveGames",
+   "pickcenter",
+   "odds",
+   "hasOdds",
+   "rosters",
+   "header",
+   "seasonseries",
+   "keyEvents",
+   "wallclockAvailable",
+   "meta"
+  ],
+  "roster_sizes": [
+   20,
+   20
+  ]
+ },
+ {
+  "name": "espn_summary_upcoming",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879229",
+  "status": 200,
+  "bytes": 190906,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "espn_summary_upcoming_keys",
+  "url": "-",
+  "keys": [
+   "boxscore",
+   "format",
+   "gameInfo",
+   "lastFiveGames",
+   "pickcenter",
+   "odds",
+   "hasOdds",
+   "rosters",
+   "header",
+   "wallclockAvailable",
+   "ticketsInfo",
+   "seasonseries",
+   "meta"
+  ],
+  "roster_sizes": [
+   0,
+   0
+  ]
+ },
+ {
+  "name": "espn_day_eng1",
+  "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261129",
+  "status": 200,
+  "bytes": 77782,
+  "content_type": "application/json;charset=UTF-8"
+ },
+ {
+  "name": "clubelo_day",
+  "url": "http://api.clubelo.com/2026-11-29",
+  "error": "ConnectTimeout: HTTPConnectionPool(host='api.clubelo.com', port=80): Max retries exceeded with url: /2026-11-29 (Caused by ConnectTimeoutError(<HTTPConnection(host='api.clubelo.com', port=80) at 0x715a2a13f740>, 'Connection to api.clubelo.com timed out. (connect timeout=15)'))"
+ },
+ {
+  "name": "oddspapi_nokey",
+  "url": "https://api.oddspapi.io/v4/sports",
+  "status": 401,
+  "bytes": 158
+ },
+ {
+  "name": "theoddsapi_nokey",
+  "url": "https://api.the-odds-api.com/v4/sports",
+  "status": 401,
+  "bytes": 152
+ },
+ {
+  "name": "openmeteo",
+  "url": "https://api.open-meteo.com/v1/forecast?latitude=51.556&longitude=-0.106&hourly=wind_speed_10m%2Cprecipitation&forecast_days=2",
+  "status": 200,
+  "bytes": 1682
+ }
+]

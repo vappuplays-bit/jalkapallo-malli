@@ -1,0 +1,5478 @@
+{
+ "boxscore": {
+  "teams": [
+   {
+    "team": {
+     "id": "368",
+     "uid": "s:600~t:368",
+     "slug": "eng.everton",
+     "location": "Everton",
+     "name": "Everton",
+     "abbreviation": "EVE",
+     "displayName": "Everton",
+     "shortDisplayName": "Everton",
+     "color": "0606fa",
+     "alternateColor": "ffffff",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png"
+    },
+    "statistics": [
+     {
+      "name": "goalDifference",
+      "displayValue": "-2",
+      "label": "Goal Difference"
+     },
+     {
+      "name": "totalGoals",
+      "displayValue": "12",
+      "label": "Total Goals"
+     },
+     {
+      "name": "goalAssists",
+      "displayValue": "8",
+      "label": "Assists"
+     },
+     {
+      "name": "goalsConceded",
+      "displayValue": "14",
+      "label": "Goals Against"
+     }
+    ],
+    "displayOrder": 1,
+    "homeAway": "home"
+   },
+   {
+    "team": {
+     "id": "364",
+     "uid": "s:600~t:364",
+     "slug": "eng.liverpool",
+     "location": "Liverpool",
+     "name": "Liverpool",
+     "abbreviation": "LIV",
+     "displayName": "Liverpool",
+     "shortDisplayName": "Liverpool",
+     "color": "d11317",
+     "alternateColor": "FFFFFF",
+     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png"
+    },
+    "statistics": [
+     {
+      "name": "goalDifference",
+      "displayValue": "8",
+      "label": "Goal Difference"
+     },
+     {
+      "name": "totalGoals",
+      "displayValue": "18",
+      "label": "Total Goals"
+     },
+     {
+      "name": "goalAssists",
+      "displayValue": "14",
+      "label": "Assists"
+     },
+     {
+      "name": "goalsConceded",
+      "displayValue": "10",
+      "label": "Goals Against"
+     }
+    ],
+    "displayOrder": 2,
+    "homeAway": "away"
+   }
+  ]
+ },
+ "format": {
+  "regulation": {
+   "periods": 2,
+   "displayName": "Half",
+   "slug": "half",
+   "clock": 2700.0
+  }
+ },
+ "gameInfo": {
+  "venue": {
+   "id": "10318",
+   "fullName": "Hill Dickinson Stadium",
+   "shortName": "Hill Dickinson Stadium",
+   "address": {
+    "city": "Liverpool",
+    "country": "England"
+   },
+   "images": []
+  }
+ },
+ "lastFiveGames": [
+  {
+   "displayOrder": 1,
+   "team": {
+    "id": "368",
+    "uid": "s:600~t:368",
+    "displayName": "Everton",
+    "abbreviation": "EVE",
+    "links": [
+     {
+      "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
+      "text": "Fixtures"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-01-04T17:49Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/368.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-01-04T17:52Z"
+     }
+    ]
+   },
+   "events": [
+    {
+     "id": "401878768",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401878768/everton-arsenal",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "@",
+     "gameDate": "2026-10-24T14:00Z",
+     "score": "2-0",
+     "homeTeamId": "359",
+     "awayTeamId": "368",
+     "homeTeamScore": "2",
+     "awayTeamScore": "0",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "L",
+     "competitionName": "2026-27 English Premier League",
+     "leagueName": "English Premier League",
+     "leagueAbbreviation": "Premier League",
+     "opponent": {
+      "id": "359",
+      "uid": "s:600~t:359",
+      "displayName": "Arsenal",
+      "abbreviation": "ARS",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/359/arsenal",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/359/arsenal",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/359.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png"
+    },
+    {
+     "id": "401921844",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401921844/newcastle-united-everton",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "vs",
+     "gameDate": "2026-10-29T19:45Z",
+     "score": "3-1",
+     "homeTeamId": "368",
+     "awayTeamId": "361",
+     "homeTeamScore": "3",
+     "awayTeamScore": "1",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "W",
+     "competitionName": "2026-27 English Carabao Cup",
+     "roundName": "Fourth Round",
+     "opponent": {
+      "id": "361",
+      "uid": "s:600~t:361",
+      "displayName": "Newcastle United",
+      "abbreviation": "NEW",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/361/newcastle-united",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/361/newcastle-united",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2024-01-04T17:49Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/361.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2024-01-04T17:52Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+     "leagueName": "English Carabao Cup",
+     "leagueAbbreviation": "Carabao Cup"
+    },
+    {
+     "id": "401878762",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401878762/everton-newcastle-united",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "@",
+     "gameDate": "2026-11-02T20:00Z",
+     "score": "1-0",
+     "homeTeamId": "361",
+     "awayTeamId": "368",
+     "homeTeamScore": "0",
+     "awayTeamScore": "1",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "W",
+     "competitionName": "2026-27 English Premier League",
+     "leagueName": "English Premier League",
+     "leagueAbbreviation": "Premier League",
+     "opponent": {
+      "id": "361",
+      "uid": "s:600~t:361",
+      "displayName": "Newcastle United",
+      "abbreviation": "NEW",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/361/newcastle-united",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/361/newcastle-united",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2024-01-04T17:49Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/361.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2024-01-04T17:52Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png"
+    },
+    {
+     "id": "401879242",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401879242/coventry-city-everton",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "vs",
+     "gameDate": "2026-11-06T20:00Z",
+     "score": "3-1",
+     "homeTeamId": "368",
+     "awayTeamId": "388",
+     "homeTeamScore": "3",
+     "awayTeamScore": "1",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "W",
+     "competitionName": "2026-27 English Premier League",
+     "leagueName": "English Premier League",
+     "leagueAbbreviation": "Premier League",
+     "opponent": {
+      "id": "388",
+      "uid": "s:600~t:388",
+      "displayName": "Coventry City",
+      "abbreviation": "COV",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/388/coventry-city",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/388/coventry-city",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2018-06-05T12:14Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png"
+    },
+    {
+     "id": "401879237",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401879237/everton-brentford",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "@",
+     "gameDate": "2026-11-23T20:00Z",
+     "score": "4-0",
+     "homeTeamId": "337",
+     "awayTeamId": "368",
+     "homeTeamScore": "4",
+     "awayTeamScore": "0",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "L",
+     "competitionName": "2026-27 English Premier League",
+     "opponent": {
+      "id": "337",
+      "uid": "s:600~t:337",
+      "displayName": "Brentford",
+      "abbreviation": "BRE",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/337/brentford",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/337/brentford",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2020-07-16T16:13Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/337.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2020-07-16T16:14Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+     "leagueName": "English Premier League",
+     "leagueAbbreviation": "Premier League"
+    }
+   ]
+  },
+  {
+   "displayOrder": 2,
+   "team": {
+    "id": "364",
+    "uid": "s:600~t:364",
+    "displayName": "Liverpool",
+    "abbreviation": "LIV",
+    "links": [
+     {
+      "href": "https://www.espn.com/soccer/club/_/id/364/liverpool",
+      "text": "Clubhouse"
+     },
+     {
+      "href": "https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool",
+      "text": "Fixtures"
+     }
+    ],
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2026-02-18T19:33Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/364.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2026-02-18T19:36Z"
+     }
+    ]
+   },
+   "events": [
+    {
+     "id": "401879246",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401879246/arsenal-liverpool",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "vs",
+     "gameDate": "2026-11-01T16:30Z",
+     "score": "1-0",
+     "homeTeamId": "364",
+     "awayTeamId": "359",
+     "homeTeamScore": "0",
+     "awayTeamScore": "1",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "L",
+     "competitionName": "2026-27 English Premier League",
+     "opponent": {
+      "id": "359",
+      "uid": "s:600~t:359",
+      "displayName": "Arsenal",
+      "abbreviation": "ARS",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/359/arsenal",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/359/arsenal",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/359.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+     "leagueName": "English Premier League",
+     "leagueAbbreviation": "Premier League"
+    },
+    {
+     "id": "401915382",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401915382/liverpool-fenerbahce",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "@",
+     "gameDate": "2026-11-04T17:45Z",
+     "score": "3-2",
+     "homeTeamId": "436",
+     "awayTeamId": "364",
+     "homeTeamScore": "3",
+     "awayTeamScore": "2",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "L",
+     "competitionName": "2026-27 UEFA Champions League",
+     "roundName": "League Phase",
+     "leagueName": "UEFA Champions League",
+     "leagueAbbreviation": "UEFA Champions League",
+     "opponent": {
+      "id": "436",
+      "uid": "s:600~t:436",
+      "displayName": "Fenerbahce",
+      "abbreviation": "FEN",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/436/fenerbahce",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/436/fenerbahce",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2018-06-05T12:14Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/436.png"
+    },
+    {
+     "id": "401879243",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401879243/liverpool-crystal-palace",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "@",
+     "gameDate": "2026-11-08T14:00Z",
+     "score": "3-1",
+     "homeTeamId": "384",
+     "awayTeamId": "364",
+     "homeTeamScore": "1",
+     "awayTeamScore": "3",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "W",
+     "competitionName": "2026-27 English Premier League",
+     "leagueName": "English Premier League",
+     "leagueAbbreviation": "Premier League",
+     "opponent": {
+      "id": "384",
+      "uid": "s:600~t:384",
+      "displayName": "Crystal Palace",
+      "abbreviation": "CRY",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/384/crystal-palace",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/384/crystal-palace",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/384.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/384.png"
+    },
+    {
+     "id": "401878755",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401878755/manchester-united-liverpool",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "vs",
+     "gameDate": "2026-11-22T16:30Z",
+     "score": "4-0",
+     "homeTeamId": "364",
+     "awayTeamId": "360",
+     "homeTeamScore": "4",
+     "awayTeamScore": "0",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "W",
+     "competitionName": "2026-27 English Premier League",
+     "leagueName": "English Premier League",
+     "leagueAbbreviation": "Premier League",
+     "opponent": {
+      "id": "360",
+      "uid": "s:600~t:360",
+      "displayName": "Manchester United",
+      "abbreviation": "MAN",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/360/manchester-united",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/360/manchester-united",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/360.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2019-05-08T16:07Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png"
+    },
+    {
+     "id": "401915292",
+     "links": [
+      {
+       "href": "https://www.espn.com/soccer/match/_/gameId/401915292/liverpool-club-brugge",
+       "text": "Summary"
+      }
+     ],
+     "atVs": "@",
+     "gameDate": "2026-11-25T20:00Z",
+     "score": "3-0",
+     "homeTeamId": "570",
+     "awayTeamId": "364",
+     "homeTeamScore": "0",
+     "awayTeamScore": "3",
+     "homeAggregateScore": "0",
+     "awayAggregateScore": "0",
+     "homeShootoutScore": "0",
+     "awayShootoutScore": "0",
+     "gameResult": "W",
+     "competitionName": "2026-27 UEFA Champions League",
+     "roundName": "League Phase",
+     "leagueName": "UEFA Champions League",
+     "leagueAbbreviation": "UEFA Champions League",
+     "opponent": {
+      "id": "570",
+      "uid": "s:600~t:570",
+      "displayName": "Club Brugge",
+      "abbreviation": "BRU",
+      "links": [
+       {
+        "href": "https://www.espn.com/soccer/club/_/id/570/club-brugge",
+        "text": "Clubhouse"
+       },
+       {
+        "href": "https://www.espn.com/soccer/team/fixtures/_/id/570/club-brugge",
+        "text": "Fixtures"
+       }
+      ],
+      "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+      "logos": [
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "default"
+        ],
+        "lastUpdated": "2026-10-12T17:04Z"
+       },
+       {
+        "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/570.png",
+        "width": 500,
+        "height": 500,
+        "alt": "",
+        "rel": [
+         "full",
+         "dark"
+        ],
+        "lastUpdated": "2026-10-12T17:05Z"
+       }
+      ]
+     },
+     "opponentLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/570.png"
+    }
+   ]
+  }
+ ],
+ "pickcenter": [
+  {
+   "provider": {
+    "id": "100",
+    "name": "DraftKings",
+    "priority": 1,
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+      "rel": [
+       "light"
+      ]
+     },
+     {
+      "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+      "rel": [
+       "dark"
+      ]
+     }
+    ]
+   },
+   "details": "LIV -135",
+   "overUnder": 3.5,
+   "spread": 0.5,
+   "overOdds": 140.0,
+   "underOdds": -175.0,
+   "awayTeamOdds": {
+    "favorite": true,
+    "underdog": false,
+    "moneyLine": -135,
+    "spreadOdds": -150.0,
+    "team": {
+     "id": "364",
+     "uid": "s:600~t:364",
+     "location": "Liverpool",
+     "name": "Liverpool",
+     "abbreviation": "LIV",
+     "displayName": "Liverpool",
+     "shortDisplayName": "Liverpool",
+     "color": "d11317",
+     "isActive": true,
+     "links": [
+      {
+       "language": "en-US",
+       "rel": [
+        "clubhouse",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/club/_/id/364/liverpool",
+       "text": "Clubhouse",
+       "shortText": "Clubhouse",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/stats/_/id/364/liverpool",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=stats",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=scores",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/results/_/id/364/liverpool",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=scores",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/standings/_/league/eng.1",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=standings",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/squad/_/id/364/liverpool",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=squad",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ]
+    },
+    "favoriteAtOpen": true
+   },
+   "homeTeamOdds": {
+    "favorite": false,
+    "underdog": true,
+    "moneyLine": 370,
+    "spreadOdds": 110.0,
+    "team": {
+     "id": "368",
+     "uid": "s:600~t:368",
+     "location": "Everton",
+     "name": "Everton",
+     "abbreviation": "EVE",
+     "displayName": "Everton",
+     "shortDisplayName": "Everton",
+     "color": "0606fa",
+     "isActive": true,
+     "links": [
+      {
+       "language": "en-US",
+       "rel": [
+        "clubhouse",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+       "text": "Clubhouse",
+       "shortText": "Clubhouse",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/stats/_/id/368/everton",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=stats",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=scores",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/results/_/id/368/everton",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=scores",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/standings/_/league/eng.1",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=standings",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/squad/_/id/368/everton",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=squad",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ]
+    },
+    "favoriteAtOpen": false
+   },
+   "drawOdds": {
+    "moneyLine": 290.0
+   },
+   "links": [
+    {
+     "language": "en-US",
+     "rel": [
+      "home",
+      "desktop",
+      "bets",
+      "draftkings"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_1",
+     "text": "Home Bet",
+     "shortText": "Home Bet",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "home",
+       "betType": "straight"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "away",
+      "desktop",
+      "bets",
+      "draftkings"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_3",
+     "text": "Away Bet",
+     "shortText": "Away Bet",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "away",
+       "betType": "straight"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "draw",
+      "desktop",
+      "bets",
+      "draftkings"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_2",
+     "text": "Draw Bet",
+     "shortText": "Draw Bet",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "draw",
+       "betType": "straight"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "homeSpread",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0HC87177881P50_1",
+     "text": "Home Point Spread",
+     "shortText": "Home Point Spread",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "none",
+       "betType": "straight",
+       "betDetails": "Spread:EVE+0.5"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "awaySpread",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0HC87177881N50_3",
+     "text": "Away Point Spread",
+     "shortText": "Away Point Spread",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "none",
+       "betType": "straight",
+       "betDetails": "Spread:LIV-0.5"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "over",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0OU87177876O350_1",
+     "text": "Over Odds",
+     "shortText": "Over Odds",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "over",
+       "betType": "straight",
+       "betDetails": "Over:3.5"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "under",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0OU87177876U350_3",
+     "text": "Under Odds",
+     "shortText": "Under Odds",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "under",
+       "betType": "straight",
+       "betDetails": "Under:3.5"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "game",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230",
+     "text": "Game",
+     "shortText": "Game",
+     "isExternal": true,
+     "isPremium": false
+    }
+   ],
+   "moneyline": {
+    "displayName": "Moneyline",
+    "shortDisplayName": "ML",
+    "home": {
+     "close": {
+      "odds": "+370",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "home",
+        "desktop",
+        "bets",
+        "draftkings"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_1",
+       "text": "Home Bet",
+       "shortText": "Home Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "home",
+         "betType": "straight"
+        }
+       }
+      }
+     },
+     "open": {
+      "odds": "+240"
+     }
+    },
+    "away": {
+     "close": {
+      "odds": "-135",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "away",
+        "desktop",
+        "bets",
+        "draftkings"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_3",
+       "text": "Away Bet",
+       "shortText": "Away Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "away",
+         "betType": "straight"
+        }
+       }
+      }
+     },
+     "open": {
+      "odds": "+105"
+     }
+    },
+    "draw": {
+     "close": {
+      "odds": "+290",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "draw",
+        "desktop",
+        "bets",
+        "draftkings"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_2",
+       "text": "Draw Bet",
+       "shortText": "Draw Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "draw",
+         "betType": "straight"
+        }
+       }
+      }
+     },
+     "open": {
+      "odds": "+255"
+     }
+    }
+   },
+   "pointSpread": {
+    "displayName": "Spread",
+    "shortDisplayName": "Spread",
+    "home": {
+     "close": {
+      "line": "+0.5",
+      "odds": "+110",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "homeSpread",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0HC87177881P50_1",
+       "text": "Home Point Spread",
+       "shortText": "Home Point Spread",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "none",
+         "betType": "straight",
+         "betDetails": "Spread:EVE+0.5"
+        }
+       }
+      }
+     },
+     "open": {
+      "line": "+0.5",
+      "odds": "-140"
+     }
+    },
+    "away": {
+     "close": {
+      "line": "-0.5",
+      "odds": "-150",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "awaySpread",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0HC87177881N50_3",
+       "text": "Away Point Spread",
+       "shortText": "Away Point Spread",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "none",
+         "betType": "straight",
+         "betDetails": "Spread:LIV-0.5"
+        }
+       }
+      }
+     },
+     "open": {
+      "line": "-0.5",
+      "odds": "-110"
+     }
+    }
+   },
+   "total": {
+    "displayName": "Total",
+    "shortDisplayName": "Total",
+    "over": {
+     "close": {
+      "line": "o3.5",
+      "odds": "+140",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "over",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0OU87177876O350_1",
+       "text": "Over Odds",
+       "shortText": "Over Odds",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "over",
+         "betType": "straight",
+         "betDetails": "Over:3.5"
+        }
+       }
+      }
+     },
+     "open": {
+      "line": "o2.5",
+      "odds": "-150"
+     }
+    },
+    "under": {
+     "close": {
+      "line": "u3.5",
+      "odds": "-175",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "under",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0OU87177876U350_3",
+       "text": "Under Odds",
+       "shortText": "Under Odds",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "under",
+         "betType": "straight",
+         "betDetails": "Under:3.5"
+        }
+       }
+      }
+     },
+     "open": {
+      "line": "u2.5",
+      "odds": "+110"
+     }
+    }
+   },
+   "link": {
+    "language": "en-US",
+    "rel": [
+     "odds",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/soccer/odds/_/gameId/401879229",
+    "text": "See More Odds and Props",
+    "shortText": "Odds",
+    "isExternal": false,
+    "isPremium": false
+   },
+   "header": {
+    "logo": {
+     "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+     "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+     "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+     "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+    },
+    "text": "Game Odds"
+   },
+   "footer": {
+    "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+   }
+  }
+ ],
+ "odds": [
+  {
+   "provider": {
+    "id": "100",
+    "name": "DraftKings",
+    "priority": 1,
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/betting/Draftkings_Light.svg",
+      "rel": [
+       "light"
+      ]
+     },
+     {
+      "href": "https://a.espncdn.com/i/betting/Draftkings_Dark.svg",
+      "rel": [
+       "dark"
+      ]
+     }
+    ]
+   },
+   "details": "LIV -135",
+   "overUnder": 3.5,
+   "spread": 0.5,
+   "overOdds": 140.0,
+   "underOdds": -175.0,
+   "awayTeamOdds": {
+    "favorite": true,
+    "underdog": false,
+    "moneyLine": -135,
+    "spreadOdds": -150.0,
+    "team": {
+     "id": "364",
+     "uid": "s:600~t:364",
+     "location": "Liverpool",
+     "name": "Liverpool",
+     "abbreviation": "LIV",
+     "displayName": "Liverpool",
+     "shortDisplayName": "Liverpool",
+     "color": "d11317",
+     "isActive": true,
+     "links": [
+      {
+       "language": "en-US",
+       "rel": [
+        "clubhouse",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/club/_/id/364/liverpool",
+       "text": "Clubhouse",
+       "shortText": "Clubhouse",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/stats/_/id/364/liverpool",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=stats",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=scores",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/results/_/id/364/liverpool",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=scores",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/standings/_/league/eng.1",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=standings",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/squad/_/id/364/liverpool",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=squad",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ]
+    },
+    "favoriteAtOpen": true
+   },
+   "homeTeamOdds": {
+    "favorite": false,
+    "underdog": true,
+    "moneyLine": 370,
+    "spreadOdds": 110.0,
+    "team": {
+     "id": "368",
+     "uid": "s:600~t:368",
+     "location": "Everton",
+     "name": "Everton",
+     "abbreviation": "EVE",
+     "displayName": "Everton",
+     "shortDisplayName": "Everton",
+     "color": "0606fa",
+     "isActive": true,
+     "links": [
+      {
+       "language": "en-US",
+       "rel": [
+        "clubhouse",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+       "text": "Clubhouse",
+       "shortText": "Clubhouse",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/stats/_/id/368/everton",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=stats",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=scores",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/results/_/id/368/everton",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=scores",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/standings/_/league/eng.1",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=standings",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/squad/_/id/368/everton",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=squad",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ]
+    },
+    "favoriteAtOpen": false
+   },
+   "drawOdds": {
+    "moneyLine": 290.0
+   },
+   "links": [
+    {
+     "language": "en-US",
+     "rel": [
+      "home",
+      "desktop",
+      "bets",
+      "draftkings"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_1",
+     "text": "Home Bet",
+     "shortText": "Home Bet",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "home",
+       "betType": "straight"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "away",
+      "desktop",
+      "bets",
+      "draftkings"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_3",
+     "text": "Away Bet",
+     "shortText": "Away Bet",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "away",
+       "betType": "straight"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "draw",
+      "desktop",
+      "bets",
+      "draftkings"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_2",
+     "text": "Draw Bet",
+     "shortText": "Draw Bet",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "draw",
+       "betType": "straight"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "homeSpread",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0HC87177881P50_1",
+     "text": "Home Point Spread",
+     "shortText": "Home Point Spread",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "none",
+       "betType": "straight",
+       "betDetails": "Spread:EVE+0.5"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "awaySpread",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0HC87177881N50_3",
+     "text": "Away Point Spread",
+     "shortText": "Away Point Spread",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "none",
+       "betType": "straight",
+       "betDetails": "Spread:LIV-0.5"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "over",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0OU87177876O350_1",
+     "text": "Over Odds",
+     "shortText": "Over Odds",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "over",
+       "betType": "straight",
+       "betDetails": "Over:3.5"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "under",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0OU87177876U350_3",
+     "text": "Under Odds",
+     "shortText": "Under Odds",
+     "isExternal": true,
+     "isPremium": false,
+     "tracking": {
+      "campaign": "betting-integrations",
+      "tags": {
+       "league": "eng.1",
+       "sport": "soccer",
+       "gameId": 401879229,
+       "betSide": "under",
+       "betType": "straight",
+       "betDetails": "Under:3.5"
+      }
+     }
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "game",
+      "desktop",
+      "bets"
+     ],
+     "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230",
+     "text": "Game",
+     "shortText": "Game",
+     "isExternal": true,
+     "isPremium": false
+    }
+   ],
+   "moneyline": {
+    "displayName": "Moneyline",
+    "shortDisplayName": "ML",
+    "home": {
+     "close": {
+      "odds": "+370",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "home",
+        "desktop",
+        "bets",
+        "draftkings"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_1",
+       "text": "Home Bet",
+       "shortText": "Home Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "home",
+         "betType": "straight"
+        }
+       }
+      }
+     },
+     "open": {
+      "odds": "+240"
+     }
+    },
+    "away": {
+     "close": {
+      "odds": "-135",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "away",
+        "desktop",
+        "bets",
+        "draftkings"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_3",
+       "text": "Away Bet",
+       "shortText": "Away Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "away",
+         "betType": "straight"
+        }
+       }
+      }
+     },
+     "open": {
+      "odds": "+105"
+     }
+    },
+    "draw": {
+     "close": {
+      "odds": "+290",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "draw",
+        "desktop",
+        "bets",
+        "draftkings"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0ML87177580_2",
+       "text": "Draw Bet",
+       "shortText": "Draw Bet",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "draw",
+         "betType": "straight"
+        }
+       }
+      }
+     },
+     "open": {
+      "odds": "+255"
+     }
+    }
+   },
+   "pointSpread": {
+    "displayName": "Spread",
+    "shortDisplayName": "Spread",
+    "home": {
+     "close": {
+      "line": "+0.5",
+      "odds": "+110",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "homeSpread",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0HC87177881P50_1",
+       "text": "Home Point Spread",
+       "shortText": "Home Point Spread",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "none",
+         "betType": "straight",
+         "betDetails": "Spread:EVE+0.5"
+        }
+       }
+      }
+     },
+     "open": {
+      "line": "+0.5",
+      "odds": "-140"
+     }
+    },
+    "away": {
+     "close": {
+      "line": "-0.5",
+      "odds": "-150",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "awaySpread",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0HC87177881N50_3",
+       "text": "Away Point Spread",
+       "shortText": "Away Point Spread",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "none",
+         "betType": "straight",
+         "betDetails": "Spread:LIV-0.5"
+        }
+       }
+      }
+     },
+     "open": {
+      "line": "-0.5",
+      "odds": "-110"
+     }
+    }
+   },
+   "total": {
+    "displayName": "Total",
+    "shortDisplayName": "Total",
+    "over": {
+     "close": {
+      "line": "o3.5",
+      "odds": "+140",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "over",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0OU87177876O350_1",
+       "text": "Over Odds",
+       "shortText": "Over Odds",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "over",
+         "betType": "straight",
+         "betDetails": "Over:3.5"
+        }
+       }
+      }
+     },
+     "open": {
+      "line": "o2.5",
+      "odds": "-150"
+     }
+    },
+    "under": {
+     "close": {
+      "line": "u3.5",
+      "odds": "-175",
+      "link": {
+       "language": "en-US",
+       "rel": [
+        "under",
+        "desktop",
+        "bets"
+       ],
+       "href": "https://sportsbook.draftkings.com/gateway?s=__s__&wpcid=__wpcid__&wpsrc=413&wpcn=ESPN&wpscn=Widget&wpcrn=BetSlipDeepLink&wpscid=__wpscid__&wpcrid=xx&preurl=https%3A%2F%2Fsportsbook.draftkings.com%2Fevent%2F34994230%3Foutcomes%3D0OU87177876U350_3",
+       "text": "Under Odds",
+       "shortText": "Under Odds",
+       "isExternal": true,
+       "isPremium": false,
+       "tracking": {
+        "campaign": "betting-integrations",
+        "tags": {
+         "league": "eng.1",
+         "sport": "soccer",
+         "gameId": 401879229,
+         "betSide": "under",
+         "betType": "straight",
+         "betDetails": "Under:3.5"
+        }
+       }
+      }
+     },
+     "open": {
+      "line": "u2.5",
+      "odds": "+110"
+     }
+    }
+   },
+   "link": {
+    "language": "en-US",
+    "rel": [
+     "odds",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/soccer/odds/_/gameId/401879229",
+    "text": "See More Odds and Props",
+    "shortText": "Odds",
+    "isExternal": false,
+    "isPremium": false
+   },
+   "header": {
+    "logo": {
+     "dark": "https://a.espncdn.com/i/espnbet/dark/espn-bet-square-off.svg",
+     "light": "https://a.espncdn.com/i/espnbet/espn-bet-square-off.svg",
+     "exclusivesLogoDark": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg",
+     "exclusivesLogoLight": "https://a.espncdn.com/i/espnbet/espn-bet-square-mint.svg"
+    },
+    "text": "Game Odds"
+   },
+   "footer": {
+    "disclaimer": "GAMBLING PROBLEM? CALL 1-800-GAMBLER or 1-800-MY-RESET, (800) 327-5050 or visit gamblinghelplinema.org (MA). Call 877-8-HOPENY/text HOPENY (467369) (NY). Call 888-789-7777/visit ccpg.org (CT), or visit www.mdgamblinghelp.org (MD), 1-800-981-0023 (PR). 21+ and present in most states. (18+ DC/KY/NH/PR/WY). Void in ONT. Eligibility restrictions apply. Terms: draftkings.com/sportsbook. On behalf of Boot Hill Casino (KS). Pass-thru of per wager tax may apply in IL."
+   }
+  },
+  {
+   "provider": {
+    "id": "2000",
+    "name": "Bet 365",
+    "priority": 0
+   },
+   "awayTeamOdds": {
+    "team": {
+     "id": "364",
+     "uid": "s:600~t:364",
+     "location": "Liverpool",
+     "name": "Liverpool",
+     "abbreviation": "LIV",
+     "displayName": "Liverpool",
+     "shortDisplayName": "Liverpool",
+     "color": "d11317",
+     "isActive": true,
+     "links": [
+      {
+       "language": "en-US",
+       "rel": [
+        "clubhouse",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/club/_/id/364/liverpool",
+       "text": "Clubhouse",
+       "shortText": "Clubhouse",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/stats/_/id/364/liverpool",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=stats",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=scores",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/results/_/id/364/liverpool",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=scores",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/standings/_/league/eng.1",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=standings",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/squad/_/id/364/liverpool",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:364&section=squad",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ]
+    },
+    "odds": {
+     "summary": "8/11",
+     "value": 1.727,
+     "handicap": 0.0
+    }
+   },
+   "homeTeamOdds": {
+    "team": {
+     "id": "368",
+     "uid": "s:600~t:368",
+     "location": "Everton",
+     "name": "Everton",
+     "abbreviation": "EVE",
+     "displayName": "Everton",
+     "shortDisplayName": "Everton",
+     "color": "0606fa",
+     "isActive": true,
+     "links": [
+      {
+       "language": "en-US",
+       "rel": [
+        "clubhouse",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+       "text": "Clubhouse",
+       "shortText": "Clubhouse",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/stats/_/id/368/everton",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "stats",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=stats",
+       "text": "Stats",
+       "shortText": "Stats",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "schedule",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=scores",
+       "text": "Fixtures",
+       "shortText": "Fixtures",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/results/_/id/368/everton",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "results",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=scores",
+       "text": "Results",
+       "shortText": "Results",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/standings/_/league/eng.1",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "standings",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=standings",
+       "text": "Standings",
+       "shortText": "Standings",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "desktop",
+        "team"
+       ],
+       "href": "https://www.espn.com/soccer/team/squad/_/id/368/everton",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "squad",
+        "sportscenter",
+        "app",
+        "team"
+       ],
+       "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~t:368&section=squad",
+       "text": "Squad",
+       "shortText": "Squad",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ]
+    },
+    "odds": {
+     "summary": "15/4",
+     "value": 4.75,
+     "handicap": 0.0
+    }
+   },
+   "drawOdds": {
+    "summary": "29/10",
+    "value": 3.9,
+    "handicap": 0.0
+   },
+   "bettingOdds": {
+    "homeTeam": {
+     "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/seasons/2026/teams/368?lang=en&region=us"
+    },
+    "awayTeam": {
+     "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/seasons/2026/teams/364?lang=en&region=us"
+    },
+    "teamOdds": {
+     "preMatchFullTimeResultDraw": {
+      "oddId": "310330860",
+      "value": "3/1",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-310330860~3/1&bet=1"
+     },
+     "preMatchFullTimeResultAway": {
+      "oddId": "310330862",
+      "value": "8/11",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-310330862~8/11&bet=1"
+     },
+     "preMatchDoubleChanceDrawOrAway": {
+      "oddId": "312209901",
+      "value": "2/11",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312209901~2/11&bet=1"
+     },
+     "preMatchDoubleChanceHomeOrAway": {
+      "oddId": "312209919",
+      "value": "1/4",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312209919~1/4&bet=1"
+     },
+     "preMatchOverUnderHandicap": {
+      "oddId": "310330896",
+      "value": "3",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559297-310330896~3&bet=1"
+     },
+     "preMatchFullTimeResultHome": {
+      "oddId": "310330844",
+      "value": "7/2",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-310330844~7/2&bet=1"
+     },
+     "preMatchGoalLineUnder": {
+      "oddId": "310330902",
+      "value": "37/40",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559297-310330902~37/40&bet=1"
+     },
+     "preMatchGoalLineOver": {
+      "oddId": "310330896",
+      "value": "37/40",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559297-310330896~37/40&bet=1"
+     },
+     "preMatchDoubleChanceHomeOrDraw": {
+      "oddId": "312209930",
+      "value": "21/20",
+      "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312209930~21/20&bet=1"
+     }
+    },
+    "playerOdds": {
+     "preMatchFirstGoalScorer": [
+      {
+       "oddId": "312245711",
+       "value": "5/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245711~5/1&bet=1",
+       "player": "Alexander Isak"
+      },
+      {
+       "oddId": "312245581",
+       "value": "11/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245581~11/2&bet=1",
+       "player": "Lewis Koumas"
+      },
+      {
+       "oddId": "312245626",
+       "value": "7/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245626~7/1&bet=1",
+       "player": "Bradley Barcola"
+      },
+      {
+       "oddId": "312245730",
+       "value": "7/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245730~7/1&bet=1",
+       "player": "Cody Gakpo"
+      },
+      {
+       "oddId": "312245630",
+       "value": "7/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245630~7/1&bet=1",
+       "player": "Jayden Danns"
+      },
+      {
+       "oddId": "312245616",
+       "value": "15/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245616~15/2&bet=1",
+       "player": "Federico Chiesa"
+      },
+      {
+       "oddId": "312245596",
+       "value": "15/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245596~15/2&bet=1",
+       "player": "Thierno Barry"
+      },
+      {
+       "oddId": "312245744",
+       "value": "9/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245744~9/1&bet=1",
+       "player": "Braiden Graham"
+      },
+      {
+       "oddId": "312245718",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245718~10/1&bet=1",
+       "player": "Rio Ngumoha"
+      },
+      {
+       "oddId": "312245705",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245705~10/1&bet=1",
+       "player": "Tyrique George"
+      },
+      {
+       "oddId": "312245708",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245708~12/1&bet=1",
+       "player": "Brennan Johnson"
+      },
+      {
+       "oddId": "312245734",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245734~12/1&bet=1",
+       "player": "Dominik Szoboszlai"
+      },
+      {
+       "oddId": "312245597",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245597~12/1&bet=1",
+       "player": "Florian Wirtz"
+      },
+      {
+       "oddId": "312245702",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245702~12/1&bet=1",
+       "player": "Jack Grealish"
+      },
+      {
+       "oddId": "312245694",
+       "player": "Kiernan Dewsbury"
+      },
+      {
+       "oddId": "312245713",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245713~12/1&bet=1",
+       "player": "Victor Munoz"
+      },
+      {
+       "oddId": "312245758",
+       "value": "14/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245758~14/1&bet=1",
+       "player": "No Goalscorer"
+      },
+      {
+       "oddId": "312245723",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245723~16/1&bet=1",
+       "player": "Alexis Mac Allister"
+      },
+      {
+       "oddId": "312245716",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245716~16/1&bet=1",
+       "player": "Carlos Alcaraz"
+      },
+      {
+       "oddId": "312245636",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245636~16/1&bet=1",
+       "player": "James McConnell"
+      },
+      {
+       "oddId": "312245607",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245607~16/1&bet=1",
+       "player": "Trey Nyoni"
+      },
+      {
+       "oddId": "312245654",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245654~16/1&bet=1",
+       "player": "Tyler Dibling"
+      },
+      {
+       "oddId": "312245737",
+       "value": "18/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245737~18/1&bet=1",
+       "player": "Merlin Rohl"
+      },
+      {
+       "oddId": "312245726",
+       "value": "18/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245726~18/1&bet=1",
+       "player": "Ryan Gravenberch"
+      },
+      {
+       "oddId": "312245650",
+       "value": "20/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245650~20/1&bet=1",
+       "player": "James Garner"
+      },
+      {
+       "oddId": "312245588",
+       "value": "22/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245588~22/1&bet=1",
+       "player": "Harrison Armstrong"
+      },
+      {
+       "oddId": "312245612",
+       "value": "22/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245612~22/1&bet=1",
+       "player": "Hayden Hackney"
+      },
+      {
+       "oddId": "312245756",
+       "value": "22/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245756~22/1&bet=1",
+       "player": "Wataru Endo"
+      },
+      {
+       "oddId": "312245697",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245697~25/1&bet=1",
+       "player": "Jeremie Frimpong"
+      },
+      {
+       "oddId": "312245691",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245691~25/1&bet=1",
+       "player": "Jeremy Jacquet"
+      },
+      {
+       "oddId": "312245585",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245585~25/1&bet=1",
+       "player": "Konstantinos Tsimikas"
+      },
+      {
+       "oddId": "312245600",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245600~25/1&bet=1",
+       "player": "Luke Chambers"
+      },
+      {
+       "oddId": "312245747",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245747~25/1&bet=1",
+       "player": "Milos Kerkez"
+      },
+      {
+       "oddId": "312245644",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245644~25/1&bet=1",
+       "player": "Ronald Araujo"
+      },
+      {
+       "oddId": "312245619",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245619~25/1&bet=1",
+       "player": "Virgil van Dijk"
+      },
+      {
+       "oddId": "312245672",
+       "player": "Ainsley Maitland"
+      },
+      {
+       "oddId": "312245591",
+       "value": "28/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245591~28/1&bet=1",
+       "player": "Christian Norgaard"
+      },
+      {
+       "oddId": "312245732",
+       "value": "28/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245732~28/1&bet=1",
+       "player": "Jake O'Brien"
+      },
+      {
+       "oddId": "312245750",
+       "value": "28/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245750~28/1&bet=1",
+       "player": "James Tarkowski"
+      },
+      {
+       "oddId": "312245639",
+       "value": "28/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245639~28/1&bet=1",
+       "player": "Jarrad Branthwaite"
+      },
+      {
+       "oddId": "312245741",
+       "value": "28/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245741~28/1&bet=1",
+       "player": "Michael Keane"
+      },
+      {
+       "oddId": "312245675",
+       "value": "33/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245675~33/1&bet=1",
+       "player": "Vitaliy Mykolenko"
+      },
+      {
+       "oddId": "312245728",
+       "value": "40/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245728~40/1&bet=1",
+       "player": "Joe Gomez"
+      }
+     ],
+     "preMatchAnyTimeGoalScorer": [
+      {
+       "oddId": "312245913",
+       "value": "7/5",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245913~7/5&bet=1",
+       "player": "Alexander Isak"
+      },
+      {
+       "oddId": "312245975",
+       "value": "8/5",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245975~8/5&bet=1",
+       "player": "Lewis Koumas"
+      },
+      {
+       "oddId": "312245985",
+       "value": "21/10",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245985~21/10&bet=1",
+       "player": "Bradley Barcola"
+      },
+      {
+       "oddId": "312245936",
+       "value": "21/10",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245936~21/10&bet=1",
+       "player": "Cody Gakpo"
+      },
+      {
+       "oddId": "312245989",
+       "value": "21/10",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245989~21/10&bet=1",
+       "player": "Jayden Danns"
+      },
+      {
+       "oddId": "312245983",
+       "value": "9/4",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245983~9/4&bet=1",
+       "player": "Federico Chiesa"
+      },
+      {
+       "oddId": "312245971",
+       "value": "9/4",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245971~9/4&bet=1",
+       "player": "Thierno Barry"
+      },
+      {
+       "oddId": "312245947",
+       "value": "11/4",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245947~11/4&bet=1",
+       "player": "Braiden Graham"
+      },
+      {
+       "oddId": "312245927",
+       "value": "3/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245927~3/1&bet=1",
+       "player": "Rio Ngumoha"
+      },
+      {
+       "oddId": "312245907",
+       "value": "3/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245907~3/1&bet=1",
+       "player": "Tyrique George"
+      },
+      {
+       "oddId": "312245911",
+       "value": "15/4",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245911~15/4&bet=1",
+       "player": "Brennan Johnson"
+      },
+      {
+       "oddId": "312245941",
+       "value": "15/4",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245941~15/4&bet=1",
+       "player": "Dominik Szoboszlai"
+      },
+      {
+       "oddId": "312245973",
+       "value": "15/4",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245973~15/4&bet=1",
+       "player": "Florian Wirtz"
+      },
+      {
+       "oddId": "312245894",
+       "value": "15/4",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245894~15/4&bet=1",
+       "player": "Jack Grealish"
+      },
+      {
+       "oddId": "312245917",
+       "player": "Kiernan Dewsbury"
+      },
+      {
+       "oddId": "312245931",
+       "value": "15/4",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245931~15/4&bet=1",
+       "player": "Victor Munoz"
+      },
+      {
+       "oddId": "312245930",
+       "value": "5/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245930~5/1&bet=1",
+       "player": "Alexis Mac Allister"
+      },
+      {
+       "oddId": "312245924",
+       "value": "5/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245924~5/1&bet=1",
+       "player": "Carlos Alcaraz"
+      },
+      {
+       "oddId": "312246002",
+       "value": "5/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312246002~5/1&bet=1",
+       "player": "James McConnell"
+      },
+      {
+       "oddId": "312245994",
+       "value": "5/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245994~5/1&bet=1",
+       "player": "Trey Nyoni"
+      },
+      {
+       "oddId": "312246023",
+       "value": "5/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312246023~5/1&bet=1",
+       "player": "Tyler Dibling"
+      },
+      {
+       "oddId": "312245942",
+       "value": "6/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245942~6/1&bet=1",
+       "player": "Merlin Rohl"
+      },
+      {
+       "oddId": "312245944",
+       "value": "6/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245944~6/1&bet=1",
+       "player": "Ryan Gravenberch"
+      },
+      {
+       "oddId": "312246012",
+       "value": "13/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312246012~13/2&bet=1",
+       "player": "James Garner"
+      },
+      {
+       "oddId": "312245964",
+       "value": "7/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245964~7/1&bet=1",
+       "player": "Harrison Armstrong"
+      },
+      {
+       "oddId": "312245982",
+       "value": "7/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245982~7/1&bet=1",
+       "player": "Hayden Hackney"
+      },
+      {
+       "oddId": "312245955",
+       "value": "7/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245955~7/1&bet=1",
+       "player": "Wataru Endo"
+      },
+      {
+       "oddId": "312245920",
+       "value": "8/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245920~8/1&bet=1",
+       "player": "Jeremie Frimpong"
+      },
+      {
+       "oddId": "312245914",
+       "value": "8/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245914~8/1&bet=1",
+       "player": "Jeremy Jacquet"
+      },
+      {
+       "oddId": "312245978",
+       "value": "8/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245978~8/1&bet=1",
+       "player": "Konstantinos Tsimikas"
+      },
+      {
+       "oddId": "312245991",
+       "value": "8/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245991~8/1&bet=1",
+       "player": "Luke Chambers"
+      },
+      {
+       "oddId": "312245951",
+       "value": "8/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245951~8/1&bet=1",
+       "player": "Milos Kerkez"
+      },
+      {
+       "oddId": "312246004",
+       "value": "8/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312246004~8/1&bet=1",
+       "player": "Ronald Araujo"
+      },
+      {
+       "oddId": "312245984",
+       "value": "8/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245984~8/1&bet=1",
+       "player": "Virgil van Dijk"
+      },
+      {
+       "oddId": "312246025",
+       "player": "Ainsley Maitland"
+      },
+      {
+       "oddId": "312245968",
+       "value": "9/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245968~9/1&bet=1",
+       "player": "Christian Norgaard"
+      },
+      {
+       "oddId": "312245939",
+       "value": "9/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245939~9/1&bet=1",
+       "player": "Jake O'Brien"
+      },
+      {
+       "oddId": "312245957",
+       "value": "9/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245957~9/1&bet=1",
+       "player": "James Tarkowski"
+      },
+      {
+       "oddId": "312246038",
+       "value": "9/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312246038~9/1&bet=1",
+       "player": "Jarrad Branthwaite"
+      },
+      {
+       "oddId": "312245952",
+       "value": "9/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245952~9/1&bet=1",
+       "player": "Michael Keane"
+      },
+      {
+       "oddId": "312246032",
+       "value": "11/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312246032~11/1&bet=1",
+       "player": "Vitaliy Mykolenko"
+      },
+      {
+       "oddId": "312245933",
+       "value": "14/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245933~14/1&bet=1",
+       "player": "Joe Gomez"
+      }
+     ],
+     "preMatchLastGoalScorer": [
+      {
+       "oddId": "312245843",
+       "value": "5/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245843~5/1&bet=1",
+       "player": "Alexander Isak"
+      },
+      {
+       "oddId": "312245790",
+       "value": "11/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245790~11/2&bet=1",
+       "player": "Lewis Koumas"
+      },
+      {
+       "oddId": "312245823",
+       "value": "7/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245823~7/1&bet=1",
+       "player": "Bradley Barcola"
+      },
+      {
+       "oddId": "312245882",
+       "value": "7/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245882~7/1&bet=1",
+       "player": "Cody Gakpo"
+      },
+      {
+       "oddId": "312245804",
+       "value": "7/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245804~7/1&bet=1",
+       "player": "Jayden Danns"
+      },
+      {
+       "oddId": "312245818",
+       "value": "15/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245818~15/2&bet=1",
+       "player": "Federico Chiesa"
+      },
+      {
+       "oddId": "312245802",
+       "value": "15/2",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245802~15/2&bet=1",
+       "player": "Thierno Barry"
+      },
+      {
+       "oddId": "312245770",
+       "value": "9/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245770~9/1&bet=1",
+       "player": "Braiden Graham"
+      },
+      {
+       "oddId": "312245866",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245866~10/1&bet=1",
+       "player": "Rio Ngumoha"
+      },
+      {
+       "oddId": "312245852",
+       "value": "10/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245852~10/1&bet=1",
+       "player": "Tyrique George"
+      },
+      {
+       "oddId": "312245857",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245857~12/1&bet=1",
+       "player": "Brennan Johnson"
+      },
+      {
+       "oddId": "312245887",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245887~12/1&bet=1",
+       "player": "Dominik Szoboszlai"
+      },
+      {
+       "oddId": "312245786",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245786~12/1&bet=1",
+       "player": "Florian Wirtz"
+      },
+      {
+       "oddId": "312245851",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245851~12/1&bet=1",
+       "player": "Jack Grealish"
+      },
+      {
+       "oddId": "312245847",
+       "player": "Kiernan Dewsbury"
+      },
+      {
+       "oddId": "312245859",
+       "value": "12/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245859~12/1&bet=1",
+       "player": "Victor Munoz"
+      },
+      {
+       "oddId": "312245892",
+       "value": "14/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245892~14/1&bet=1",
+       "player": "No Goalscorer"
+      },
+      {
+       "oddId": "312245870",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245870~16/1&bet=1",
+       "player": "Alexis Mac Allister"
+      },
+      {
+       "oddId": "312245863",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245863~16/1&bet=1",
+       "player": "Carlos Alcaraz"
+      },
+      {
+       "oddId": "312245825",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245825~16/1&bet=1",
+       "player": "James McConnell"
+      },
+      {
+       "oddId": "312245809",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245809~16/1&bet=1",
+       "player": "Trey Nyoni"
+      },
+      {
+       "oddId": "312245836",
+       "value": "16/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245836~16/1&bet=1",
+       "player": "Tyler Dibling"
+      },
+      {
+       "oddId": "312245873",
+       "value": "18/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245873~18/1&bet=1",
+       "player": "Merlin Rohl"
+      },
+      {
+       "oddId": "312245876",
+       "value": "18/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245876~18/1&bet=1",
+       "player": "Ryan Gravenberch"
+      },
+      {
+       "oddId": "312245833",
+       "value": "20/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245833~20/1&bet=1",
+       "player": "James Garner"
+      },
+      {
+       "oddId": "312245796",
+       "value": "22/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245796~22/1&bet=1",
+       "player": "Harrison Armstrong"
+      },
+      {
+       "oddId": "312245815",
+       "value": "22/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245815~22/1&bet=1",
+       "player": "Hayden Hackney"
+      },
+      {
+       "oddId": "312245784",
+       "value": "22/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245784~22/1&bet=1",
+       "player": "Wataru Endo"
+      },
+      {
+       "oddId": "312245849",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245849~25/1&bet=1",
+       "player": "Jeremie Frimpong"
+      },
+      {
+       "oddId": "312245846",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245846~25/1&bet=1",
+       "player": "Jeremy Jacquet"
+      },
+      {
+       "oddId": "312245792",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245792~25/1&bet=1",
+       "player": "Konstantinos Tsimikas"
+      },
+      {
+       "oddId": "312245807",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245807~25/1&bet=1",
+       "player": "Luke Chambers"
+      },
+      {
+       "oddId": "312245773",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245773~25/1&bet=1",
+       "player": "Milos Kerkez"
+      },
+      {
+       "oddId": "312245831",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245831~25/1&bet=1",
+       "player": "Ronald Araujo"
+      },
+      {
+       "oddId": "312245820",
+       "value": "25/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245820~25/1&bet=1",
+       "player": "Virgil van Dijk"
+      },
+      {
+       "oddId": "312245841",
+       "player": "Ainsley Maitland"
+      },
+      {
+       "oddId": "312245799",
+       "value": "28/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245799~28/1&bet=1",
+       "player": "Christian Norgaard"
+      },
+      {
+       "oddId": "312245885",
+       "value": "28/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245885~28/1&bet=1",
+       "player": "Jake O'Brien"
+      },
+      {
+       "oddId": "312245778",
+       "value": "28/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245778~28/1&bet=1",
+       "player": "James Tarkowski"
+      },
+      {
+       "oddId": "312245829",
+       "value": "28/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245829~28/1&bet=1",
+       "player": "Jarrad Branthwaite"
+      },
+      {
+       "oddId": "312245762",
+       "value": "28/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245762~28/1&bet=1",
+       "player": "Michael Keane"
+      },
+      {
+       "oddId": "312245827",
+       "value": "33/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245827~33/1&bet=1",
+       "player": "Vitaliy Mykolenko"
+      },
+      {
+       "oddId": "312245879",
+       "value": "40/1",
+       "betSlipUrl": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_728984&bs=203559296-312245879~40/1&bet=1",
+       "player": "Joe Gomez"
+      }
+     ]
+    }
+   },
+   "links": [
+    {
+     "language": "en-US",
+     "rel": [
+      "home",
+      "desktop",
+      "bets",
+      "bet-365"
+     ],
+     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=203559296-310330844~15/4",
+     "text": "Home Bet",
+     "shortText": "Home Bet",
+     "isExternal": true,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "away",
+      "desktop",
+      "bets",
+      "bet-365"
+     ],
+     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=203559296-310330862~8/11",
+     "text": "Away Bet",
+     "shortText": "Away Bet",
+     "isExternal": true,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "draw",
+      "desktop",
+      "bets",
+      "bet-365"
+     ],
+     "href": "https://www.bet365.com/dl/sportsbookredirect?affiliate=365_307577&bet=1&bs=203559296-310330860~29/10",
+     "text": "Draw Bet",
+     "shortText": "Draw Bet",
+     "isExternal": true,
+     "isPremium": false
+    }
+   ]
+  }
+ ],
+ "hasOdds": false,
+ "rosters": [
+  {
+   "homeAway": "home",
+   "winner": false,
+   "team": {
+    "id": "368",
+    "abbreviation": "EVE",
+    "displayName": "Everton",
+    "color": "0606fa",
+    "alternateColor": "ffffff",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2024-01-04T17:49Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/368.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2024-01-04T17:52Z"
+     }
+    ]
+   }
+  },
+  {
+   "homeAway": "away",
+   "winner": false,
+   "team": {
+    "id": "364",
+    "abbreviation": "LIV",
+    "displayName": "Liverpool",
+    "color": "d11317",
+    "alternateColor": "FFFFFF",
+    "logos": [
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "default"
+      ],
+      "lastUpdated": "2026-02-18T19:33Z"
+     },
+     {
+      "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/364.png",
+      "width": 500,
+      "height": 500,
+      "alt": "",
+      "rel": [
+       "full",
+       "dark"
+      ],
+      "lastUpdated": "2026-02-18T19:36Z"
+     },
+     {
+      "href": "https://a.espncdn.com/guid/a47fbcec-c948-cf4c-9e41-3dfa37588c9c/logos/primary_logo_on_primary_color.png",
+      "width": 4096,
+      "height": 4096,
+      "alt": "",
+      "rel": [
+       "full",
+       "primary_logo_on_primary_color"
+      ],
+      "lastUpdated": "2026-02-18T20:03Z"
+     },
+     {
+      "href": "https://a.espncdn.com/guid/a47fbcec-c948-cf4c-9e41-3dfa37588c9c/logos/primary_logo_on_secondary_color.png",
+      "width": 4096,
+      "height": 4096,
+      "alt": "",
+      "rel": [
+       "full",
+       "primary_logo_on_secondary_color"
+      ],
+      "lastUpdated": "2026-02-18T20:03Z"
+     }
+    ]
+   }
+  }
+ ],
+ "header": {
+  "id": "401879229",
+  "uid": "s:600~l:700~e:401879229",
+  "season": {
+   "year": 2026,
+   "current": true,
+   "type": 14308,
+   "name": "2026-27 English Premier League"
+  },
+  "timeValid": true,
+  "competitions": [
+   {
+    "id": "401879229",
+    "uid": "s:600~l:700~e:401879229~c:401879229",
+    "date": "2026-11-29T12:00Z",
+    "neutralSite": false,
+    "conferenceCompetition": false,
+    "boxscoreAvailable": true,
+    "commentaryAvailable": false,
+    "liveAvailable": false,
+    "onWatchESPN": false,
+    "recent": true,
+    "wallclockAvailable": false,
+    "boxscoreSource": "full",
+    "playByPlaySource": "full",
+    "competitors": [
+     {
+      "id": "368",
+      "uid": "s:600~t:368",
+      "order": 0,
+      "homeAway": "home",
+      "winner": false,
+      "team": {
+       "id": "368",
+       "guid": "c531d4dd-ea53-c1fc-9c91-c7f8f31b5a40",
+       "uid": "s:600~t:368",
+       "location": "Everton",
+       "name": "Everton",
+       "nickname": "Toffees",
+       "abbreviation": "EVE",
+       "displayName": "Everton",
+       "shortDisplayName": "Everton",
+       "color": "0606fa",
+       "alternateColor": "ffffff",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2024-01-04T17:49Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/368.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2024-01-04T17:52Z"
+        }
+       ],
+       "groups": {
+        "name": "2026-27 English Premier League"
+       },
+       "links": [
+        {
+         "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+         "text": "Clubhouse"
+        }
+       ]
+      },
+      "record": [
+       {
+        "type": "total",
+        "summary": "4-4-3",
+        "displayValue": "4-4-3"
+       },
+       {
+        "type": "points",
+        "summary": "16",
+        "displayValue": "16"
+       }
+      ],
+      "possession": false,
+      "form": "LWWWL"
+     },
+     {
+      "id": "364",
+      "uid": "s:600~t:364",
+      "order": 1,
+      "homeAway": "away",
+      "winner": false,
+      "team": {
+       "id": "364",
+       "guid": "a47fbcec-c948-cf4c-9e41-3dfa37588c9c",
+       "uid": "s:600~t:364",
+       "location": "Liverpool",
+       "name": "Liverpool",
+       "nickname": "Reds",
+       "abbreviation": "LIV",
+       "displayName": "Liverpool",
+       "shortDisplayName": "Liverpool",
+       "color": "d11317",
+       "alternateColor": "FFFFFF",
+       "logos": [
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "default"
+         ],
+         "lastUpdated": "2026-02-18T19:33Z"
+        },
+        {
+         "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/364.png",
+         "width": 500,
+         "height": 500,
+         "alt": "",
+         "rel": [
+          "full",
+          "dark"
+         ],
+         "lastUpdated": "2026-02-18T19:36Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/a47fbcec-c948-cf4c-9e41-3dfa37588c9c/logos/primary_logo_on_primary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_primary_color"
+         ],
+         "lastUpdated": "2026-02-18T20:03Z"
+        },
+        {
+         "href": "https://a.espncdn.com/guid/a47fbcec-c948-cf4c-9e41-3dfa37588c9c/logos/primary_logo_on_secondary_color.png",
+         "width": 4096,
+         "height": 4096,
+         "alt": "",
+         "rel": [
+          "full",
+          "primary_logo_on_secondary_color"
+         ],
+         "lastUpdated": "2026-02-18T20:03Z"
+        }
+       ],
+       "groups": {
+        "name": "2026-27 English Premier League"
+       },
+       "links": [
+        {
+         "rel": [
+          "clubhouse",
+          "desktop",
+          "team"
+         ],
+         "href": "https://www.espn.com/soccer/club/_/id/364/liverpool",
+         "text": "Clubhouse"
+        }
+       ]
+      },
+      "record": [
+       {
+        "type": "total",
+        "summary": "6-3-2",
+        "displayValue": "6-3-2"
+       },
+       {
+        "type": "points",
+        "summary": "21",
+        "displayValue": "21"
+       }
+      ],
+      "possession": false,
+      "form": "WWWLL"
+     }
+    ],
+    "notes": [],
+    "status": {
+     "type": {
+      "id": "1",
+      "name": "STATUS_SCHEDULED",
+      "state": "pre",
+      "completed": false,
+      "description": "Scheduled",
+      "detail": "Sun, November 29th at 7:00 AM EST",
+      "shortDetail": "11/29 - 7:00 AM EST"
+     }
+    },
+    "odds": [
+     {
+      "awayTeamOdds": {
+       "favorite": true,
+       "underdog": false,
+       "moneyLine": -135,
+       "spreadOdds": -150.0,
+       "open": {
+        "favorite": true,
+        "pointSpread": {
+         "alternateDisplayValue": "-0.5",
+         "american": "-0.5"
+        },
+        "spread": {
+         "value": 1.9,
+         "displayValue": "10/11",
+         "alternateDisplayValue": "-110",
+         "decimal": 1.9,
+         "fraction": "10/11",
+         "american": "-110"
+        },
+        "moneyLine": {
+         "value": 2.05,
+         "displayValue": "21/20",
+         "alternateDisplayValue": "+105",
+         "decimal": 2.05,
+         "fraction": "21/20",
+         "american": "+105"
+        }
+       },
+       "current": {
+        "pointSpread": {
+         "alternateDisplayValue": "-0.5",
+         "american": "-0.5"
+        },
+        "spread": {
+         "value": 1.66,
+         "displayValue": "4/6",
+         "alternateDisplayValue": "-150",
+         "decimal": 1.66,
+         "fraction": "4/6",
+         "american": "-150"
+        },
+        "moneyLine": {
+         "value": 1.74,
+         "displayValue": "20/27",
+         "alternateDisplayValue": "-135",
+         "decimal": 1.74,
+         "fraction": "20/27",
+         "american": "-135"
+        }
+       },
+       "team": {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/seasons/2026/teams/364?lang=en&region=us"
+       }
+      },
+      "homeTeamOdds": {
+       "favorite": false,
+       "underdog": true,
+       "moneyLine": 370,
+       "spreadOdds": 110.0,
+       "open": {
+        "favorite": false,
+        "pointSpread": {
+         "alternateDisplayValue": "+0.5",
+         "american": "+0.5"
+        },
+        "spread": {
+         "value": 1.71,
+         "displayValue": "5/7",
+         "alternateDisplayValue": "-140",
+         "decimal": 1.71,
+         "fraction": "5/7",
+         "american": "-140"
+        },
+        "moneyLine": {
+         "value": 3.4,
+         "displayValue": "12/5",
+         "alternateDisplayValue": "+240",
+         "decimal": 3.4,
+         "fraction": "12/5",
+         "american": "+240"
+        }
+       },
+       "current": {
+        "pointSpread": {
+         "alternateDisplayValue": "+0.5",
+         "american": "+0.5"
+        },
+        "spread": {
+         "value": 2.1,
+         "displayValue": "11/10",
+         "alternateDisplayValue": "+110",
+         "decimal": 2.1,
+         "fraction": "11/10",
+         "american": "+110"
+        },
+        "moneyLine": {
+         "value": 4.7,
+         "displayValue": "37/10",
+         "alternateDisplayValue": "+370",
+         "decimal": 4.7,
+         "fraction": "37/10",
+         "american": "+370"
+        }
+       },
+       "team": {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/seasons/2026/teams/368?lang=en&region=us"
+       }
+      },
+      "current": {
+       "over": {
+        "value": 2.4,
+        "displayValue": "7/5",
+        "alternateDisplayValue": "+140",
+        "decimal": 2.4,
+        "fraction": "7/5",
+        "american": "+140"
+       },
+       "under": {
+        "value": 1.57,
+        "displayValue": "4/7",
+        "alternateDisplayValue": "-175",
+        "decimal": 1.57,
+        "fraction": "4/7",
+        "american": "-175"
+       },
+       "total": {
+        "alternateDisplayValue": "3.5",
+        "american": "3.5"
+       },
+       "draw": {
+        "value": 3.9,
+        "displayValue": "29/10",
+        "alternateDisplayValue": "+290",
+        "decimal": 3.9,
+        "fraction": "29/10",
+        "american": "+290"
+       }
+      },
+      "propBets": [
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       },
+       {
+        "type": {
+         "id": "37",
+         "name": "First Goalscorer"
+        }
+       }
+      ]
+     },
+     {
+      "awayTeamOdds": {
+       "team": {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/seasons/2026/teams/364?lang=en&region=us"
+       },
+       "odds": {
+        "summary": "8/11",
+        "value": 1.727,
+        "handicap": 0.0
+       }
+      },
+      "homeTeamOdds": {
+       "team": {
+        "$ref": "http://sports.core.api.espn.pvt/v2/sports/soccer/leagues/eng.1/seasons/2026/teams/368?lang=en&region=us"
+       },
+       "odds": {
+        "summary": "15/4",
+        "value": 4.75,
+        "handicap": 0.0
+       }
+      }
+     }
+    ],
+    "broadcasts": [
+     {
+      "type": {
+       "id": "1",
+       "shortName": "TV"
+      },
+      "market": {},
+      "media": {
+       "shortName": "USA Net"
+      },
+      "lang": "en",
+      "region": "us",
+      "isNational": false
+     },
+     {
+      "type": {
+       "id": "4",
+       "shortName": "STREAMING"
+      },
+      "market": {},
+      "media": {
+       "shortName": "Universo"
+      },
+      "lang": "en",
+      "region": "us",
+      "isNational": false
+     }
+    ],
+    "groups": {
+     "id": "1",
+     "name": "English Premiership 2001-2002",
+     "abbreviation": "2001-2002"
+    },
+    "isFinal": false,
+    "isThirdPlace": false,
+    "altGameNote": "Premier League",
+    "boxscoreMinutes": false,
+    "shotMapAvailable": true
+   }
+  ],
+  "links": [
+   {
+    "rel": [
+     "summary",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everton",
+    "text": "Summary",
+    "shortText": "Summary",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "odds",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/soccer/odds/_/gameId/401879229",
+    "text": "Odds",
+    "shortText": "Odds",
+    "isExternal": false,
+    "isPremium": false
+   }
+  ],
+  "league": {
+   "id": "700",
+   "uid": "s:600~l:700",
+   "name": "English Premier League",
+   "abbreviation": "Premier League",
+   "shortName": "Premier League",
+   "midsizeName": "ENG.1",
+   "slug": "eng.1",
+   "isTournament": false,
+   "links": [
+    {
+     "rel": [
+      "index",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/league/_/name/eng.1",
+     "text": "Index"
+    },
+    {
+     "rel": [
+      "index",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:700",
+     "text": "Index"
+    },
+    {
+     "rel": [
+      "schedule",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/schedule/_/league/eng.1",
+     "text": "Schedule"
+    },
+    {
+     "rel": [
+      "schedule",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:700&section=scores",
+     "text": "Schedule"
+    },
+    {
+     "rel": [
+      "standings",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/table/_/league/eng.1",
+     "text": "Standings"
+    },
+    {
+     "rel": [
+      "standings",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:700&section=standings",
+     "text": "Standings"
+    },
+    {
+     "rel": [
+      "scores",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/scoreboard/_/league/eng.1",
+     "text": "Scores"
+    },
+    {
+     "rel": [
+      "scores",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:700&section=scores",
+     "text": "Scores"
+    },
+    {
+     "rel": [
+      "stats",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/stats/_/league/eng.1",
+     "text": "Stats"
+    },
+    {
+     "rel": [
+      "stats",
+      "sportscenter",
+      "app",
+      "league"
+     ],
+     "href": "sportscenter://x-callback-url/showClubhouse?uid=s:600~l:700&section=stats",
+     "text": "Stats"
+    },
+    {
+     "rel": [
+      "teams",
+      "desktop",
+      "league"
+     ],
+     "href": "https://www.espn.com/soccer/teams/_/league/eng.1",
+     "text": "Teams"
+    }
+   ],
+   "logos": [
+    {
+     "href": "https://a.espncdn.com/i/leaguelogos/soccer/500/23.png",
+     "rel": [
+      "full",
+      "default"
+     ]
+    },
+    {
+     "href": "https://a.espncdn.com/i/leaguelogos/soccer/500-dark/23.png",
+     "rel": [
+      "full",
+      "dark"
+     ]
+    }
+   ]
+  },
+  "linksv4": [
+   {
+    "rel": [
+     "summary",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/soccer/match/_/gameId/401879229/liverpool-everton",
+    "text": "Gamecast",
+    "shortText": "Summary",
+    "isExternal": false,
+    "isPremium": false
+   },
+   {
+    "rel": [
+     "odds",
+     "desktop",
+     "event"
+    ],
+    "href": "https://www.espn.com/soccer/odds/_/gameId/401879229",
+    "text": "Odds",
+    "shortText": "Odds",
+    "isExternal": false,
+    "isPremium": false
+   }
+  ]
+ },
+ "wallclockAvailable": false,
+ "ticketsInfo": {
+  "tickets": [
+   {
+    "ticketName": "All ENG.1 Tickets",
+    "ticketLink": "https://www.vividseats.com/eng.1-soccer/?wsUser=717",
+    "type": "league"
+   },
+   {
+    "ticketName": "All Everton Tickets",
+    "ticketLink": "https://www.vividseats.com/eng.1-soccer/everton-tickets.html?wsUser=717",
+    "type": "team"
+   },
+   {
+    "ticketName": "11/29 vs Liverpool 75 tickets left",
+    "ticketLink": "https://www.vividseats.com/everton-fc-tickets-goodison-park-11-28-2026--sports-soccer/production/7188623?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "12/2 @ Aston Villa 1284 tickets left",
+    "ticketLink": "https://www.vividseats.com/aston-villa-fc-tickets-villa-park-12-2-2026--sports-soccer/production/7188639?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "12/6 vs Fulham 1146 tickets left",
+    "ticketLink": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-5-2026--sports-soccer/production/7188663?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "12/13 @ Brighton & Hove Albion 43 tickets left",
+    "ticketLink": "https://www.vividseats.com/brighton-and-hove-albion-fc-tickets-american-express-community-stadium-12-12-2026--sports-soccer/production/7188675?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "12/20 @ Nottingham Forest 58 tickets left",
+    "ticketLink": "https://www.vividseats.com/nottingham-forest-fc-tickets-the-city-ground-12-19-2026--sports-soccer/production/7188703?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "12/26 vs Sunderland 1160 tickets left",
+    "ticketLink": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-26-2026--sports-soccer/production/7188713?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "12/29 vs Manchester City 682 tickets left",
+    "ticketLink": "https://www.vividseats.com/everton-fc-tickets-goodison-park-12-30-2026--sports-soccer/production/7188733?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "1/1 @ Leeds United 83 tickets left",
+    "ticketLink": "https://www.vividseats.com/leeds-united-fc-tickets-elland-road-1-2-2027--sports-soccer/production/7188755?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "1/5 vs Aston Villa 687 tickets left",
+    "ticketLink": "https://www.vividseats.com/everton-fc-tickets-goodison-park-1-6-2027--sports-soccer/production/7188767?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "1/16 @ Coventry City 18 tickets left",
+    "ticketLink": "https://www.vividseats.com/coventry-city-fc-tickets-coventry-building-society-arena-1-16-2027--sports-soccer/production/7188789?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "1/24 vs Brentford 779 tickets left",
+    "ticketLink": "https://www.vividseats.com/everton-fc-tickets-goodison-park-1-23-2027--sports-soccer/production/7188803?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "1/30 @ Liverpool 1005 tickets left",
+    "ticketLink": "https://www.vividseats.com/liverpool-fc-tickets-anfield-stadium-1-30-2027--sports-soccer/production/7188829?wsUser=717",
+    "type": "event"
+   },
+   {
+    "ticketName": "2/10 vs Leeds United 780 tickets left",
+    "ticketLink": "https://www.vividseats.com/everton-fc-tickets-goodison-park-2-10-2027--sports-soccer/production/7188859?wsUser=717",
+    "type": "event"
+   }
+  ],
+  "seatSituation": {
+   "opponentTeamName": "Liverpool",
+   "currentTeamName": "Everton",
+   "venueName": "Hill Dickinson Stadium",
+   "summary": "Tickets as low as $153",
+   "date": "2026-11-29T12:00Z",
+   "dateDay": "Sun",
+   "homeAway": "home",
+   "eventLink": "https://www.vividseats.com/everton-fc-tickets-goodison-park-11-28-2026--sports-soccer/production/7188623?wsUser=717",
+   "venueLink": "https://www.vividseats.com/venues/hill-dickinson-stadium-tickets.html?wsUser=717",
+   "genericLink": "https://www.vividseats.com/?wsUser=717",
+   "teamLink": "https://www.vividseats.com/eng.1-soccer/everton-tickets.html?wsUser=717",
+   "timeValid": true
+  }
+ },
+ "seasonseries": [
+  {
+   "type": "head-to-head",
+   "title": "Everton vs. Liverpool",
+   "summary": "LIV leads series 3-1-1",
+   "completed": false,
+   "totalCompetitions": 5,
+   "seriesLabel": "Head-to-Head",
+   "seriesScore": "1-1-3",
+   "shortSummary": "Last 5 Matchups",
+   "events": [
+    {
+     "id": "740925",
+     "uid": "s:600~l:700~e:740925~c:740925",
+     "date": "2026-04-19T13:00:00Z",
+     "timeValid": true,
+     "status": "post",
+     "statusType": {
+      "id": "28",
+      "name": "STATUS_FULL_TIME",
+      "state": "post",
+      "completed": true,
+      "description": "Full Time",
+      "detail": "FT",
+      "shortDetail": "FT"
+     },
+     "neutralSite": false,
+     "competitors": [
+      {
+       "homeAway": "home",
+       "winner": false,
+       "team": {
+        "id": "368",
+        "uid": "s:600~t:368",
+        "displayName": "Everton",
+        "abbreviation": "EVE",
+        "links": [
+         {
+          "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+          "text": "Clubhouse"
+         },
+         {
+          "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
+          "text": "Fixtures"
+         }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2024-01-04T17:49Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/368.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2024-01-04T17:52Z"
+         }
+        ]
+       },
+       "score": "1"
+      },
+      {
+       "homeAway": "away",
+       "winner": true,
+       "team": {
+        "id": "364",
+        "uid": "s:600~t:364",
+        "displayName": "Liverpool",
+        "abbreviation": "LIV",
+        "links": [
+         {
+          "href": "https://www.espn.com/soccer/club/_/id/364/liverpool",
+          "text": "Clubhouse"
+         },
+         {
+          "href": "https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool",
+          "text": "Fixtures"
+         }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2026-02-18T19:33Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/364.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2026-02-18T19:36Z"
+         }
+        ]
+       },
+       "score": "2"
+      }
+     ],
+     "links": [
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/soccer/match/_/gameId/740925/liverpool-everton",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "mobile",
+        "event"
+       ],
+       "href": "https://m.espn.com/soccer/match?gameId=740925&action=summary",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=soccer&leagueAbbrev=eng.1&gameId=740925",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "livestandings",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/soccer/table/_/gameId/740925",
+       "text": "Live Table",
+       "shortText": "Live Table",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ],
+     "competitionName": "2025-26 English Premier League"
+    },
+    {
+     "id": "740641",
+     "uid": "s:600~l:700~e:740641~c:740641",
+     "date": "2025-09-20T11:30:00Z",
+     "timeValid": true,
+     "status": "post",
+     "statusType": {
+      "id": "28",
+      "name": "STATUS_FULL_TIME",
+      "state": "post",
+      "completed": true,
+      "description": "Full Time",
+      "detail": "FT",
+      "shortDetail": "FT"
+     },
+     "neutralSite": false,
+     "competitors": [
+      {
+       "homeAway": "home",
+       "winner": true,
+       "team": {
+        "id": "364",
+        "uid": "s:600~t:364",
+        "displayName": "Liverpool",
+        "abbreviation": "LIV",
+        "links": [
+         {
+          "href": "https://www.espn.com/soccer/club/_/id/364/liverpool",
+          "text": "Clubhouse"
+         },
+         {
+          "href": "https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool",
+          "text": "Fixtures"
+         }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2026-02-18T19:33Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/364.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2026-02-18T19:36Z"
+         }
+        ]
+       },
+       "score": "2"
+      },
+      {
+       "homeAway": "away",
+       "winner": false,
+       "team": {
+        "id": "368",
+        "uid": "s:600~t:368",
+        "displayName": "Everton",
+        "abbreviation": "EVE",
+        "links": [
+         {
+          "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+          "text": "Clubhouse"
+         },
+         {
+          "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
+          "text": "Fixtures"
+         }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2024-01-04T17:49Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/368.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2024-01-04T17:52Z"
+         }
+        ]
+       },
+       "score": "1"
+      }
+     ],
+     "links": [
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/soccer/match/_/gameId/740641/everton-liverpool",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "mobile",
+        "event"
+       ],
+       "href": "https://m.espn.com/soccer/match?gameId=740641&action=summary",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=soccer&leagueAbbrev=eng.1&gameId=740641",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "livestandings",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/soccer/table/_/gameId/740641",
+       "text": "Live Table",
+       "shortText": "Live Table",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ],
+     "competitionName": "2025-26 English Premier League"
+    },
+    {
+     "id": "704575",
+     "uid": "s:600~l:700~e:704575~c:704575",
+     "date": "2025-04-02T19:00:00Z",
+     "timeValid": true,
+     "status": "post",
+     "statusType": {
+      "id": "28",
+      "name": "STATUS_FULL_TIME",
+      "state": "post",
+      "completed": true,
+      "description": "Full Time",
+      "detail": "FT",
+      "shortDetail": "FT"
+     },
+     "neutralSite": false,
+     "competitors": [
+      {
+       "homeAway": "home",
+       "winner": true,
+       "team": {
+        "id": "364",
+        "uid": "s:600~t:364",
+        "displayName": "Liverpool",
+        "abbreviation": "LIV",
+        "links": [
+         {
+          "href": "https://www.espn.com/soccer/club/_/id/364/liverpool",
+          "text": "Clubhouse"
+         },
+         {
+          "href": "https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool",
+          "text": "Fixtures"
+         }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2026-02-18T19:33Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/364.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2026-02-18T19:36Z"
+         }
+        ]
+       },
+       "score": "1"
+      },
+      {
+       "homeAway": "away",
+       "winner": false,
+       "team": {
+        "id": "368",
+        "uid": "s:600~t:368",
+        "displayName": "Everton",
+        "abbreviation": "EVE",
+        "links": [
+         {
+          "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+          "text": "Clubhouse"
+         },
+         {
+          "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
+          "text": "Fixtures"
+         }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2024-01-04T17:49Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/368.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2024-01-04T17:52Z"
+         }
+        ]
+       },
+       "score": "0"
+      }
+     ],
+     "links": [
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/soccer/match/_/gameId/704575/everton-liverpool",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "mobile",
+        "event"
+       ],
+       "href": "https://m.espn.com/soccer/match?gameId=704575&action=summary",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=soccer&leagueAbbrev=eng.1&gameId=704575",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "livestandings",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/soccer/table/_/gameId/704575",
+       "text": "Live Table",
+       "shortText": "Live Table",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ],
+     "competitionName": "2024-25 English Premier League"
+    },
+    {
+     "id": "704425",
+     "uid": "s:600~l:700~e:704425~c:704425",
+     "date": "2025-02-12T19:30:00Z",
+     "timeValid": true,
+     "status": "post",
+     "statusType": {
+      "id": "28",
+      "name": "STATUS_FULL_TIME",
+      "state": "post",
+      "completed": true,
+      "description": "Full Time",
+      "detail": "FT",
+      "shortDetail": "FT"
+     },
+     "neutralSite": false,
+     "competitors": [
+      {
+       "homeAway": "home",
+       "winner": false,
+       "team": {
+        "id": "368",
+        "uid": "s:600~t:368",
+        "displayName": "Everton",
+        "abbreviation": "EVE",
+        "links": [
+         {
+          "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+          "text": "Clubhouse"
+         },
+         {
+          "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
+          "text": "Fixtures"
+         }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2024-01-04T17:49Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/368.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2024-01-04T17:52Z"
+         }
+        ]
+       },
+       "score": "2"
+      },
+      {
+       "homeAway": "away",
+       "winner": false,
+       "team": {
+        "id": "364",
+        "uid": "s:600~t:364",
+        "displayName": "Liverpool",
+        "abbreviation": "LIV",
+        "links": [
+         {
+          "href": "https://www.espn.com/soccer/club/_/id/364/liverpool",
+          "text": "Clubhouse"
+         },
+         {
+          "href": "https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool",
+          "text": "Fixtures"
+         }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2026-02-18T19:33Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/364.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2026-02-18T19:36Z"
+         }
+        ]
+       },
+       "score": "2"
+      }
+     ],
+     "links": [
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/soccer/match/_/gameId/704425/liverpool-everton",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "mobile",
+        "event"
+       ],
+       "href": "https://m.espn.com/soccer/match?gameId=704425&action=summary",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=soccer&leagueAbbrev=eng.1&gameId=704425",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "livestandings",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/soccer/table/_/gameId/704425",
+       "text": "Live Table",
+       "shortText": "Live Table",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ],
+     "competitionName": "2024-25 English Premier League"
+    },
+    {
+     "id": "671314",
+     "uid": "s:600~l:700~e:671314~c:671314",
+     "date": "2024-04-24T19:00:00Z",
+     "timeValid": true,
+     "status": "post",
+     "statusType": {
+      "id": "28",
+      "name": "STATUS_FULL_TIME",
+      "state": "post",
+      "completed": true,
+      "description": "Full Time",
+      "detail": "FT",
+      "shortDetail": "FT"
+     },
+     "neutralSite": false,
+     "competitors": [
+      {
+       "homeAway": "home",
+       "winner": true,
+       "team": {
+        "id": "368",
+        "uid": "s:600~t:368",
+        "displayName": "Everton",
+        "abbreviation": "EVE",
+        "links": [
+         {
+          "href": "https://www.espn.com/soccer/club/_/id/368/everton",
+          "text": "Clubhouse"
+         },
+         {
+          "href": "https://www.espn.com/soccer/team/fixtures/_/id/368/everton",
+          "text": "Fixtures"
+         }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2024-01-04T17:49Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/368.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2024-01-04T17:52Z"
+         }
+        ]
+       },
+       "score": "2"
+      },
+      {
+       "homeAway": "away",
+       "winner": false,
+       "team": {
+        "id": "364",
+        "uid": "s:600~t:364",
+        "displayName": "Liverpool",
+        "abbreviation": "LIV",
+        "links": [
+         {
+          "href": "https://www.espn.com/soccer/club/_/id/364/liverpool",
+          "text": "Clubhouse"
+         },
+         {
+          "href": "https://www.espn.com/soccer/team/fixtures/_/id/364/liverpool",
+          "text": "Fixtures"
+         }
+        ],
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2026-02-18T19:33Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/soccer/500-dark/364.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2026-02-18T19:36Z"
+         }
+        ]
+       },
+       "score": "0"
+      }
+     ],
+     "links": [
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/soccer/match/_/gameId/671314/liverpool-everton",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "mobile",
+        "event"
+       ],
+       "href": "https://m.espn.com/soccer/match?gameId=671314&action=summary",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "summary",
+        "sportscenter",
+        "app",
+        "event"
+       ],
+       "href": "sportscenter://x-callback-url/showGame?sportName=soccer&leagueAbbrev=eng.1&gameId=671314",
+       "text": "Summary",
+       "shortText": "Summary",
+       "isExternal": false,
+       "isPremium": false
+      },
+      {
+       "language": "en-US",
+       "rel": [
+        "livestandings",
+        "desktop",
+        "event"
+       ],
+       "href": "https://www.espn.com/soccer/table/_/gameId/671314",
+       "text": "Live Table",
+       "shortText": "Live Table",
+       "isExternal": false,
+       "isPremium": false
+      }
+     ],
+     "competitionName": "2023-24 English Premier League"
+    }
+   ]
+  }
+ ],
+ "meta": {
+  "gp_topic": "gp-soccer-eng.1-401879229",
+  "gameSwitcherEnabled": true,
+  "picker_topic": "picker-soccer-eng.1",
+  "gameState": "pre"
+ }
+}

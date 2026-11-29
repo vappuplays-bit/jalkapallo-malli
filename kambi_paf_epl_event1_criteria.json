@@ -1,0 +1,3492 @@
+[
+ {
+  "n": 70,
+  "label": "Player's fouls conceded (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1300,
+    "participant": "Jacob Murphy",
+    "type": "OT_OVER",
+    "participantId": 1002209314,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 67,
+  "label": "Player's shots (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1830,
+    "participant": "Fabian Schär",
+    "type": "OT_OVER",
+    "participantId": 1001495559,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 46,
+  "label": "Player's shots on target (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1450,
+    "participant": "Diego Gómez",
+    "type": "OT_OVER",
+    "participantId": 1030025680,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "label": "To give an assist (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 3000,
+    "participant": "Pascal Gross",
+    "type": "OT_YES",
+    "participantId": 1002779624,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "label": "1st Goalscorer",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 35000,
+    "participant": "Nico Gonzalez",
+    "type": "OT_YES",
+    "participantId": 1008000685,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "label": "To Get a Card",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 2750,
+    "participant": "Nico Gonzalez",
+    "type": "OT_YES",
+    "participantId": 1008000685,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "label": "To score or give an assist (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 2050,
+    "participant": "Diego Gómez",
+    "type": "OT_YES",
+    "participantId": 1030025680,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "label": "To Score",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 3500,
+    "participant": "Pascal Gross",
+    "type": "OT_YES",
+    "participantId": 1002779624,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "label": "To Get a Red Card",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 25000,
+    "participant": "Jacob Murphy",
+    "type": "OT_YES",
+    "participantId": 1002209314,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 28,
+  "label": "To Score or Get a Card",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 2450,
+    "participant": "Dan Burn",
+    "type": "OT_YES",
+    "participantId": 1001678607,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 20,
+  "label": "To score at least 2 goals",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 2000,
+    "odds": 56000,
+    "participant": "Ferdi Kadioglu",
+    "type": "OT_YES",
+    "participantId": 1003443153,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "label": "To score from a header",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 14000,
+    "participant": "Dan Burn",
+    "type": "OT_YES",
+    "participantId": 1001678607,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 16,
+  "label": "To score from outside the penalty box",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 12000,
+    "participant": "Yasin Ayari",
+    "type": "OT_YES",
+    "participantId": 1008194256,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 15,
+  "label": "Player’s Shots on Target - 1st Half (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1950,
+    "participant": "Georginio Rutter",
+    "type": "OT_OVER",
+    "participantId": 1004910556,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "label": "Asian Handicap",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Asian Handicap",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Brighton",
+    "englishLabel": "Brighton",
+    "line": -1250,
+    "odds": 2050,
+    "participant": "Brighton",
+    "type": "OT_UNTYPED",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "Newcastle United",
+    "englishLabel": "Newcastle United",
+    "line": 1250,
+    "odds": 1720,
+    "participant": "Newcastle United",
+    "type": "OT_UNTYPED",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "label": "Player To Score 0:00-14:59",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 17000,
+    "participant": "Yasin Ayari",
+    "type": "OT_YES",
+    "participantId": 1008194256,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "label": "Total Corners by Brighton",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 6500,
+    "odds": 2160,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 6500,
+    "odds": 1600,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "label": "Total Corners",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 9500,
+    "odds": 2200,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 9500,
+    "odds": 1580,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 9,
+  "label": "Player To Score - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 7000,
+    "participant": "Yasin Ayari",
+    "type": "OT_YES",
+    "participantId": 1008194256,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "label": "Asian Handicap - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Asian Handicap",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Brighton",
+    "englishLabel": "Brighton",
+    "line": -250,
+    "odds": 1610,
+    "participant": "Brighton",
+    "type": "OT_UNTYPED",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "Newcastle United",
+    "englishLabel": "Newcastle United",
+    "line": 250,
+    "odds": 2180,
+    "participant": "Newcastle United",
+    "type": "OT_UNTYPED",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Asian Total",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Asian Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 3500,
+    "odds": 2300,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 3500,
+    "odds": 1580,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Total Goals",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 1540,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 2500,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Total Corners by Newcastle United",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 5500,
+    "odds": 3150,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 5500,
+    "odds": 1300,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Total Shots (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 31500,
+    "odds": 2750,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 31500,
+    "odds": 1340,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "label": "Corners 3-Way Handicap",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "3-Way Handicap",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": -1000,
+    "odds": 1660,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": -1000,
+    "odds": 7000,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": -1000,
+    "odds": 2320,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "label": "Total Shots on Target (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 9500,
+    "odds": 1760,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 9500,
+    "odds": 1840,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "To score at least 3 goals",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 3000,
+    "odds": 23000,
+    "participant": "Charalampos Kostoulas",
+    "type": "OT_YES",
+    "participantId": 1030190565,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Asian Total - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Asian Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 2230,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 1500,
+    "odds": 1580,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Goalkeeper Saves (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 6500,
+    "odds": 1840,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Total Shots on Target by Brighton (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 4500,
+    "odds": 1270,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 4500,
+    "odds": 3050,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Total Cards",
+  "occurrence": "CARDS",
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 4500,
+    "odds": 1930,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 4500,
+    "odds": 1750,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Total Goals by Brighton",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 1450,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 1500,
+    "odds": 2550,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Goalkeeper Saves - Newcastle United (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 1270,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Either Player To Score",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Head to Head",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Yasin Ayari || Diego Gómez",
+    "englishLabel": "Yasin Ayari || Diego Gómez",
+    "line": null,
+    "odds": 2050,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Either Player to Score First",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Head to Head",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Yasin Ayari || Diego Gómez",
+    "englishLabel": "Yasin Ayari || Diego Gómez",
+    "line": null,
+    "odds": 4200,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Handicap",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Handicap",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "Brighton",
+    "englishLabel": "Brighton",
+    "line": -500,
+    "odds": 1470,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "Newcastle United",
+    "englishLabel": "Newcastle United",
+    "line": 500,
+    "odds": 2500,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Total Shots on Target by Newcastle United (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 3500,
+    "odds": 1890,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 3500,
+    "odds": 1720,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Total Goals - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1250,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 500,
+    "odds": 3600,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Total Cards - Newcastle United",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 1930,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 1750,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Total Cards - Brighton",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 2700,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 1380,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "3-Way Handicap",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "3-Way Handicap",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": -3000,
+    "odds": 8000,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": -3000,
+    "odds": 6500,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": -3000,
+    "odds": 1180,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Total Shots by Brighton (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 17500,
+    "odds": 1700,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 17500,
+    "odds": 1900,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Total Fouls conceded (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 28500,
+    "odds": 1870,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Goalkeeper Saves - Brighton (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 3500,
+    "odds": 3150,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Goals by Brighton - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 3500,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 1500,
+    "odds": 1240,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Goals by Newcastle United",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1450,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 500,
+    "odds": 2550,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Goals - 2nd Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 1300,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 3200,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Corners By Brighton - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 3500,
+    "odds": 2480,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 3500,
+    "odds": 1410,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Goals by Brighton - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 2600,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 1500,
+    "odds": 1450,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "3-Way Handicap - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "3-Way Handicap",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": 1000,
+    "odds": 1140,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": 1000,
+    "odds": 5750,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": 1000,
+    "odds": 15000,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Corners - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 5500,
+    "odds": 2380,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 5500,
+    "odds": 1440,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Fouls conceded by Newcastle United (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 15500,
+    "odds": 2050,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Fouls conceded by Brighton (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 13500,
+    "odds": 1900,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Cards 3-Way Handicap",
+  "occurrence": "CARDS",
+  "lifetime": "FULL_TIME",
+  "type": "3-Way Handicap",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": 1000,
+    "odds": 1830,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": 1000,
+    "odds": 3900,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": 1000,
+    "odds": 2650,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "To score most goals",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Head to Head",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Diego Gómez",
+    "englishLabel": "Diego Gómez",
+    "line": null,
+    "odds": 3700,
+    "participant": "Diego Gómez",
+    "type": "OT_UNTYPED",
+    "participantId": 1030025680,
+    "status": "OPEN"
+   },
+   {
+    "label": "Same amount of goals",
+    "englishLabel": "Same amount of goals",
+    "line": null,
+    "odds": 1450,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Yasin Ayari",
+    "englishLabel": "Yasin Ayari",
+    "line": null,
+    "odds": 5800,
+    "participant": "Yasin Ayari",
+    "type": "OT_UNTYPED",
+    "participantId": 1008194256,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Goals by Newcastle United - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 8500,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 1500,
+    "odds": 1020,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Corners By Newcastle United - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 2750,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 1330,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Goals by Newcastle United - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 2050,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 500,
+    "odds": 1680,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Offsides (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 3500,
+    "odds": 1320,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Corners By Newcastle United - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 1470,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 1500,
+    "odds": 2300,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Offsides by Newcastle United (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 2550,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Shots by Newcastle United (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 10500,
+    "odds": 2050,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 10500,
+    "odds": 1600,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Corners By Brighton - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 1550,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 2120,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "To score at least 4 goals",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 4000,
+    "odds": 81000,
+    "participant": "Charalampos Kostoulas",
+    "type": "OT_YES",
+    "participantId": 1030190565,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Correct Score",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Correct Score",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "4-1",
+    "englishLabel": "4-1",
+    "line": null,
+    "odds": 16000,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2-1",
+    "englishLabel": "2-1",
+    "line": null,
+    "odds": 7500,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "1-1",
+    "englishLabel": "1-1",
+    "line": null,
+    "odds": 8000,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Corners",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1470,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 8000,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 3000,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Red Card given",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 4400,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1160,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Both Teams To Score - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 3700,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1190,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Newcastle United to Win and Both Teams To Score",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 7000,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Both Teams To Score",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 1600,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 2230,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Next Corner, No Corner No Bet (1)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1530,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 2280,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Brighton to Win and Both Teams To Score",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 2700,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Double Chance - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Double Chance",
+  "outcomes": "OT_CROSS_OR_TWO|OT_ONE_OR_CROSS|OT_ONE_OR_TWO",
+  "example": [
+   {
+    "label": "1X",
+    "englishLabel": "1X",
+    "line": null,
+    "odds": 1120,
+    "participant": null,
+    "type": "OT_ONE_OR_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "12",
+    "englishLabel": "12",
+    "line": null,
+    "odds": 1410,
+    "participant": null,
+    "type": "OT_ONE_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "X2",
+    "englishLabel": "X2",
+    "line": null,
+    "odds": 1720,
+    "participant": null,
+    "type": "OT_CROSS_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Brighton given a Red Card",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 8000,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1050,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 5800,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Brighton to Win to Nil",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 2750,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Cards",
+  "occurrence": "CARDS",
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 2800,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 3900,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1750,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 2550,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "2nd Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1820,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 3050,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 4700,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Full Time",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1550,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 4350,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 6000,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Correct Score - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Correct Score",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "2-0",
+    "englishLabel": "2-0",
+    "line": null,
+    "odds": 6750,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "0-0",
+    "englishLabel": "0-0",
+    "line": null,
+    "odds": 3650,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "3-1",
+    "englishLabel": "3-1",
+    "line": null,
+    "odds": 29000,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Full Time - 2UP",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1460,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 4900,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Shots on Target (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1260,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 7000,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 4300,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Interval Winner - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 9000,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 1090,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 16000,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Both Teams To Score - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 2750,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1350,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Draw No Bet - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1270,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 3250,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Draw No Bet",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1190,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 4000,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "First Goal (Draw: No Goals)",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1440,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 16000,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 3000,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Goal in Both Halves",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 1420,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 2500,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Brighton to Win At Least One Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 1250,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 3450,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Half Time",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1970,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 2600,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 5100,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Newcastle United given a Red Card",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 6100,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1080,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Newcastle United to Win At Least One Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 2700,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1380,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Double Chance",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Double Chance",
+  "outcomes": "OT_CROSS_OR_TWO|OT_ONE_OR_CROSS|OT_ONE_OR_TWO",
+  "example": [
+   {
+    "label": "1X",
+    "englishLabel": "1X",
+    "line": null,
+    "odds": 1130,
+    "participant": null,
+    "type": "OT_ONE_OR_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "12",
+    "englishLabel": "12",
+    "line": null,
+    "odds": 1190,
+    "participant": null,
+    "type": "OT_ONE_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "X2",
+    "englishLabel": "X2",
+    "line": null,
+    "odds": 2500,
+    "participant": null,
+    "type": "OT_CROSS_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Newcastle United to Win to Nil",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 9000,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Half Time/Full Time",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "HT/FT",
+  "outcomes": "OT_CROSS_CROSS|OT_CROSS_ONE|OT_CROSS_TWO|OT_ONE_CROSS|OT_ONE_ONE|OT_ONE_TWO|OT_TWO_CROSS|OT_TWO_ONE|OT_TWO_TWO",
+  "example": [
+   {
+    "label": "2/2",
+    "englishLabel": "2/2",
+    "line": null,
+    "odds": 9500,
+    "participant": null,
+    "type": "OT_TWO_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "1/1",
+    "englishLabel": "1/1",
+    "line": null,
+    "odds": 2200,
+    "participant": null,
+    "type": "OT_ONE_ONE",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "1/X",
+    "englishLabel": "1/X",
+    "line": null,
+    "odds": 14000,
+    "participant": null,
+    "type": "OT_ONE_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Double Chance - 2nd Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Double Chance",
+  "outcomes": "OT_CROSS_OR_TWO|OT_ONE_OR_CROSS|OT_ONE_OR_TWO",
+  "example": [
+   {
+    "label": "1X",
+    "englishLabel": "1X",
+    "line": null,
+    "odds": 1140,
+    "participant": null,
+    "type": "OT_ONE_OR_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "12",
+    "englishLabel": "12",
+    "line": null,
+    "odds": 1300,
+    "participant": null,
+    "type": "OT_ONE_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "X2",
+    "englishLabel": "X2",
+    "line": null,
+    "odds": 1860,
+    "participant": null,
+    "type": "OT_CROSS_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Interval Winner - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 3950,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 1400,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 8000,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Own goal",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 7500,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Draw No Bet - 2nd Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1280,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 3250,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Woodwork to be Hit in the Match (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 1500,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Corners - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1570,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 4900,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 2950,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Offsides by Brighton (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 1850,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals By Brighton - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 3400,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals By Brighton - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 7500,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Newcastle United - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 2120,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals By Newcastle United - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 13000,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals By Newcastle United - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 5750,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 5500,
+    "odds": 1830,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 5500,
+    "odds": 1760,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Corners - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1630,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 5500,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 2650,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Brighton - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1580,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Interval - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 2280,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Interval - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 1980,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Cards - 1st Half",
+  "occurrence": "CARDS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 3150,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 2280,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 2350,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Brighton to Hit the Woodwork in the Match (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 1920,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Cards - 2nd Half",
+  "occurrence": "CARDS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 2800,
+    "participant": "Brighton",
+    "type": "OT_ONE",
+    "participantId": 1000074063,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 3250,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1920,
+    "participant": "Newcastle United",
+    "type": "OT_TWO",
+    "participantId": 1000000044,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Newcastle United to Hit the Woodwork in the Match (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 3100,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Newcastle United - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 4600,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Brighton - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 3300,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "To have most Shots on Target (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Head to Head",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Pascal Gross",
+    "englishLabel": "Pascal Gross",
+    "line": null,
+    "odds": 2850,
+    "participant": "Pascal Gross",
+    "type": "OT_UNTYPED",
+    "participantId": 1002779624,
+    "status": "OPEN"
+   },
+   {
+    "label": "Same amount of shots on target",
+    "englishLabel": "Same amount of shots on target",
+    "line": null,
+    "odds": 2250,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Harvey Barnes",
+    "englishLabel": "Harvey Barnes",
+    "line": null,
+    "odds": 3100,
+    "participant": "Harvey Barnes",
+    "type": "OT_UNTYPED",
+    "participantId": 1003776242,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Penalty Kick awarded",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 3350,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1280,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Brighton to score from a penalty",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 5500,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": null,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "SUSPENDED"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Newcastle United to score from a penalty",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 9500,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": null,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "SUSPENDED"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Exact Total Goals",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Winner",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "0",
+    "englishLabel": "0",
+    "line": null,
+    "odds": 17000,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 6250,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 4000,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ }
+]

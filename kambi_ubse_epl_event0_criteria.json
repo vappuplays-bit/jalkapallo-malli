@@ -1,0 +1,3502 @@
+[
+ {
+  "n": 62,
+  "label": "Player's shots (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1710,
+    "participant": "Virgil van Dijk",
+    "type": "OT_OVER",
+    "participantId": 1001062099,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 58,
+  "label": "Player's fouls conceded (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 3300,
+    "participant": "Merlin Röhl",
+    "type": "OT_OVER",
+    "participantId": 1007836303,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 38,
+  "label": "Player's shots on target (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 3000,
+    "participant": "Bradley Barcola",
+    "type": "OT_OVER",
+    "participantId": 1008119280,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "label": "To score at least 2 goals",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 2000,
+    "odds": 29000,
+    "participant": "Brennan Johnson",
+    "type": "OT_YES",
+    "participantId": 1006918692,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "label": "1st Goalscorer",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 8000,
+    "participant": "Dominik Szoboszlai",
+    "type": "OT_YES",
+    "participantId": 1004459833,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "label": "To give an assist (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 6500,
+    "participant": "Merlin Röhl",
+    "type": "OT_YES",
+    "participantId": 1007836303,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "label": "To Score",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 8000,
+    "participant": "Virgil van Dijk",
+    "type": "OT_YES",
+    "participantId": 1001062099,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "label": "To score or give an assist (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 7000,
+    "participant": "Jarrad Branthwaite",
+    "type": "OT_YES",
+    "participantId": 1006584131,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "label": "To Get a Card",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 3500,
+    "participant": "Tyrique George",
+    "type": "OT_YES",
+    "participantId": 1030171580,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "label": "To Get a Red Card",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 29000,
+    "participant": "Brennan Johnson",
+    "type": "OT_YES",
+    "participantId": 1006918692,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 23,
+  "label": "To Score or Get a Card",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 2250,
+    "participant": "Kiernan Dewsbury-Hall",
+    "type": "OT_YES",
+    "participantId": 1006107509,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 14,
+  "label": "To score from outside the penalty box",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 12000,
+    "participant": "Merlin Röhl",
+    "type": "OT_YES",
+    "participantId": 1007836303,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "label": "Asian Handicap",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Asian Handicap",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Everton",
+    "englishLabel": "Everton",
+    "line": 500,
+    "odds": 2150,
+    "participant": "Everton",
+    "type": "OT_UNTYPED",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "Liverpool",
+    "englishLabel": "Liverpool",
+    "line": -500,
+    "odds": 1660,
+    "participant": "Liverpool",
+    "type": "OT_UNTYPED",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 12,
+  "label": "Player’s Shots on Target - 1st Half (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 3100,
+    "participant": "Brennan Johnson",
+    "type": "OT_OVER",
+    "participantId": 1006918692,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 11,
+  "label": "To score from a header",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 8000,
+    "participant": "Virgil van Dijk",
+    "type": "OT_YES",
+    "participantId": 1001062099,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "label": "Total Corners",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 11500,
+    "odds": 1530,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 11500,
+    "odds": 2300,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "label": "Asian Handicap - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Asian Handicap",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Everton",
+    "englishLabel": "Everton",
+    "line": 500,
+    "odds": 1640,
+    "participant": "Everton",
+    "type": "OT_UNTYPED",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "Liverpool",
+    "englishLabel": "Liverpool",
+    "line": -500,
+    "odds": 2140,
+    "participant": "Liverpool",
+    "type": "OT_UNTYPED",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "label": "Total Corners by Liverpool",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 5500,
+    "odds": 1650,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 5500,
+    "odds": 2070,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "label": "Either Player To Score",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Head to Head",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Thierno Barry || Kiernan Dewsbury-Hall",
+    "englishLabel": "Thierno Barry || Kiernan Dewsbury-Hall",
+    "line": null,
+    "odds": 2050,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 8,
+  "label": "Either Player to Score First",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Head to Head",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Thierno Barry || Kiernan Dewsbury-Hall",
+    "englishLabel": "Thierno Barry || Kiernan Dewsbury-Hall",
+    "line": null,
+    "odds": 4100,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Total Goals",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1020,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 500,
+    "odds": 14000,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Asian Total",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Asian Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 3250,
+    "odds": 2150,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 3250,
+    "odds": 1660,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Total Shots on Target (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 11500,
+    "odds": 3300,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Total Corners by Everton",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 5500,
+    "odds": 2950,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 5500,
+    "odds": 1330,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "To score at least 3 goals",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 3000,
+    "odds": 51000,
+    "participant": "Bradley Barcola",
+    "type": "OT_YES",
+    "participantId": 1008119280,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Total Shots (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 26500,
+    "odds": 1340,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Player To Score 0:00-14:59",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 14000,
+    "participant": "Rio Ngumoha",
+    "type": "OT_YES",
+    "participantId": 1030349240,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 7,
+  "label": "Player To Score - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 1000,
+    "odds": 3100,
+    "participant": "Alexander Isak",
+    "type": "OT_YES",
+    "participantId": 1003123721,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "label": "Corners 3-Way Handicap",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "3-Way Handicap",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": -1000,
+    "odds": 3600,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": -1000,
+    "odds": 8000,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": -1000,
+    "odds": 1300,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 6,
+  "label": "Total Cards",
+  "occurrence": "CARDS",
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 4500,
+    "odds": 1920,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 4500,
+    "odds": 1760,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Total Shots on Target by Liverpool (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 4500,
+    "odds": 1420,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Asian Total - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Asian Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 2300,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 1500,
+    "odds": 1550,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Total Goals by Liverpool",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 4500,
+    "odds": 12000,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 4500,
+    "odds": null,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "SUSPENDED"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Goalkeeper Saves (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 5500,
+    "odds": 1530,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Goalkeeper Saves - Everton (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 1380,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Player's Shots on Target Outside the Box",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 4300,
+    "participant": "Kiernan Dewsbury-Hall",
+    "type": "OT_OVER",
+    "participantId": 1006107509,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 5,
+  "label": "Player's Headed Shots on Target",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 5500,
+    "participant": "Kiernan Dewsbury-Hall",
+    "type": "OT_OVER",
+    "participantId": 1006107509,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Handicap",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Handicap",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "Everton",
+    "englishLabel": "Everton",
+    "line": 1500,
+    "odds": 1410,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "Liverpool",
+    "englishLabel": "Liverpool",
+    "line": -1500,
+    "odds": 2700,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Total Shots on Target by Everton (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 3500,
+    "odds": 1710,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "3-Way Handicap",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "3-Way Handicap",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": 1000,
+    "odds": 2100,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": 1000,
+    "odds": 3600,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": 1000,
+    "odds": 2650,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Total Cards - Liverpool",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 1540,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 1500,
+    "odds": 2280,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Total Goals - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 5200,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 1120,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Total Cards - Everton",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 1980,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 1710,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Total Fouls conceded (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 25500,
+    "odds": 1640,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 4,
+  "label": "Goalkeeper Saves - Liverpool (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 3500,
+    "odds": 2850,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Goals by Liverpool - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1380,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 500,
+    "odds": 2850,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Corners - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 5500,
+    "odds": 2300,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 5500,
+    "odds": 1470,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Corners By Liverpool - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 1680,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 1920,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Goals - 2nd Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 500,
+    "odds": 5000,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1140,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "3-Way Handicap - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "3-Way Handicap",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": 2000,
+    "odds": 1110,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": 2000,
+    "odds": 6500,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": 2000,
+    "odds": 14000,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Goals by Everton",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 2800,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 1500,
+    "odds": 1380,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Goals by Liverpool - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 3950,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 1500,
+    "odds": 1190,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Offsides (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 5500,
+    "odds": 2320,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Shots by Liverpool (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 15500,
+    "odds": 1550,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Fouls conceded by Liverpool (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 12500,
+    "odds": 1810,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Total Fouls conceded by Everton (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 14500,
+    "odds": 2150,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "Cards 3-Way Handicap",
+  "occurrence": "CARDS",
+  "lifetime": "FULL_TIME",
+  "type": "3-Way Handicap",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": 1000,
+    "odds": 1350,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": 1000,
+    "odds": 4800,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": 1000,
+    "odds": 4400,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 3,
+  "label": "To score most goals",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Head to Head",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Alexander Isak",
+    "englishLabel": "Alexander Isak",
+    "line": null,
+    "odds": 2550,
+    "participant": "Alexander Isak",
+    "type": "OT_UNTYPED",
+    "participantId": 1003123721,
+    "status": "OPEN"
+   },
+   {
+    "label": "Same amount of goals",
+    "englishLabel": "Same amount of goals",
+    "line": null,
+    "odds": 1900,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Bradley Barcola",
+    "englishLabel": "Bradley Barcola",
+    "line": null,
+    "odds": 4800,
+    "participant": "Bradley Barcola",
+    "type": "OT_UNTYPED",
+    "participantId": 1008119280,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Goals by Everton - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 2330,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 500,
+    "odds": 1520,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Corners By Everton - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 2650,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 1360,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Goals by Everton - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1920,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 500,
+    "odds": 1800,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Offsides by Liverpool (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 1300,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Corners - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 5500,
+    "odds": 1760,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 5500,
+    "odds": 1830,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Shots by Everton (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 12500,
+    "odds": 1860,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Corners By Liverpool - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 1530,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 2180,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Offsides by Everton (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 1930,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "Total Corners By Everton - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER|OT_UNDER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 2500,
+    "odds": 2100,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Under",
+    "englishLabel": "Under",
+    "line": 2500,
+    "odds": 1560,
+    "participant": null,
+    "type": "OT_UNDER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 2,
+  "label": "To have most Shots on Target (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Head to Head",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "Alexander Isak",
+    "englishLabel": "Alexander Isak",
+    "line": null,
+    "odds": 1950,
+    "participant": "Alexander Isak",
+    "type": "OT_UNTYPED",
+    "participantId": 1003123721,
+    "status": "OPEN"
+   },
+   {
+    "label": "Same amount of shots on target",
+    "englishLabel": "Same amount of shots on target",
+    "line": null,
+    "odds": 3300,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "Thierno Barry",
+    "englishLabel": "Thierno Barry",
+    "line": null,
+    "odds": 3450,
+    "participant": "Thierno Barry",
+    "type": "OT_UNTYPED",
+    "participantId": 1028240573,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Correct Score",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Correct Score",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "0-1",
+    "englishLabel": "0-1",
+    "line": null,
+    "odds": 9000,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "3-5",
+    "englishLabel": "3-5",
+    "line": null,
+    "odds": 91000,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "3-2",
+    "englishLabel": "3-2",
+    "line": null,
+    "odds": 21000,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Everton to Win At Least One Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 2380,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1490,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Half Time/Full Time",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "HT/FT",
+  "outcomes": "OT_CROSS_CROSS|OT_CROSS_ONE|OT_CROSS_TWO|OT_ONE_CROSS|OT_ONE_ONE|OT_ONE_TWO|OT_TWO_CROSS|OT_TWO_ONE|OT_TWO_TWO",
+  "example": [
+   {
+    "label": "2/2",
+    "englishLabel": "2/2",
+    "line": null,
+    "odds": 2550,
+    "participant": null,
+    "type": "OT_TWO_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "1/1",
+    "englishLabel": "1/1",
+    "line": null,
+    "odds": 7500,
+    "participant": null,
+    "type": "OT_ONE_ONE",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "1/X",
+    "englishLabel": "1/X",
+    "line": null,
+    "odds": 13000,
+    "participant": null,
+    "type": "OT_ONE_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "First Goal (Draw: No Goals)",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 2650,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 15000,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1550,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Own goal",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 7500,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Goal in Both Halves",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 1450,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 2450,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Next Corner, No Corner No Bet (1)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 2230,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1560,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Double Chance",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Double Chance",
+  "outcomes": "OT_CROSS_OR_TWO|OT_ONE_OR_CROSS|OT_ONE_OR_TWO",
+  "example": [
+   {
+    "label": "1X",
+    "englishLabel": "1X",
+    "line": null,
+    "odds": 2120,
+    "participant": null,
+    "type": "OT_ONE_OR_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "12",
+    "englishLabel": "12",
+    "line": null,
+    "odds": 1240,
+    "participant": null,
+    "type": "OT_ONE_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "X2",
+    "englishLabel": "X2",
+    "line": null,
+    "odds": 1190,
+    "participant": null,
+    "type": "OT_CROSS_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Double Chance - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Double Chance",
+  "outcomes": "OT_CROSS_OR_TWO|OT_ONE_OR_CROSS|OT_ONE_OR_TWO",
+  "example": [
+   {
+    "label": "1X",
+    "englishLabel": "1X",
+    "line": null,
+    "odds": 1580,
+    "participant": null,
+    "type": "OT_ONE_OR_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "12",
+    "englishLabel": "12",
+    "line": null,
+    "odds": 1450,
+    "participant": null,
+    "type": "OT_ONE_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "X2",
+    "englishLabel": "X2",
+    "line": null,
+    "odds": 1160,
+    "participant": null,
+    "type": "OT_CROSS_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Interval Winner - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 15000,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 1090,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 10000,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Everton to Win to Nil",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 7500,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Liverpool to Win to Nil",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 3150,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Corners",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 2950,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 8000,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1490,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Half Time",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 4350,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 2480,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 2180,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 2600,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Cards",
+  "occurrence": "CARDS",
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 1850,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 3900,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 2630,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "2nd Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 4100,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 2900,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1970,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Liverpool to Win At Least One Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 1330,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 2950,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Both Teams To Score - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 3650,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1200,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Correct Score - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Correct Score",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "0-0",
+    "englishLabel": "0-0",
+    "line": null,
+    "odds": 3450,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "1-2",
+    "englishLabel": "1-2",
+    "line": null,
+    "odds": 12500,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "1-1",
+    "englishLabel": "1-1",
+    "line": null,
+    "odds": 6750,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Shots on Target (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 3200,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 6250,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1420,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Draw No Bet - 2nd Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 2800,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1360,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 5800,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Full Time - 2UP",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 4350,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1680,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Liverpool to Win and Both Teams To Score",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 2950,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Full Time",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 4900,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 3900,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1740,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Both Teams To Score",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 1570,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 2350,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Interval Winner - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 7500,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 1380,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 4250,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Red Card given",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 4600,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1150,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Draw No Bet - 1st Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 2750,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1380,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Draw No Bet",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Match",
+  "outcomes": "OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 3250,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1270,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Double Chance - 2nd Half",
+  "occurrence": "GOALS",
+  "lifetime": null,
+  "type": "Double Chance",
+  "outcomes": "OT_CROSS_OR_TWO|OT_ONE_OR_CROSS|OT_ONE_OR_TWO",
+  "example": [
+   {
+    "label": "1X",
+    "englishLabel": "1X",
+    "line": null,
+    "odds": 1720,
+    "participant": null,
+    "type": "OT_ONE_OR_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "12",
+    "englishLabel": "12",
+    "line": null,
+    "odds": 1330,
+    "participant": null,
+    "type": "OT_ONE_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "X2",
+    "englishLabel": "X2",
+    "line": null,
+    "odds": 1180,
+    "participant": null,
+    "type": "OT_CROSS_OR_TWO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Liverpool given a Red Card",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 7500,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1050,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Everton given a Red Card",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 6500,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1070,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Everton to Win and Both Teams To Score",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 6250,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Both Teams To Score - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 2700,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1370,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Cards - 1st Half",
+  "occurrence": "CARDS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 2380,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 2280,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 3100,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Liverpool to Hit the Woodwork in the Match (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 2100,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Everton to Hit the Woodwork in the Match (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 2380,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Liverpool - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 3400,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Everton - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 2080,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals By Everton - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 13000,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Interval - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 2280,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Everton - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 4500,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Corners - 2nd Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 2600,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 5500,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1640,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Corners - 1st Half",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 2850,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 5000,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 1600,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Woodwork to be Hit in the Match (Settled using Opta data)",
+  "occurrence": null,
+  "lifetime": "FULL_TIME",
+  "type": "Yes/No",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 1440,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Interval - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 1500,
+    "odds": 1980,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Corners Liverpool - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 1610,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Most Cards - 2nd Half",
+  "occurrence": "CARDS",
+  "lifetime": null,
+  "type": "Match",
+  "outcomes": "OT_CROSS|OT_ONE|OT_TWO",
+  "example": [
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 2020,
+    "participant": "Everton",
+    "type": "OT_ONE",
+    "participantId": 1000000047,
+    "status": "OPEN"
+   },
+   {
+    "label": "X",
+    "englishLabel": "X",
+    "line": null,
+    "odds": 3250,
+    "participant": null,
+    "type": "OT_CROSS",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 2650,
+    "participant": "Liverpool",
+    "type": "OT_TWO",
+    "participantId": 1000000087,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals By Liverpool - 0:00-4:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 8000,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals By Everton - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 5500,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Total Goals By Liverpool - 0:00-14:59",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Over/Under",
+  "outcomes": "OT_OVER",
+  "example": [
+   {
+    "label": "Over",
+    "englishLabel": "Over",
+    "line": 500,
+    "odds": 3600,
+    "participant": null,
+    "type": "OT_OVER",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "To score at least 4 goals",
+  "occurrence": "GOALS",
+  "lifetime": "FULL_TIME",
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 4000,
+    "odds": 61000,
+    "participant": "Alexander Isak",
+    "type": "OT_YES",
+    "participantId": 1003123721,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Penalty Kick awarded",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 3550,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": 1260,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Everton to score from a penalty",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 8500,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": null,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "SUSPENDED"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Liverpool to score from a penalty",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Yes/No",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": null,
+    "odds": 6500,
+    "participant": null,
+    "type": "OT_YES",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": null,
+    "odds": null,
+    "participant": null,
+    "type": "OT_NO",
+    "participantId": null,
+    "status": "SUSPENDED"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Exact Total Goals",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Winner",
+  "outcomes": "OT_UNTYPED",
+  "example": [
+   {
+    "label": "0",
+    "englishLabel": "0",
+    "line": null,
+    "odds": 14000,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "1",
+    "englishLabel": "1",
+    "line": null,
+    "odds": 5500,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   },
+   {
+    "label": "2",
+    "englishLabel": "2",
+    "line": null,
+    "odds": 3800,
+    "participant": null,
+    "type": "OT_UNTYPED",
+    "participantId": null,
+    "status": "OPEN"
+   }
+  ]
+ },
+ {
+  "n": 1,
+  "label": "Player's Headed Shots on Target",
+  "occurrence": null,
+  "lifetime": null,
+  "type": "Player Occurrence Line",
+  "outcomes": "OT_NO|OT_YES",
+  "example": [
+   {
+    "label": "Yes",
+    "englishLabel": "Yes",
+    "line": 500,
+    "odds": 5500,
+    "participant": "Alexis Mac Allister",
+    "type": "OT_YES",
+    "participantId": 1005265530,
+    "status": "OPEN"
+   },
+   {
+    "label": "No",
+    "englishLabel": "No",
+    "line": 500,
+    "odds": null,
+    "participant": "Alexis Mac Allister",
+    "type": "OT_NO",
+    "participantId": 1005265530,
+    "status": "SUSPENDED"
+   }
+  ]
+ }
+]
