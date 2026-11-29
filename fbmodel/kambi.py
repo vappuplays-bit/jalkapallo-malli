@@ -25,11 +25,11 @@ OFFERINGS = {"ubse": {"lang": "en_GB", "market": "SE"}}
 FALLBACK_PATHS = {
     "E0": "football/england/premier_league", "E1": "football/england/the_championship",
     "E2": "football/england/league_one", "E3": "football/england/league_two",
-    "SC0": "football/scotland/premiership", "D1": "football/germany/bundesliga",
+    "SC0": "football/scotland/scottish_premiership", "D1": "football/germany/bundesliga",
     "D2": "football/germany/2__bundesliga", "I1": "football/italy/serie_a", "I2": "football/italy/serie_b",
     "SP1": "football/spain/la_liga", "SP2": "football/spain/la_liga_2", "F1": "football/france/ligue_1",
     "F2": "football/france/ligue_2", "N1": "football/netherlands/eredivisie",
-    "B1": "football/belgium/pro_league", "P1": "football/portugal/liga_portugal",
+    "B1": "football/belgium/jupiler_pro_league", "P1": "football/portugal/primeira_liga",
     "T1": "football/turkey/super_lig", "G1": "football/greece/super_league",
 }
 

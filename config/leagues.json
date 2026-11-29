@@ -4,7 +4,7 @@
   "E1":  {"nimi": "Championship",      "maa": "England",     "kambi": ["England", "The Championship"],    "espn": "eng.2"},
   "E2":  {"nimi": "League One",        "maa": "England",     "kambi": ["England", "League One"],          "espn": "eng.3"},
   "E3":  {"nimi": "League Two",        "maa": "England",     "kambi": ["England", "League Two"],          "espn": "eng.4"},
-  "SC0": {"nimi": "Skotlannin Valioliiga", "maa": "Scotland", "kambi": ["Scotland", "Premiership"],      "espn": "sco.1"},
+  "SC0": {"nimi": "Skotlannin Valioliiga", "maa": "Scotland", "kambi": ["Scotland", "Scottish Premiership"],      "espn": "sco.1"},
   "D1":  {"nimi": "Bundesliiga",       "maa": "Germany",     "kambi": ["Germany", "Bundesliga"],          "espn": "ger.1", "understat": "Bundesliga"},
   "D2":  {"nimi": "2. Bundesliiga",    "maa": "Germany",     "kambi": ["Germany", "2. Bundesliga"],       "espn": "ger.2"},
   "I1":  {"nimi": "Serie A",           "maa": "Italy",       "kambi": ["Italy", "Serie A"],               "espn": "ita.1", "understat": "Serie_A"},
@@ -14,8 +14,8 @@
   "F1":  {"nimi": "Ligue 1",           "maa": "France",      "kambi": ["France", "Ligue 1"],              "espn": "fra.1", "understat": "Ligue_1"},
   "F2":  {"nimi": "Ligue 2",           "maa": "France",      "kambi": ["France", "Ligue 2"],              "espn": "fra.2"},
   "N1":  {"nimi": "Eredivisie",        "maa": "Netherlands", "kambi": ["Netherlands", "Eredivisie"],      "espn": "ned.1"},
-  "B1":  {"nimi": "Belgian Pro League", "maa": "Belgium",    "kambi": ["Belgium", "Pro League"],          "espn": "bel.1"},
-  "P1":  {"nimi": "Liga Portugal",     "maa": "Portugal",    "kambi": ["Portugal", "Liga Portugal"],      "espn": "por.1"},
+  "B1":  {"nimi": "Belgian Pro League", "maa": "Belgium",    "kambi": ["Belgium", "Jupiler Pro League"],          "espn": "bel.1"},
+  "P1":  {"nimi": "Liga Portugal",     "maa": "Portugal",    "kambi": ["Portugal", "Primeira Liga"],      "espn": "por.1"},
   "T1":  {"nimi": "Süper Lig",         "maa": "Turkey",      "kambi": ["Turkey", "Super Lig"],            "espn": "tur.1"},
   "G1":  {"nimi": "Kreikan Super League", "maa": "Greece",   "kambi": ["Greece", "Super League"],         "espn": "gre.1"}
 }
