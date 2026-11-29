@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-11-29T20:24:59Z",
+  "paivitetty": "2026-11-29T21:11:04Z",
   "huomiot": {},
   "kiinteat": [
     {
@@ -26,48 +26,12 @@
         "22 9 * * *"
       ],
       "syy": "aamuajo: kauden data, tulokset, vetojen ratkaisu, päivän ennusteet, päivän katsaus Telegramiin"
-    },
-    {
-      "repo": "nhl-malli",
-      "workflow": "pregame.yml",
-      "cron": [
-        "47 18,21 * * *"
-      ],
-      "asti": "2026-11-29T21:00:00Z",
-      "syy": "siirtymä vanhasta kiinteästä aikataulusta"
-    },
-    {
-      "repo": "nhl-malli",
-      "workflow": "closing.yml",
-      "cron": [
-        "20,48 18-20 * * *"
-      ],
-      "asti": "2026-11-29T21:00:00Z",
-      "syy": "siirtymä vanhasta kiinteästä aikataulusta"
-    },
-    {
-      "repo": "cs2-malli",
-      "workflow": "cycle.yml",
-      "cron": [
-        "37 18,20 * * *"
-      ],
-      "asti": "2026-11-29T21:00:00Z",
-      "syy": "siirtymä vanhasta kiinteästä aikataulusta"
-    },
-    {
-      "repo": "jalkapallo-malli",
-      "workflow": "pregame.yml",
-      "cron": [
-        "48 18,19 * * *"
-      ],
-      "asti": "2026-11-29T21:00:00Z",
-      "syy": "siirtymä vanhasta kiinteästä aikataulusta"
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 7,
+    "cs2-malli": 6,
     "jalkapallo-malli": 21,
-    "nhl-malli": 13
+    "nhl-malli": 10
   },
   "ajot": [
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-11-29T20:55Z", "klo": "22.55", "syyt": ["maalivahdit ja vedot: BOS–VAN (alku 00.00)"]},
@@ -85,7 +49,7 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-11-29T19:03Z", "klo": "21.03", "syyt": ["kokoonpanot ja vedot: Como–Juventus (alku 21.45)", "kokoonpanot ja vedot: Lyon–AS Monaco (alku 21.45)", "kokoonpanot ja vedot: Real Sociedad–Sevilla (alku 22.00)", "kokoonpanot ja vedot: Almeria–Sporting de Gijón (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-11-29T19:36Z", "klo": "21.36", "syyt": ["sulkukertoimet: Como–Juventus (alku 21.45)", "sulkukertoimet: Lyon–AS Monaco (alku 21.45)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-11-29T20:21Z", "klo": "22.21", "syyt": ["sulkukertoimet: FC Porto–Sporting Lisbon (alku 22.30)"]},
-    {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "aika": "2026-11-30T02:24Z", "klo": "04.24", "syyt": ["ajosuunnitelman päivitys (jalkapallomallilla ei muuta ajoa 6 tuntiin)"]},
+    {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "aika": "2026-11-30T03:11Z", "klo": "05.11", "syyt": ["ajosuunnitelman päivitys (jalkapallomallilla ei muuta ajoa 6 tuntiin)"]},
     {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "aika": "2026-11-30T13:36Z", "klo": "15.36", "syyt": ["ajosuunnitelman päivitys (jalkapallomallilla ei muuta ajoa 6 tuntiin)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-11-30T15:18Z", "klo": "17.18", "syyt": ["kokoonpanot ja vedot: Göztepe–Trabzonspor (alku 18.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-11-30T15:51Z", "klo": "17.51", "syyt": ["sulkukertoimet: Göztepe–Trabzonspor (alku 18.00)"]},
