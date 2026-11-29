@@ -19,9 +19,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import pandas as pd  # noqa: E402
 
-from fbmodel import bets, espn, footballdata, kambi, marketstrength, predict, report, store, tracking  # noqa: E402
+from fbmodel import bets, espn, footballdata, kambi, marketstrength, predict, report, store, tila, tracking  # noqa: E402
 from fbmodel.config import DATA_DIR, FIRST_SEASON, HELSINKI, LEAGUES, REPORT_DIR, current_season_start  # noqa: E402
 from fbmodel.players import PlayerModel  # noqa: E402
+
+
+CTX: dict = {"vaiheet": [], "luvut": {}}   # ohjauspaneelin tila (fbmodel/tila.py), täytetään ajon aikana
 
 
 def log(msg: str):
@@ -80,6 +83,7 @@ def espn_update(days_back: int = 5, start: str | None = None, budget_s: float = 
 def snapshot_odds(hours_ahead: float) -> pd.DataFrame:
     odds, unknown = kambi.snapshot(hours_ahead=hours_ahead)
     now = dt.datetime.now(HELSINKI)
+    CTX["luvut"]["kerroinrivit"] = int(len(odds))
     if len(odds):
         store.write(odds, f"live/{now.date().isoformat()}/odds_{now:%H%M}")
         log(f"Kambi: {odds['event_id'].nunique()} ottelua, {len(odds)} kerroinriviä, markkinat: "
@@ -190,6 +194,9 @@ def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
     info = {"otteluita": int(pred["event_id"].nunique()) if len(pred) else 0,
             "kerroinrivejä hinnoiteltu": int(len(allv)),
             "arvovetoja": int(allv["value"].sum()) if len(allv) else 0}
+    CTX.update({"value": allv, "pred": pred})
+    CTX["luvut"].update({"ottelut": info["otteluita"], "hinnoiteltu": info["kerroinrivejä hinnoiteltu"],
+                         "arvovedot": info["arvovetoja"]})
     md = report.build(allv, pred, info)
     (out / "raportti.md").write_text(md, encoding="utf-8")
     (REPORT_DIR / "viimeisin.md").write_text(md, encoding="utf-8")
@@ -240,14 +247,18 @@ def main():
     a = ap.parse_args()
     status = {}
 
+    CTX["liput"] = [k for k, v in vars(a).items() if v is True]
+
     def step(name, fn, *args, **kw):
         try:
             res = fn(*args, **kw)
             status[name] = "ok"
+            tila.vaihe(CTX, name, True)
             return res
-        except Exception:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
             traceback.print_exc()
             status[name] = "virhe"
+            tila.vaihe(CTX, name, False, f"{type(e).__name__}: {e}")
             return None
 
     if a.refresh or a.refresh_full:
@@ -293,4 +304,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    CTX.update(tila.aloita())
+    try:
+        main()
+    finally:
+        tila.tallenna(CTX)   # ohjauspaneelin tila myös virheen jälkeen
