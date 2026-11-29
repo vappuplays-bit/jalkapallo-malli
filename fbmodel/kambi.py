@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import datetime as dt
 import re
+import time
 import unicodedata
 
 import pandas as pd
@@ -146,8 +147,22 @@ def group_tree(off: str = "ubse") -> dict:
     return http.get_json(f"{API}/{off}/group.json", params=OFFERINGS.get(off, {"lang": "en_GB"}))
 
 
+# Saman ajon listaukset (ajosuunnittelija käyttää samoja otteluita ilman uusia hakuja)
+_POLUT: dict[str, tuple[float, dict]] = {}
+_LISTAUS: dict[str, tuple[float, list[dict]]] = {}
+_VIRHEET: dict[str, float] = {}     # polku -> milloin listaus viimeksi epäonnistui tässä ajossa
+
+
 def league_paths(off: str = "ubse") -> dict[str, str]:
     """Etsii ryhmäpuusta config/leagues.json-tiedoston maa/sarja-parit; muuten FALLBACK_PATHS."""
+    if off in _POLUT and time.time() - _POLUT[off][0] < 1800:
+        return dict(_POLUT[off][1])
+    paths = league_paths_haku(off)
+    _POLUT[off] = (time.time(), dict(paths))
+    return paths
+
+
+def league_paths_haku(off: str = "ubse") -> dict[str, str]:
     paths = dict(FALLBACK_PATHS)
     try:
         js = group_tree(off)
@@ -177,12 +192,51 @@ def league_paths(off: str = "ubse") -> dict[str, str]:
 
 
 def events(path: str, off: str = "ubse") -> list[dict]:
-    js = http.get_json(f"{API}/{off}/listView/{path}/all/matches.json", params=OFFERINGS.get(off))
+    try:
+        js = http.get_json(f"{API}/{off}/listView/{path}/all/matches.json", params=OFFERINGS.get(off))
+    except Exception:
+        _VIRHEET[f"{off}:{path}"] = time.time()
+        raise
     out = []
     for e in js.get("events", []):
         ev = e.get("event", {})
         out.append({"event_id": ev.get("id"), "home_name": ev.get("homeName"), "away_name": ev.get("awayName"),
                     "start": ev.get("start"), "state": ev.get("state"), "group": ev.get("group")})
+    _LISTAUS[f"{off}:{path}"] = (time.time(), out)
+    return out
+
+
+def tulevat_ottelut(hours_ahead: float = 40.0, off: str = "ubse", max_ika_s: float = 1800.0) -> list[dict]:
+    """Kaikkien kohdesarjojen alkamattomat ottelut (ajosuunnittelijalle). Käyttää saman ajon listausta, jos se
+    on tuore; muuten hakee listaukset (ei vetotarjouksia). Jos yksikään sarja ei vastaa, nostaa virheen, jotta
+    suunnittelija säilyttää aiemmat ajot eikä tulkitse tilannetta otteluttomaksi päiväksi."""
+    paths = league_paths(off)
+    now = pd.Timestamp.now(tz="UTC")
+    out, ok, virheet = [], 0, []
+    for lg in LEAGUES:
+        path = paths.get(lg)
+        if not path:
+            continue
+        avain = f"{off}:{path}"
+        hit = _LISTAUS.get(avain)
+        if not (hit and time.time() - hit[0] < max_ika_s) and time.time() - _VIRHEET.get(avain, 0) < max_ika_s:
+            virheet.append(f"{lg}: epäonnistui jo tässä ajossa")   # ei uutta (hidasta) yritystä samassa ajossa
+            continue
+        try:
+            evs = hit[1] if hit and time.time() - hit[0] < max_ika_s else events(path, off)
+            ok += 1
+        except Exception as e:  # noqa: BLE001
+            virheet.append(f"{lg}: {e}")
+            continue
+        for ev in evs:
+            if ev.get("state") not in (None, "NOT_STARTED") or not ev.get("start"):
+                continue
+            start = pd.Timestamp(ev["start"])
+            start = start.tz_localize("UTC") if start.tzinfo is None else start
+            if now < start <= now + pd.Timedelta(hours=hours_ahead):
+                out.append({**ev, "league": lg})
+    if not ok:
+        raise RuntimeError("Kambi: yksikään sarja ei vastannut (" + "; ".join(virheet[:3]) + ")")
     return out
 
 

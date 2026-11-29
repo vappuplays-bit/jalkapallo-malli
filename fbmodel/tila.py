@@ -301,6 +301,8 @@ def tallenna(ctx: dict) -> None:
             tila["ajastus"] = json.loads((ROOT / "config" / "ajastus.json").read_text(encoding="utf-8"))
         except Exception as e:  # noqa: BLE001
             tila["ajastus"] = {"virhe": str(e)[:200]}
+        # Ajosuunnittelijan yhteenveto tältä ajolta (fbmodel/suunnittelu.py): seuraavan vuorokauden ajot malleittain
+        tila["suunnitelma"] = ctx.get("suunnitelma") or (ed.get("suunnitelma") if isinstance(ed, dict) else None)
         repo = os.environ.get("GITHUB_REPOSITORY", "vappuplays-bit/jalkapallo-malli")
         tila["raportti_url"] = f"https://github.com/{repo}/blob/data/reports/viimeisin.md"
         tila["ajohistoria"], tila["ajohistoria_virhe"] = historia()

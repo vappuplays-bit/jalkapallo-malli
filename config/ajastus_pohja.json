@@ -1,0 +1,51 @@
+{
+  "_ohje": "Kaikkien mallien ajastuksen pohja. Ajosuunnittelija (fbmodel/suunnittelu.py) kirjoittaa tästä ja otteluiden alkuajoista tiedoston config/ajastus.json jokaisen jalkapallomallin ajon lopussa; Malliajastin (Google Apps Script) lukee sen. Muokkaa tätä tiedostoa, älä ajastus.json-tiedostoa. kiinteat: joka päivä samaan aikaan toistuvat ajot (cron, UTC; 'asti' = voimassa tähän asti). suunnittelu.mallit.<repo>.tarpeet: otteluaikoihin sidotut ajot. ikkuna_min = cron-ajan sallittu väli minuutteina ottelun alkuun nähden (Malliajastin käynnistää ajon 0–5 min cron-ajan jälkeen); ajo sijoitetaan ikkunan loppuun ja yksi ajo hoitaa kaikki tarpeet, joiden ikkunaan se osuu. kattaa = muut työnkulut, joiden ajo täyttää saman tarpeen. prioriteetti: päiväbudjetin (Actions-minuutit, Suomen ajan vuorokausi) ylittyessä pudotetaan suurin numero ensin. kesto_min = laskutetut minuutit per ajo.",
+  "_ohje_ajastus": "GENEROITU TIEDOSTO – älä muokkaa käsin, muokkaa config/ajastus_pohja.json. Ajosuunnittelija (fbmodel/suunnittelu.py) kirjoittaa tämän jokaisen jalkapallomallin ajon lopussa. Malliajastin (Google Apps Script, ops/malliajastin.gs) lukee tiedoston enintään tunnin välimuistilla ja käynnistää erääntyneet ajot workflow_dispatchilla viiden minuutin tarkkuudella. Kiinteät ajot toistuvat cronin mukaan (UTC). Suunnitellut ajot (suunniteltu: true) ovat kertaluonteisia ('M H PV KK *', UTC), ne on sidottu otteluiden alkuaikoihin ja syyt-kenttä kertoo miksi; uusia lisätään vasta vähintään 70 min päähän, koska Malliajastin voi käyttää vanhaa tiedostoa vielä tunnin.",
+  "omistaja": "vappuplays-bit",
+  "kiinteat": [
+    {"repo": "cs2-malli", "workflow": "daily.yml", "cron": ["12 5 * * *"], "syy": "aamuajo: tulokset, vetojen ratkaisu, ennusteet ja vedot, päivän katsaus Telegramiin"},
+    {"repo": "jalkapallo-malli", "workflow": "daily.yml", "cron": ["36 7 * * *"], "syy": "aamuajo: tulokset, ESPN-data, vetojen ratkaisu, päivän joukkuevedot, ajosuunnitelma, päivän katsaus Telegramiin"},
+    {"repo": "nhl-malli", "workflow": "daily.yml", "cron": ["22 9 * * *"], "syy": "aamuajo: kauden data, tulokset, vetojen ratkaisu, päivän ennusteet, päivän katsaus Telegramiin"},
+    {"repo": "nhl-malli", "workflow": "pregame.yml", "cron": ["47 18,21 * * *"], "asti": "2026-11-29T21:00:00Z", "syy": "siirtymä vanhasta kiinteästä aikataulusta"},
+    {"repo": "nhl-malli", "workflow": "closing.yml", "cron": ["20,48 18-20 * * *"], "asti": "2026-11-29T21:00:00Z", "syy": "siirtymä vanhasta kiinteästä aikataulusta"},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "cron": ["37 18,20 * * *"], "asti": "2026-11-29T21:00:00Z", "syy": "siirtymä vanhasta kiinteästä aikataulusta"},
+    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "cron": ["48 18,19 * * *"], "asti": "2026-11-29T21:00:00Z", "syy": "siirtymä vanhasta kiinteästä aikataulusta"}
+  ],
+  "suunnittelu": {
+    "etukateen_min": 70,
+    "horisontti_h": 36,
+    "historia_h": 26,
+    "paivitys_vali_h": 6,
+    "paivitys_workflow": "suunnittelu.yml",
+    "mallit": {
+      "nhl-malli": {
+        "kesto_min": {"daily.yml": 2, "pregame.yml": 2, "closing.yml": 1},
+        "jarjestys": ["pregame.yml", "closing.yml"],
+        "paivabudjetti_min": 24,
+        "tarpeet": [
+          {"nimi": "maalivahdit ja vedot", "workflow": "pregame.yml", "ikkuna_min": [-115, -65], "prioriteetti": 1},
+          {"nimi": "sulkukertoimet", "workflow": "closing.yml", "kattaa": ["pregame.yml"], "ikkuna_min": [-17, -9], "prioriteetti": 2},
+          {"nimi": "aikaiset vedot", "workflow": "pregame.yml", "ikkuna_min": [-360, -240], "prioriteetti": 3}
+        ]
+      },
+      "jalkapallo-malli": {
+        "kesto_min": {"daily.yml": 4, "pregame.yml": 2, "closing.yml": 1, "suunnittelu.yml": 1},
+        "jarjestys": ["pregame.yml", "closing.yml"],
+        "paivabudjetti_min": 40,
+        "tarpeet": [
+          {"nimi": "kokoonpanot ja vedot", "workflow": "pregame.yml", "ikkuna_min": [-58, -42], "prioriteetti": 1},
+          {"nimi": "sulkukertoimet", "workflow": "closing.yml", "kattaa": ["pregame.yml"], "ikkuna_min": [-17, -9], "prioriteetti": 2}
+        ]
+      },
+      "cs2-malli": {
+        "kesto_min": {"daily.yml": 1, "cycle.yml": 1},
+        "jarjestys": ["cycle.yml"],
+        "paivabudjetti_min": 16,
+        "tarpeet": [
+          {"nimi": "vedot", "workflow": "cycle.yml", "kattaa": ["daily.yml"], "ikkuna_min": [-150, -60], "prioriteetti": 1},
+          {"nimi": "sulkukertoimet", "workflow": "cycle.yml", "kattaa": ["daily.yml"], "ikkuna_min": [-17, -9], "prioriteetti": 2}
+        ]
+      }
+    }
+  }
+}

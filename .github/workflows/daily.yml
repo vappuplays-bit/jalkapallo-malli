@@ -1,10 +1,12 @@
 name: daily
 
-# Aamuajo (9.37 Suomen talviaikaa): tulokset ja tilastot, ESPN-pelaajadata, vetojen ratkaisu,
-# kertoimet seuraavalle 36 tunnille, ennusteet, joukkuemarkkinoiden arvovetojen kirjaus, Telegram.
+# Aamuajo (9.36 Suomen talviaikaa): tulokset ja tilastot, ESPN-pelaajadata, vetojen ratkaisu,
+# kertoimet seuraavalle 36 tunnille, ennusteet, joukkuemarkkinoiden arvovetojen kirjaus, kaikkien mallien
+# ajosuunnitelma ja Telegramiin päivän katsaus.
 on:
   # Ajastus: Google Apps Script "Malliajastin" käynnistää ajon workflow_dispatchilla aikataulun
-  # config/ajastus.json mukaan (joka päivä 7.36 UTC). GitHubin omat ajastukset eivät toimi yksityisessä Free-repossa.
+  # config/ajastus.json mukaan (joka päivä 7.36 UTC, kiinteä ajo config/ajastus_pohja.json-tiedostossa).
+  # GitHubin omat ajastukset eivät toimi yksityisessä Free-repossa.
   workflow_dispatch:
   push:
     branches: [main]
@@ -35,6 +37,9 @@ jobs:
           cache: pip
       - run: pip install -q -r requirements.txt
       - run: bash ops/fetch_data.sh
-      - run: python scripts/run.py --refresh --fixtures --espn-update --settle --odds --hours 36 --predict --log-bets --telegram
+      - run: python scripts/run.py --refresh --fixtures --espn-update --settle --odds --hours 36 --predict --log-bets
       - if: always()
         run: bash ops/publish_data.sh daily
+      - name: Telegram-hälytys
+        if: failure()
+        run: python3 ops/telegram_halytys.py

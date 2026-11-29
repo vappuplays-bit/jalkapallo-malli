@@ -1,8 +1,12 @@
 """Ajot (GitHub Actions kutsuu näitä; toimii myös paikallisesti).
 
-  aamu:     python scripts/run.py --refresh --fixtures --espn-update --settle --odds --predict --log-bets --telegram
-  ennen ottelua: python scripts/run.py --odds --lineups --predict --log-bets --closing --telegram
-  sulku:    python scripts/run.py --odds --closing
+  aamu:     python scripts/run.py --refresh --fixtures --espn-update --settle --odds --predict --log-bets
+  ennen ottelua: python scripts/run.py --odds --lineups --predict --log-bets --closing
+  sulku:    python scripts/run.py --odds --hours 1.5 --closing
+  vain ajosuunnitelma: python scripts/run.py --suunnittelu
+
+Jokainen ajo päivittää lopuksi kaikkien mallien ajosuunnitelman (config/ajastus.json, fbmodel/suunnittelu.py),
+ellei anneta --ei-suunnittelua, ja lähettää Telegram-viestit (fbmodel/telegram.py).
 """
 from __future__ import annotations
 
@@ -204,18 +208,47 @@ def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
     return allv
 
 
-def telegram(new_bets: pd.DataFrame):
-    token, chat = os.environ.get("TELEGRAM_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
-    if not token or not chat:
-        log("Telegram ei käytössä (TELEGRAM_TOKEN / TELEGRAM_CHAT_ID puuttuu)")
-        return
-    txt = report.telegram_text(new_bets)
-    if not txt:
-        return
-    import requests
-    r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage",
-                      json={"chat_id": chat, "text": txt[:4000], "disable_web_page_preview": True}, timeout=30)
-    log(f"Telegram: {r.status_code}")
+def suunnittele():
+    """Kaikkien mallien ajot otteluaikojen mukaan (fbmodel/suunnittelu.py). Jalkapallon ottelut saman ajon
+    Kambi-listauksesta; NHL ja CS2 haetaan suunnittelijassa. GitHubissa tallennus main-haaraan."""
+    from fbmodel import suunnittelu
+    try:
+        evs = kambi.tulevat_ottelut(hours_ahead=40)
+        ott = [suunnittelu.Ottelu("jalkapallo-malli", suunnittelu._aika(e["start"]),
+                                  f"{e['home_name']}–{e['away_name']}") for e in evs]
+    except Exception as e:  # noqa: BLE001
+        log(f"suunnittelu: jalkapallon otteluita ei saatu ({e}) – aiemmin suunnitellut jalkapalloajot säilytetään")
+        ott = None
+    yht = suunnittelu.paivita(ott, kirjoita=os.environ.get("GITHUB_ACTIONS") == "true", loki=log)
+    CTX["suunnitelma"] = yht
+    return yht
+
+
+def _suunnitelmarivit() -> list[str]:
+    """Päivän katsaukseen: kaikkien mallien ajot seuraavan vuorokauden aikana."""
+    yht = CTX.get("suunnitelma") or {}
+    tul = yht.get("tulevat") or {}
+    if not tul:
+        return []
+    nimet = {"nhl-malli": "NHL", "jalkapallo-malli": "jalkapallo", "cs2-malli": "CS2"}
+    arvio = sum((yht.get("arvio_min_vrk") or {}).values())
+    rivi = ("🗓️ Ajot seuraavan 24 h aikana: " + ", ".join(f"{nimet.get(k, k)} {v}" for k, v in tul.items())
+            + (f" · arvio {arvio} Actions-min" if arvio else ""))
+    out = [rivi]
+    for repo, huom in (yht.get("huomiot") or {}).items():
+        for h in huom[:2]:
+            out.append(f"⚠️ {nimet.get(repo, repo)}: {h}")
+    return out
+
+
+def ilmoita():
+    """Telegram-viestit tila.json-tiedostosta (fbmodel/telegram.py). Ei koskaan kaada ajoa."""
+    try:
+        from fbmodel import telegram
+        telegram.ilmoita(DATA_DIR, "Jalkapallo", "⚽", paivan_katsaus=os.environ.get("GITHUB_WORKFLOW") == "daily",
+                         lisa=_suunnitelmarivit(), loki=log)
+    except Exception:  # noqa: BLE001
+        traceback.print_exc()
 
 
 def prune_live(keep_days: int = 10):
@@ -243,7 +276,9 @@ def main():
     ap.add_argument("--log-bets", action="store_true")
     ap.add_argument("--closing", action="store_true")
     ap.add_argument("--settle", action="store_true")
-    ap.add_argument("--telegram", action="store_true")
+    ap.add_argument("--telegram", action="store_true", help="(ei enää tarpeen: Telegram-viestit lähtevät aina)")
+    ap.add_argument("--suunnittelu", action="store_true", help="vain ajosuunnitelma (ei muita vaiheita)")
+    ap.add_argument("--ei-suunnittelua", action="store_true", help="älä päivitä ajosuunnitelmaa")
     a = ap.parse_args()
     status = {}
 
@@ -293,13 +328,14 @@ def main():
         c = step("closing_snap", tracking.save_closing_snapshot, odds, today_str())
         log(f"Sulkukertoimet: {n or 0} vetoa, {c or 0} kerroinriviä linjaliiketestiin")
         step("line_moves", tracking.update_line_moves)
-    if a.telegram and new is not None and len(new):
-        step("telegram", telegram, new)
     prune_live()
+    if not a.ei_suunnittelua:
+        step("suunnittelu", suunnittele)
     (DATA_DIR / "status.json").write_text(json.dumps({"utc": dt.datetime.now(dt.timezone.utc).isoformat(), **status}),
                                           encoding="utf-8")
     log(f"Valmis: {status}")
-    if "virhe" in status.values():
+    # Ajosuunnitelman virhe näkyy ohjauspaneelissa ja Telegramissa, mutta ei kaada mallin ajoa
+    if any(v == "virhe" for k, v in status.items() if k != "suunnittelu"):
         sys.exit(1)
 
 
@@ -309,3 +345,4 @@ if __name__ == "__main__":
         main()
     finally:
         tila.tallenna(CTX)   # ohjauspaneelin tila myös virheen jälkeen
+        ilmoita()            # Telegram: uudet vedot, hälytykset, aamuajossa päivän katsaus

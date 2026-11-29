@@ -1,0 +1,40 @@
+name: closing
+
+# Sulkukertoimet: noin 9 min ennen jokaista aloitusaikaa. Kertoimet 1,5 tunnin sisällä alkaviin otteluihin,
+# kirjattujen vetojen sulkukerroin ja CLV sekä linjaliiketestin sulkuhinnat. Kevyt ajo (ei ennusteita).
+on:
+  # Ajastus: Google Apps Script "Malliajastin" käynnistää ajon workflow_dispatchilla aikataulun
+  # config/ajastus.json mukaan; ajosuunnittelija (fbmodel/suunnittelu.py) kirjoittaa sinne ajot otteluaikojen
+  # perusteella. GitHubin omat ajastukset eivät toimi yksityisessä Free-repossa.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read   # tila.json: repon viimeisimmät ajot ohjauspaneeliin
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  closing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: bash ops/fetch_data.sh
+      - run: python scripts/run.py --odds --hours 1.5 --closing
+      - if: always()
+        run: bash ops/publish_data.sh closing
+      - name: Telegram-hälytys
+        if: failure()
+        run: python3 ops/telegram_halytys.py

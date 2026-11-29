@@ -28,9 +28,14 @@ def test_cron_kentat():
 
 
 def test_konfiguraation_tyot():
-    cfg = json.loads((ROOT / "config" / "ajastus.json").read_text(encoding="utf-8"))
+    # config/ajastus.json on nykyään ajosuunnittelijan generoima; vanha cron-job.org-synkronointi testataan
+    # kiinteällä esimerkillä
+    cfg = {"omistaja": "vappuplays-bit", "aikavyohyke": "UTC", "ajot": [
+        {"repo": "jalkapallo-malli", "workflow": "daily.yml", "cron": ["36 7 * * *"]},
+        {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "cron": ["48 10-19 * * 6,0", "55 17 * * 1-5"]},
+        {"repo": "nhl-malli", "workflow": "closing.yml", "cron": ["51 21 29 11 *"], "suunniteltu": True}]}
     jobs = aj.desired_jobs(cfg, "TOKEN", {"jalkapallo-malli": "main"})
-    assert len(jobs) == 9 and all(t.startswith(aj.PREFIX) for t in jobs)
+    assert len(jobs) == 4 and all(t.startswith(aj.PREFIX) for t in jobs)
     j = jobs["malli: jalkapallo-malli/pregame.yml #1"]
     assert j["url"].endswith("/repos/vappuplays-bit/jalkapallo-malli/actions/workflows/pregame.yml/dispatches")
     assert j["requestMethod"] == 1 and json.loads(j["extendedData"]["body"]) == {"ref": "main"}

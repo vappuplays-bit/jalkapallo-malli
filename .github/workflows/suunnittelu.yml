@@ -1,0 +1,39 @@
+name: suunnittelu
+
+# Kaikkien mallien ajosuunnitelma (config/ajastus.json) otteluaikojen mukaan. Jokainen jalkapallomallin ajo tekee
+# tämän lopuksi; tämä kevyt ajo tulee vain, jos jalkapallomallilla ei muuten olisi ajoa 6 tuntiin (esim.
+# otteluttomana päivänä), jotta NHL:n ja CS2:n uudet ottelut ja muuttuneet alkuajat ehtivät suunnitelmaan.
+on:
+  # Ajastus: Google Apps Script "Malliajastin" (config/ajastus.json). Voi käynnistää myös käsin.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read   # tila.json: repon viimeisimmät ajot ohjauspaneeliin
+
+concurrency:
+  group: data
+  cancel-in-progress: false
+
+jobs:
+  suunnittelu:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - run: bash ops/fetch_data.sh
+      - run: python scripts/run.py --suunnittelu
+      - if: always()
+        run: bash ops/publish_data.sh suunnittelu
+      - name: Telegram-hälytys
+        if: failure()
+        run: python3 ops/telegram_halytys.py
