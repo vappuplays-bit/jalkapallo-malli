@@ -200,6 +200,7 @@ def parse_offers(js: dict, ev: dict, league: str, book: str = "unibet") -> tuple
                 "participant": o.get("participant"), "participant_id": o.get("participantId"),
                 "line": (o.get("line") / 1000.0) if o.get("line") is not None else None,
                 "odds": o["odds"] / 1000.0, "bet_offer_id": bo.get("id"), "outcome_id": o.get("id"),
+                "main_line": "MAIN_LINE" in (bo.get("tags") or []),
             })
     return rows, unknown
 

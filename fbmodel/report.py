@@ -117,6 +117,25 @@ def build(value: pd.DataFrame, pred: pd.DataFrame, run_info: dict) -> str:
                       ["Ottelu", "Veto", "Kerroin", "Alin", "EV %", "Arvio"])
     else:
         out += ["_ei rivejä_", ""]
+    # reilut kertoimet päälinjoille: jos muualta löytyy kerroin >= alin pelattava, se on arvoveto mallin mukaan
+    out += ["## Reilut kertoimet päälinjoille", "",
+            "Kambin päälinjat. Reilu = 1 / (mallin ja kirjan yhdistelmä). Jos jokin muu vedonvälittäjä tarjoaa vähintään "
+            "alimman pelattavan kertoimen, veto täyttää EV-kynnyksen. Unibetin/Pafin marginaali on kulmissa noin 9 %, "
+            "joten arvoa löytyy useammin muualta.", ""]
+    if len(v) and "main_line" in v.columns:
+        ml = v[v["main_line"].fillna(False).astype(bool) & v["market"].isin(
+            ["corners_total", "corners_team", "sot_total", "sot_team", "shots_team"])].copy()
+        if len(ml):
+            ml = ml.sort_values("ev_model", ascending=False).drop_duplicates(["event_id", "market", "side", "line"])
+            ml = ml.assign(ottelu=ml["home_name"] + " – " + ml["away_name"],
+                           veto=[pick_text(r) for r in ml.to_dict("records")], malli=100 * ml["p_model"],
+                           reilu=1 / ml["p_final"]).sort_values(["start", "ottelu", "market"])
+            out += _table(ml, ["ottelu", "veto", "odds", "malli", "reilu", "min_odds"],
+                          ["Ottelu", "Veto", "Kambi", "Malli %", "Reilu", "Alin pelattava"])
+        else:
+            out += ["_ei päälinjoja_", ""]
+    else:
+        out += ["_ei päälinjoja_", ""]
     # ottelukohtaiset ennusteet
     if pred is not None and len(pred):
         p = pred.copy()
