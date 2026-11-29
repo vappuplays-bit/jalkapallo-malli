@@ -12,6 +12,7 @@ import numpy as np
 import pandas as pd
 
 from . import store
+from .market import offer_key
 from .config import MODEL_VERSION
 
 LOG = "logs/bets"
@@ -58,7 +59,7 @@ def log_value_bets(value: pd.DataFrame) -> pd.DataFrame:
 
 def fair_probs(snapshot: pd.DataFrame) -> pd.DataFrame:
     s = snapshot.copy()
-    key = s["bet_offer_id"].astype(str) + "|" + s["line"].astype(str) + "|" + s["participant"].astype(str)
+    key = offer_key(s)
     inv = 1 / s["odds"]
     tot = inv.groupby(key).transform("sum")
     n = inv.groupby(key).transform("size")

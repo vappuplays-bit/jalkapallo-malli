@@ -51,9 +51,19 @@ def kelly(p: float, odds: float, fraction: float = 0.25, cap: float = 0.03) -> f
     return float(np.clip(f * fraction, 0.0, cap))
 
 
+def offer_key(df: pd.DataFrame) -> pd.Series:
+    """Saman hinnoittelun ryhmä: tarjous (bet_offer_id); pelaajamarkkinoissa lisäksi pelaaja ja linja.
+
+    Tasoituksessa kotijoukkueen linja on -1.5 ja vierasjoukkueen +1.5 samassa tarjouksessa, joten linjaa tai
+    osallistujaa ei saa käyttää ryhmittelyyn muissa kuin pelaajamarkkinoissa."""
+    player = df["market"].astype(str).str.startswith("player_") if "market" in df.columns else False
+    extra = df["participant"].astype(str) + "|" + df["line"].astype(str)
+    return df["bet_offer_id"].astype(str) + np.where(player, "|" + extra, "")
+
+
 def book_probs(df: pd.DataFrame) -> pd.Series:
-    """Kirjan marginaaliton todennäköisyys saman tarjouksen (bet_offer_id + linja) sisällä."""
-    key = df["bet_offer_id"].astype(str) + "|" + df["line"].astype(str) + "|" + df["participant"].astype(str)
+    """Kirjan marginaaliton todennäköisyys saman tarjouksen sisällä (yksipuolisessa oletusmarginaali)."""
+    key = offer_key(df)
     inv = 1.0 / df["odds"]
     s = inv.groupby(key).transform("sum")
     n = inv.groupby(key).transform("size")

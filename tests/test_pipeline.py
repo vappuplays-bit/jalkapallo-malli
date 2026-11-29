@@ -52,8 +52,10 @@ def test_full_team_pipeline():
     # korkeampi linja -> pienempi yli-todennäköisyys
     t2 = val[(val["market"] == "corners_total") & (val["line"] == 11.5)].set_index("selection")["p_model"]
     assert t2["over"] < t["over"]
-    hc = val[val["market"] == "corners_hcp"].set_index("selection")["p_model"]
-    assert abs(hc["1"] + hc["2"] - 1) < 0.02
+    hc = val[val["market"] == "corners_hcp"].set_index("selection")
+    assert abs(hc.loc["1", "p_model"] + hc.loc["2", "p_model"] - 1) < 0.02
+    # kirjan hinta devigataan tasoituksen molempien puolten yli (eri linjat ja osallistujat samassa tarjouksessa)
+    assert abs(hc.loc["1", "p_book"] + hc.loc["2", "p_book"] - 1) < 1e-9
     md = report.build(val, pred, {"testi": 1})
     assert "Manchester United – Chelsea" in md
     card = report.bet_card(val.iloc[0].to_dict())
