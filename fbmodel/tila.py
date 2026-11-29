@@ -204,7 +204,7 @@ def kortti(r: dict) -> dict:
             "alku": aika(r.get("start")), "markkina": report.MARKET_FI.get(r.get("market"), r.get("market")),
             "valinta": valinta, "kerroin": _num(r.get("odds"), 2), "alin": _num(r.get("min_odds"), 2),
             "panos_u": _num(r.get("stake_u"), 2), "arvio": _int(r.get("rating")), "ev": _num(r.get("ev")),
-            "p": _num(r.get("p_final")), "kirja": _txt(r.get("book")) or "unibet", "huom": huom}
+            "p": _num(r.get("p_final")), "p_malli": _num(r.get("p_model")), "p_kirja": _num(r.get("p_book")), "kirja": _txt(r.get("book")) or "unibet", "huom": huom}
 
 
 def _paperivedot() -> dict:

@@ -233,9 +233,37 @@ def vetokortti(k: dict, laji: str) -> str:
              f"📊 Panos {_num(k.get('panos_u'), 'g')}U · Mallin arvio <b>{e(k.get('arvio') or '–')}/10</b>"
              f" · EV {_pros(k.get('ev'))} · osuma {_pros(k.get('p'), 0, False)}",
              f"🏆 {e(k.get('sarja'))} · {e(k.get('markkina'))}"]
+    peruste = perustelu(k)
+    if peruste:
+        rivit.append(f"🧠 {peruste}")
     if k.get("huom"):
         rivit.append(f"ℹ️ {e(k['huom'])}")
     return "\n".join(rivit)
+
+
+def perustelu(k: dict) -> str:
+    """Miksi veto: mallin todennäköisyys vs. vedonvälittäjän marginaaliton todennäköisyys (ja CS2:ssa
+    Polymarket), sekä ero prosenttiyksikköinä."""
+    osat = []
+    try:
+        pm = float(k["p_malli"]) if k.get("p_malli") is not None else None
+    except (TypeError, ValueError):
+        pm = None
+    if pm is not None:
+        osat.append(f"malli {_pros(pm, 0, False)}")
+    if k.get("p_viite") is not None:
+        osat.append(f"Polymarket {_pros(k['p_viite'], 0, False)}")
+    if k.get("p_kirja") is not None:
+        osat.append(f"{e((k.get('kirja') or 'unibet').capitalize())} {_pros(k['p_kirja'], 0, False)} (ilman marginaalia)")
+    if not osat:
+        return ""
+    teksti = "Peruste: " + ", ".join(osat)
+    try:
+        ero = 100 * (float(k["p"]) - float(k["p_kirja"]))
+        teksti += f" → yhdistetty arvio {_pros(k['p'], 0, False)}, " + f"{ero:+.0f}".replace("-", "−") + " %-yks. yli kertoimen"
+    except (TypeError, ValueError, KeyError):
+        pass
+    return teksti
 
 
 def _veto_avain(k: dict) -> str:
