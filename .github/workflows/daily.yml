@@ -4,7 +4,7 @@ name: daily
 # kertoimet seuraavalle 36 tunnille, ennusteet, joukkuemarkkinoiden arvovetojen kirjaus, Telegram.
 on:
   schedule:
-    - cron: "37 7 * * *"
+    - cron: "36 7 * * *"
   workflow_dispatch:
   push:
     branches: [main]
