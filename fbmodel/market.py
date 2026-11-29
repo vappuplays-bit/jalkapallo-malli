@@ -153,7 +153,8 @@ def apply_rules(df: pd.DataFrame) -> pd.DataFrame:
     d["ev"] = d["p_final"] * d["odds"] - 1
     d["ev_model"] = d["p_model"] * d["odds"] - 1
     thr = d["market"].map(EV_THRESHOLD).fillna(EV_DEFAULT)
-    d["min_odds"] = (1 + thr) / d["p_final"]
+    # Pyöristys ylöspäin sentin tarkkuuteen: näytetty alin kerroin täyttää kynnyksen aina (1.562 → 1.57, ei 1.56).
+    d["min_odds"] = np.ceil((1 + thr) / d["p_final"] * 100 - 1e-9) / 100
     d["gap"] = d["p_model"] - d["p_book"]
     cap = d["market"].map(MAX_GAP).fillna(MAX_GAP_DEFAULT)
     if "lineup_ok" not in d.columns:

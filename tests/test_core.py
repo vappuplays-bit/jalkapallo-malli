@@ -110,7 +110,8 @@ def test_rules_and_rating():
     assert bool(r.loc[0, "value"]) and r.loc[0, "rating"] >= 7
     assert not bool(r.loc[1, "value"]) and r.loc[1, "rating"] <= 6
     assert not bool(r.loc[2, "value"])  # kerroin yli 2,50 ja osuma alle 50 %
-    assert abs(r.loc[0, "min_odds"] - 1.05 / r.loc[0, "p_final"]) < 1e-12
+    raw = 1.05 / r.loc[0, "p_final"]
+    assert r.loc[0, "min_odds"] >= raw - 1e-12 and r.loc[0, "min_odds"] - raw < 0.01  # pyöristys ylöspäin
 
 
 def test_insane_ev_goes_to_check():

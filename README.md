@@ -88,8 +88,8 @@ Toisto: `python scripts/backtest.py --what all` (Actions: backtest-työnkulku).
 
 | Ajo | Aika | Mitä tekee |
 |---|---|---|
-| daily | 7.37 joka päivä | tulokset ja tilastot, ESPN-pelaajadata, vetojen ratkaisu, kertoimet 36 h eteen, ennusteet, joukkuemarkkinoiden vedot |
-| pregame | la–su 10.50–19.50 tunnin välein, ma–pe 17.55 ja 19.05 | kertoimet 4 h eteen, kokoonpanot, pelaajavedot, sulkukertoimet, CLV, Telegram |
+| daily | 7.36 joka päivä | tulokset ja tilastot, ESPN-pelaajadata, vetojen ratkaisu, kertoimet 36 h eteen, ennusteet, joukkuemarkkinoiden vedot |
+| pregame | la–su 10.48–19.48 tunnin välein, ma–pe 17.55 ja 19.05 | kertoimet 4 h eteen, kokoonpanot, pelaajavedot, sulkukertoimet, CLV, Telegram |
 | backfill | käsin | football-data kaikki kaudet, ESPN-pelaajahistoria |
 | backtest | käsin | walk-forward-testit |
 | probe | käsin tai probe.txt-muutos | datalähteiden luotaus |
