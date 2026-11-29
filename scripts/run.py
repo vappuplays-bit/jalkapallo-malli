@@ -157,8 +157,15 @@ def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
     value = predict.price_team_markets(odds, pred, models)
     # pelaajat
     pv = pd.DataFrame()
-    pm_hist = espn.player_matches(store.read("hist/espn_players"), store.read("hist/espn_teams"))
+    tm_hist = store.read("hist/espn_teams")
+    pm_hist = espn.player_matches(store.read("hist/espn_players"), tm_hist)
     if len(pm_hist):
+        mapping = espn.map_to_fd(store.read("hist/espn_events"), hist, store.read("hist/espn_fd_map"))
+        if len(mapping):
+            store.write(mapping, "hist/espn_fd_map")
+        scale = espn.shots_scale(tm_hist, mapping, hist)
+        for c in ("shots_mu_h", "shots_mu_a"):
+            pred[c + "_espn"] = pred[c] * pred["league"].map(scale).fillna(1.0)
         pc = calib.get("players", {})
         pmodel = PlayerModel(**{k: v for k, v in pc.items() if k in PlayerModel.__dataclass_fields__})
         pmodel.fit(pm_hist, asof)

@@ -321,7 +321,8 @@ def price_player_markets(odds: pd.DataFrame, pred: pd.DataFrame, pmodel, pm_hist
         ev = p.loc[eid]
         rows_side = {}
         for side in ("home", "away"):
-            mu_team = ev.get(f"shots_mu_h" if side == "home" else f"shots_mu_a")
+            col = "shots_mu_h" if side == "home" else "shots_mu_a"
+            mu_team = ev.get(col + "_espn", ev.get(col))
             if mu_team is None or not np.isfinite(mu_team):
                 continue
             if lu is not None and len(lu) and (lu["side"] == side).any():

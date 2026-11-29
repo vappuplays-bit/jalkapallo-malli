@@ -12,6 +12,7 @@ from __future__ import annotations
 import datetime as dt
 import re
 
+import numpy as np
 import pandas as pd
 
 from . import http
@@ -218,3 +219,48 @@ def player_matches(players: pd.DataFrame, teams: pd.DataFrame) -> pd.DataFrame:
         p[c] = pd.to_numeric(p[c], errors="coerce")
     p["starter"] = p["starter"].astype(bool)
     return p
+
+
+def map_to_fd(events: pd.DataFrame, matches: pd.DataFrame, old: pd.DataFrame | None = None) -> pd.DataFrame:
+    """ESPN-ottelu -> football-datan match_id (sarja, päivä ±1, joukkueparin nimet). Vanhat osumat säilyvät."""
+    from . import names
+    done = set(old["espn_id"]) if old is not None and len(old) else set()
+    todo = events[~events["espn_id"].astype(str).isin(done)] if events is not None else pd.DataFrame()
+    rows = []
+    if len(todo):
+        m = matches.copy()
+        m["day"] = pd.to_datetime(m["date"]).dt.normalize()
+        by = {k: g for k, g in m.groupby("league")}
+        for r in todo.itertuples(index=False):
+            g = by.get(r.league)
+            if g is None:
+                continue
+            t = pd.Timestamp(r.start)
+            day = (t.tz_convert(None) if t.tzinfo else t).normalize()
+            cand = g[(g["day"] - day).abs() <= pd.Timedelta(days=1)]
+            if cand.empty:
+                continue
+            pair = names.match_pair(r.home_name, r.away_name, list(zip(cand["home"], cand["away"])))
+            if pair:
+                hit = cand[(cand["home"] == pair[0]) & (cand["away"] == pair[1])]
+                rows.append({"espn_id": str(r.espn_id), "match_id": hit["match_id"].iloc[0], "league": r.league})
+    new = pd.DataFrame(rows)
+    if old is not None and len(old):
+        new = pd.concat([old, new], ignore_index=True) if len(new) else old
+    return new.drop_duplicates("espn_id", keep="last") if len(new) else new
+
+
+def shots_scale(teams: pd.DataFrame, mapping: pd.DataFrame, matches: pd.DataFrame, k: float = 500.0) -> dict:
+    """ESPN:n joukkuelaukaukset / football-datan laukaukset sarjoittain (kutistettuna kohti yhtä).
+
+    Pelaajan osuus lasketaan ESPN:n laukauksista, joukkueen odotus football-datan asteikolla."""
+    if teams is None or teams.empty or mapping is None or mapping.empty:
+        return {}
+    t = teams.merge(mapping, on="espn_id")
+    t = t.merge(matches[["match_id", "hs", "as_"]], on="match_id")
+    t["fd"] = np.where(t["side"] == "home", t["hs"], t["as_"])
+    t = t[t["shots"].notna() & t["fd"].notna()]
+    out = {}
+    for lg, g in t.groupby("league"):
+        out[lg] = float((g["shots"].sum() + k) / (g["fd"].sum() + k))
+    return out

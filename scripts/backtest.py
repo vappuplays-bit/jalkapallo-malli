@@ -18,8 +18,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
 
-from fbmodel import backtest as bt, dist, espn, names, store  # noqa: E402
-from fbmodel.config import LEAGUES, REPORT_DIR, ROOT, country_of  # noqa: E402
+from fbmodel import backtest as bt, dist, espn, store  # noqa: E402
+from fbmodel.config import REPORT_DIR, ROOT  # noqa: E402
 from fbmodel.players import PlayerModel  # noqa: E402
 
 OUT = REPORT_DIR / "backtest"
@@ -75,27 +75,6 @@ def team_markdown(res: pd.DataFrame) -> list[str]:
     return md
 
 
-def map_espn_to_fd(ev: pd.DataFrame, m: pd.DataFrame) -> dict:
-    """ESPN-ottelu -> football-datan match_id (sarja, päivä ±1, joukkueparin nimet)."""
-    out = {}
-    m = m.copy()
-    m["day"] = m["date"].dt.normalize()
-    by = {k: g for k, g in m.groupby("league")}
-    for r in ev.itertuples(index=False):
-        g = by.get(r.league)
-        if g is None:
-            continue
-        day = pd.Timestamp(r.start).tz_convert(None).normalize() if pd.Timestamp(r.start).tzinfo else pd.Timestamp(r.start).normalize()
-        cand = g[(g["day"] - day).abs() <= pd.Timedelta(days=1)]
-        if cand.empty:
-            continue
-        pair = names.match_pair(r.home_name, r.away_name, list(zip(cand["home"], cand["away"])))
-        if pair:
-            hit = cand[(cand["home"] == pair[0]) & (cand["away"] == pair[1])]
-            out[str(r.espn_id)] = hit["match_id"].iloc[0]
-    return out
-
-
 def players(start: str, tune_end: str) -> list[str]:
     pl, tm, ev = store.read("hist/espn_players"), store.read("hist/espn_teams"), store.read("hist/espn_events")
     m = store.read("hist/matches")
@@ -108,10 +87,12 @@ def players(start: str, tune_end: str) -> list[str]:
     if not tp.exists():
         return ["# Pelaajamalli", "", "Aja ensin joukkuetesti (pred_shots puuttuu)."]
     tpred = pd.read_parquet(tp)
-    mp = map_espn_to_fd(ev, m)
-    pm["match_id"] = pm["espn_id"].astype(str).map(mp)
+    mp = espn.map_to_fd(ev, m)
+    scale = espn.shots_scale(tm, mp, m)
+    pm["espn_id"] = pm["espn_id"].astype(str)
+    pm = pm.merge(mp[["espn_id", "match_id"]], on="espn_id", how="left")
     pm = pm.merge(tpred, on="match_id", how="left")
-    pm["team_mu"] = np.where(pm["side"] == "home", pm["mu_h"], pm["mu_a"])
+    pm["team_mu"] = np.where(pm["side"] == "home", pm["mu_h"], pm["mu_a"]) * pm["league"].map(scale).fillna(1.0)
     pcfg = json.loads(CALIB.read_text()).get("players", {})
     model = PlayerModel(**{k: v for k, v in pcfg.items() if k in PlayerModel.__dataclass_fields__})
     t = pd.Timestamp(start)
