@@ -385,6 +385,7 @@ def ilmoita(data_dir: Path, malli: str, laji: str, paivan_katsaus: bool = False,
         tulos["virhe"] = "tila.json ei päivittynyt tässä ajossa"
         return tulos
     try:
+        tg.chat_id()   # keskustelu talteen heti (getUpdates säilyttää /start-viestin vain vuorokauden)
         uudet_vedot(tg, tila, laji, nyt)
         halytykset(tg, tila, nyt)
         avain = f"katsaus|{nyt.astimezone(HELSINKI).date().isoformat()}"
