@@ -65,6 +65,23 @@ Rehellisesti:
   jos sivumarkkina ei päivity päämarkkinan liikkeen tai kokoonpanouutisen jälkeen, tai jos pelaajalinja ei
   huomioi poissaoloja.
 
+### Pelaajamalli (ESPN-data 7/2025–11/2026)
+
+Aloittaneet kenttäpelaajat, raportointijakso 2/2026–11/2026 (89 693 pelaaja-ottelua), viritys 10/2025–1/2026.
+Vertailu on vedonlyöjien tavallinen tapa: pelaajan 10 viimeisen aloituksen keskiarvo.
+
+| Markkina | Malli Brier | 10 viime aloitusta | Malli logloss | Vertailu logloss | Toteuma |
+|---|---|---|---|---|---|
+| SOT yli 0,5 | **0,1719** | 0,1845 | **0,520** | 0,584 | 27,6 % |
+| SOT yli 1,5 | **0,0585** | 0,0615 | **0,211** | 0,237 | 7,0 % |
+| Laukaukset yli 0,5 | **0,2038** | 0,2162 | **0,593** | 0,636 | 57,7 % |
+| Laukaukset yli 1,5 | **0,1628** | 0,1717 | **0,496** | 0,535 | 28,9 % |
+| Laukaukset yli 2,5 | **0,0965** | 0,1016 | **0,316** | 0,342 | 13,6 % |
+
+Kalibrointi on hyvä (SOT yli 0,5: mallin 0,35 → toteuma 0,35, 0,45 → 0,45, 0,60 → 0,59); välillä 0,15–0,31
+malli yliarvioi noin 2 prosenttiyksikköä. Hajonta NB k = 8,1. Malli voittaa 10 ottelun keskiarvon selvästi, mutta
+etua kirjaa vastaan tämäkään ei todista: pelaajalinjoista on tarjolla vain yli-puoli ja ne on varjostettu.
+
 Toisto: `python scripts/backtest.py --what all` (Actions: backtest-työnkulku).
 
 ## Ajastus (UTC)
@@ -83,6 +100,12 @@ pushaamalla sen. Täytön parametrit luetaan tiedostosta `ops/backfill.txt` (esi
 Minuuttikulutus on arviolta 500–650 min/kk. GitHub Free sisältää yksityisille repoille 2 000 min/kk koko tilille
 (NHL-malli käyttää noin 1 000). Ilman maksutapaa käyttö vain pysähtyy kiintiön täyttyessä, eli laskua ei voi
 tulla. Jos ajastus jää väliin: `bash ops/ensure_run.sh pregame`.
+
+GitHub ajaa ajastetut työnkulut sen käyttäjän nimissä, joka viimeksi muutti cron-riviä. Muuta siksi
+`.github/workflows/daily.yml`- ja `pregame.yml`-tiedostojen cron-rivejä vain omalla tunnuksellasi (esim. GitHubin
+web-editorilla). Jos ajastukset eivät silti käynnisty, varajärjestely on ilmainen ulkoinen ajastin
+(cron-job.org), joka kutsuu `workflow_dispatch`-rajapintaa hienojakoisella tokenilla (vain tämä repo, Actions: read
+and write).
 
 ## Tulokset
 

@@ -84,9 +84,15 @@ def players(start: str, tune_end: str) -> list[str]:
     pm = pm[pm["team_shots"].notna()]
     # joukkueen odotetut laukaukset: joukkuemallin walk-forward-ennusteet
     tp = OUT / "pred_shots.parquet"
-    if not tp.exists():
-        return ["# Pelaajamalli", "", "Aja ensin joukkuetesti (pred_shots puuttuu)."]
-    tpred = pd.read_parquet(tp)
+    if tp.exists():
+        tpred = pd.read_parquet(tp)
+    else:
+        # joukkueen laukausodotukset walk-forwardina pelaajajaksolle (kalibroiduin parametrein)
+        c = json.loads(CALIB.read_text())["shots"]
+        mm = m[m["lam_h"].notna()]
+        tpred = bt.walk_forward(mm, "shots", {k: c[k] for k in ("half_life", "ridge", "league_hl") if k in c},
+                                start=start)
+        tpred.to_parquet(tp, index=False)
     mp = espn.map_to_fd(ev, m)
     scale = espn.shots_scale(tm, mp, m)
     pm["espn_id"] = pm["espn_id"].astype(str)
@@ -130,7 +136,7 @@ def players(start: str, tune_end: str) -> list[str]:
           f"walk-forward-ennusteesta. NB-koko viritysjaksolta: SOT k={k_sot:.1f}, laukaukset k={k_sh:.1f}.", "",
           "| markkina | malli Brier | 10 viime aloitusta Brier | malli logloss | vertailu logloss | toteuma % |",
           "|---|---|---|---|---|---|"]
-    out = []
+    out, cal_md = [], []
     for what, line, mu, nv in (("SOT yli 0.5", 0.5, "mu_sot", "naive_sot"), ("SOT yli 1.5", 1.5, "mu_sot", "naive_sot"),
                                ("laukaukset yli 0.5", 0.5, "mu_shots", "naive_shots"),
                                ("laukaukset yli 1.5", 1.5, "mu_shots", "naive_shots"),
@@ -147,9 +153,11 @@ def players(start: str, tune_end: str) -> list[str]:
             q = pd.qcut(pm_, 8, duplicates="drop")
             cal = pd.DataFrame({"p": pm_, "y": y}).groupby(q, observed=True).agg(n=("y", "size"), malli=("p", "mean"),
                                                                                  toteuma=("y", "mean"))
-            md += ["", "Kalibrointi, SOT yli 0.5:", "", "| väli | n | malli | toteuma |", "|---|---|---|---|"]
-            md += [f"| {i} | {row.n} | {row.malli:.3f} | {row.toteuma:.3f} |" for i, row in cal.iterrows()]
-            md.append("")
+            cal_md += ["", "Kalibrointi, SOT yli 0.5:", "", "| mallin todennäköisyys | n | malli | toteuma |",
+                       "|---|---|---|---|"]
+            cal_md += [f"| {max(i.left, 0):.2f}–{i.right:.2f} | {int(row.n)} | {row.malli:.3f} | {row.toteuma:.3f} |"
+                       for i, row in cal.iterrows()]
+    md += cal_md + [""]
     pd.DataFrame(out).to_csv(OUT / "pelaajat.csv", index=False)
     calib = json.loads(CALIB.read_text())
     calib.setdefault("players", {}).update({"k_nb_sot": round(float(k_sot), 2), "k_nb_shots": round(float(k_sh), 2)})

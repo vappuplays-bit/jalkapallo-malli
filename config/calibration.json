@@ -1,7 +1,36 @@
 {
-  "_ohje": "Joukkuetilastomallien parametrit. Viritetty walk-forward-testillä 8/2021–7/2023 (18 sarjaa), raportoitu 8/2023–11/2026. k = NB-jakauman koko (pienempi = enemmän hajontaa), rho = koti- ja vierasmäärien riippuvuus (Gaussin kopula). Päivitys: scripts/backtest.py --write-calibration.",
-  "corners": {"half_life": 365, "ridge": 200, "league_hl": 400, "k_home": 14.25, "k_away": 11.93, "rho": -0.19},
-  "sot":     {"half_life": 365, "ridge": 800, "league_hl": 150, "k_home": 61.93, "k_away": 27.96, "rho": -0.023},
-  "shots":   {"half_life": 365, "ridge": 200, "league_hl": 60,  "k_home": 28.3,  "k_away": 21.25, "rho": -0.203},
-  "players": {"half_life": 365, "k_share": 25, "k_acc": 20, "k_min": 4, "norm_power": 0.6, "k_nb_shots": 6.0, "k_nb_sot": 6.0}
+  "_ohje": "Joukkuetilastomallien parametrit. Viritetty walk-forward-testillä 8/2021–7/2023 (18 sarjaa), raportoitu 8/2023–11/2026. k = NB-jakauman koko (pienempi = enemmän hajontaa), rho = koti- ja vierasmäärien riippuvuus (Gaussin kopula). Päivitys: scripts/backtest.py --write-calibration. Pelaajamalli: walk-forward 10/2025–11/2026 ESPN-datalla (89 693 aloittajan pelaaja-ottelua raportointijaksolla ≥ 2/2026), NB-koko viritysjaksolta.",
+  "corners": {
+    "half_life": 365,
+    "ridge": 200,
+    "league_hl": 400,
+    "k_home": 14.25,
+    "k_away": 11.93,
+    "rho": -0.19
+  },
+  "sot": {
+    "half_life": 365,
+    "ridge": 800,
+    "league_hl": 150,
+    "k_home": 61.93,
+    "k_away": 27.96,
+    "rho": -0.023
+  },
+  "shots": {
+    "half_life": 365,
+    "ridge": 200,
+    "league_hl": 60,
+    "k_home": 28.3,
+    "k_away": 21.25,
+    "rho": -0.203
+  },
+  "players": {
+    "half_life": 365,
+    "k_share": 25,
+    "k_acc": 20,
+    "k_min": 4,
+    "norm_power": 0.6,
+    "k_nb_shots": 8.06,
+    "k_nb_sot": 8.06
+  }
 }
