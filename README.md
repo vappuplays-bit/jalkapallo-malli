@@ -69,6 +69,9 @@ Toisto: `python scripts/backtest.py --what all` (Actions: backtest-työnkulku).
 | backtest | käsin | walk-forward-testit |
 | probe | käsin tai probe.txt-muutos | datalähteiden luotaus |
 
+Ajon voi käynnistää myös muuttamalla tiedostoa `ops/<ajo>.txt` (daily, pregame, backfill, backtest, probe) ja
+pushaamalla sen. Täytön parametrit luetaan tiedostosta `ops/backfill.txt` (esim. `espn_from=2025-07-15 budget=4800`).
+
 Minuuttikulutus on arviolta 500–650 min/kk. GitHub Free sisältää yksityisille repoille 2 000 min/kk koko tilille
 (NHL-malli käyttää noin 1 000). Ilman maksutapaa käyttö vain pysähtyy kiintiön täyttyessä, eli laskua ei voi
 tulla. Jos ajastus jää väliin: `bash ops/ensure_run.sh pregame`.

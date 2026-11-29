@@ -8,6 +8,10 @@ on:
       what:
         description: "team, players tai all"
         default: "all"
+  push:
+    branches: [main]
+    paths:
+      - "ops/backtest.txt"
 
 permissions:
   contents: write
@@ -30,6 +34,9 @@ jobs:
           cache: pip
       - run: pip install -q -r requirements.txt
       - run: bash ops/fetch_data.sh
-      - run: python scripts/backtest.py --what "${{ github.event.inputs.what }}"
+      - run: |
+          WHAT="${{ github.event.inputs.what }}"
+          if [ -z "$WHAT" ]; then WHAT=$(grep -o 'what=[a-z]*' ops/backtest.txt | cut -d= -f2 || true); fi
+          python scripts/backtest.py --what "${WHAT:-all}"
       - if: always()
         run: bash ops/publish_data.sh backtest

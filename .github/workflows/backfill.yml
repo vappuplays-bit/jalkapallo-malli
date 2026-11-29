@@ -41,8 +41,11 @@ jobs:
         run: python scripts/run.py --refresh-full
       - name: ESPN-pelaajadata
         run: |
+          # Käsin käynnistettäessä syötteet, push-käynnistyksessä ops/backfill.txt (esim. "espn_from=2025-07-15 budget=4800")
           FROM="${{ github.event.inputs.espn_from }}"
           BUDGET="${{ github.event.inputs.budget }}"
+          if [ -z "$FROM" ]; then FROM=$(grep -o 'espn_from=[0-9-]*' ops/backfill.txt | cut -d= -f2 || true); fi
+          if [ -z "$BUDGET" ]; then BUDGET=$(grep -o 'budget=[0-9]*' ops/backfill.txt | cut -d= -f2 || true); fi
           python scripts/run.py --espn-from "${FROM:-2025-07-15}" --espn-budget "${BUDGET:-4800}"
       - if: always()
         run: bash ops/publish_data.sh backfill

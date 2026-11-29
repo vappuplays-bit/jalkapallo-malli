@@ -9,6 +9,10 @@ on:
     - cron: "55 17 * * 1-5"
     - cron: "5 19 * * 1-5"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "ops/pregame.txt"
 
 permissions:
   contents: write
