@@ -3,8 +3,8 @@ name: daily
 # Aamuajo (9.37 Suomen talviaikaa): tulokset ja tilastot, ESPN-pelaajadata, vetojen ratkaisu,
 # kertoimet seuraavalle 36 tunnille, ennusteet, joukkuemarkkinoiden arvovetojen kirjaus, Telegram.
 on:
-  schedule:
-    - cron: "36 7 * * *"
+  # Ajastus: Google Apps Script "Malliajastin" käynnistää ajon workflow_dispatchilla aikataulun
+  # config/ajastus.json mukaan (joka päivä 7.36 UTC). GitHubin omat ajastukset eivät toimi yksityisessä Free-repossa.
   workflow_dispatch:
   push:
     branches: [main]

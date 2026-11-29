@@ -4,10 +4,8 @@ name: pregame
 # on vahvistettu), arvovetojen kirjaus, sulkukertoimet ja CLV, Telegram. Kokoonpanot julkaistaan noin tunti ennen
 # alkua, joten ajot ovat viikonloppuisin tunnin välein ja arkisin iltaotteluiden kohdalla (ajat UTC).
 on:
-  schedule:
-    - cron: "48 10-19 * * 6,0"
-    - cron: "55 17 * * 1-5"
-    - cron: "5 19 * * 1-5"
+  # Ajastus: Google Apps Script "Malliajastin" käynnistää ajon workflow_dispatchilla aikataulun
+  # config/ajastus.json mukaan (la–su 10.48–19.48 tunnin välein, ma–pe 17.55 ja 19.05 UTC). GitHubin omat ajastukset eivät toimi yksityisessä Free-repossa.
   workflow_dispatch:
   push:
     branches: [main]

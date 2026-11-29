@@ -1,14 +1,14 @@
 {
-  "_ohje": "Kaikkien mallien ajastukset (UTC). GitHub ei käynnistä ajastettuja ajoja luotettavasti yksityisissä Free-repoissa (29.11.2026: NHL 3 ajoa vuorokaudessa, jopa 5 h myöhässä; jalkapallo 0), joten cron-job.org käynnistää ajot workflow_dispatch-rajapinnan kautta. Muutos tähän tiedostoon synkronoi ajastukset automaattisesti (ajastin-työnkulku).",
+  "_ohje": "Kaikkien mallien ajastukset (UTC, cron-muoto). GitHub ei käynnistä ajastettuja ajoja luotettavasti yksityisissä Free-repoissa (29.11.2026: NHL 3 ajoa vuorokaudessa, jopa 5 h myöhässä; jalkapallo 0). Google Apps Script -projekti Malliajastin (lähdekoodi ops/malliajastin.gs) lukee tämän tiedoston tunnin välein ja käynnistää erääntyneet ajot workflow_dispatch-rajapinnalla viiden minuutin tarkkuudella. Muutos tähän tiedostoon tulee voimaan tunnin sisällä.",
   "omistaja": "vappuplays-bit",
   "aikavyohyke": "UTC",
   "ajot": [
-    {"repo": "jalkapallo-malli", "workflow": "daily.yml",   "cron": ["36 7 * * *"]},
+    {"repo": "jalkapallo-malli", "workflow": "daily.yml", "cron": ["36 7 * * *"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "cron": ["48 10-19 * * 6,0", "55 17 * * 1-5", "5 19 * * 1-5"]},
-    {"repo": "nhl-malli",        "workflow": "daily.yml",   "cron": ["22 9 * * *"]},
-    {"repo": "nhl-malli",        "workflow": "pregame.yml", "cron": ["47 15,18,21,0 * * *"]},
-    {"repo": "nhl-malli",        "workflow": "closing.yml", "cron": ["20,48 16-23,0-3 * * *"]},
-    {"repo": "cs2-malli",        "workflow": "daily.yml",   "cron": ["12 5 * * *"]},
-    {"repo": "cs2-malli",        "workflow": "cycle.yml",   "cron": ["37 */2 * * *"]}
+    {"repo": "nhl-malli", "workflow": "daily.yml", "cron": ["22 9 * * *"]},
+    {"repo": "nhl-malli", "workflow": "pregame.yml", "cron": ["47 15,18,21,0 * * *"]},
+    {"repo": "nhl-malli", "workflow": "closing.yml", "cron": ["20,48 16-23,0-3 * * *"]},
+    {"repo": "cs2-malli", "workflow": "daily.yml", "cron": ["12 5 * * *"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "cron": ["37 */2 * * *"]}
   ]
 }

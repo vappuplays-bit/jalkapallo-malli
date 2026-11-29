@@ -101,19 +101,20 @@ Minuuttikulutus on arviolta 500–650 min/kk. GitHub Free sisältää yksityisil
 (NHL-malli käyttää noin 1 000). Ilman maksutapaa käyttö vain pysähtyy kiintiön täyttyessä, eli laskua ei voi
 tulla. Jos ajastus jää väliin: `bash ops/ensure_run.sh pregame`.
 
-### Ajastin (cron-job.org)
+### Ajastin (Google Apps Script)
 
 GitHub ei käynnistä ajastettuja ajoja luotettavasti yksityisissä Free-repoissa (29.11.2026: NHL-repossa 3 ajoa
-vuorokaudessa ja jopa 5 h myöhässä, tässä repossa ei yhtään). Siksi ilmainen cron-job.org käynnistää kaikkien mallien
-(jalkapallo, NHL, CS2) ajot GitHubin `workflow_dispatch`-rajapinnan kautta.
+vuorokaudessa ja jopa 5 h myöhässä, tässä repossa ei yhtään). Siksi Google Apps Script -projekti **Malliajastin**
+(omistajan Google-tilillä, lähdekoodi `ops/malliajastin.gs`) käynnistää kaikkien mallien (jalkapallo, NHL, CS2) ajot
+GitHubin `workflow_dispatch`-rajapinnalla.
 
-- Ajat ovat tiedostossa `config/ajastus.json` (UTC). Kun tiedostoa muutetaan, `ajastin`-työnkulku synkronoi
-  cron-job.orgin töiden ajat automaattisesti. Työnkulkujen omat cron-rivit eivät enää ole käytössä.
-- Salaisuudet tämän repon Actions-asetuksissa:
-  - `CRONJOB_API_KEY`: cron-job.org → Settings → API.
-  - `DISPATCH_TOKEN`: hienojakoinen GitHub-token. Vain repot jalkapallo-malli, nhl-malli ja cs2-malli, oikeus
-    Actions: Read and write. Token ei voi lukea koodia.
-- cron-job.org lähettää sähköpostin, jos käynnistys epäonnistuu kahdesti peräkkäin (esim. token vanhentunut).
+- Aikataulu on tiedostossa `config/ajastus.json` (UTC, cron-muoto). Skripti lukee sen tunnin välein ja tarkistaa
+  viiden minuutin välein, onko jokin ajo erääntynyt. Muutos tiedostoon tulee voimaan tunnin sisällä.
+- Työnkulkujen `schedule`-rivit on poistettu, jotta GitHubin satunnaiset myöhästyneet ajot eivät tuplaa ajoja.
+- Token on skriptin ominaisuutena `GITHUB_TOKEN`: hienojakoinen, vain repot jalkapallo-malli, nhl-malli ja
+  cs2-malli, oikeudet Actions: Read and write ja Contents: Read. Vanhenee 29.11.2027.
+- Virheet: skriptin ominaisuus `VIIMEISIN_VIRHE` ja Apps Scriptin suoritusloki. Tarkistus: aja `tarkista()`.
+- Vaihtoehto: `scripts/ajastin.py` synkronoi saman aikataulun cron-job.orgiin, jos Apps Script ei jostain syystä käy.
 
 ## Tulokset
 
