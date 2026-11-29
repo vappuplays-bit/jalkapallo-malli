@@ -42,7 +42,7 @@
         "jarjestys": ["cycle.yml"],
         "paivabudjetti_min": 16,
         "tarpeet": [
-          {"nimi": "vedot", "workflow": "cycle.yml", "kattaa": ["daily.yml"], "ikkuna_min": [-150, -60], "prioriteetti": 1},
+          {"nimi": "vedot", "workflow": "cycle.yml", "kattaa": ["daily.yml"], "ikkuna_min": [-150, -45], "prioriteetti": 1},
           {"nimi": "sulkukertoimet", "workflow": "cycle.yml", "kattaa": ["daily.yml"], "ikkuna_min": [-17, -9], "prioriteetti": 2}
         ]
       }

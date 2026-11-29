@@ -59,10 +59,11 @@ class Tarve:
     nimi: str
     workflow: str
     kelpaa: frozenset          # työnkulut, joiden ajo täyttää tarpeen
-    alku: dt.datetime          # cron-ajan ikkuna (UTC)
-    loppu: dt.datetime
+    alku: dt.datetime          # uuden ajon aikaisin hetki (ikkunan alku, vähintään suunnitteluraja)
+    loppu: dt.datetime         # cron-ajan ikkunan loppu (UTC)
     ottelu: Ottelu
     prioriteetti: int          # 1 = tärkein; budjetin ylittyessä pudotetaan suurin numero ensin
+    alku0: dt.datetime | None = None   # alkuperäinen ikkunan alku: jo sovittu ajo ennen suunnittelurajaa kelpaa
 
 
 @dataclass
@@ -165,9 +166,8 @@ def tarpeet(ottelut: list[Ottelu], saannot: list[dict], nyt: dt.datetime, etukat
             loppu = _minuutiksi(o.alku) + dt.timedelta(minutes=b)
             if loppu < raja:
                 continue
-            alku = max(alku, raja)
             out.append(Tarve(o.repo, s["nimi"], s["workflow"], frozenset([s["workflow"], *s.get("kattaa", [])]),
-                             alku, loppu, o, int(s.get("prioriteetti", 1))))
+                             max(alku, raja), loppu, o, int(s.get("prioriteetti", 1)), alku))
     return out
 
 
@@ -179,7 +179,7 @@ def _ahne(tarpeet_: list[Tarve], pisteet: list[Ajo], jarjestys: list[str], vali_
     for wf in jarjestys + sorted({t.workflow for t in tarpeet_} - set(jarjestys)):
         ryhma = sorted((t for t in tarpeet_ if t.workflow == wf), key=lambda t: (t.loppu, t.alku))
         for t in ryhma:
-            osumat = [p for p in ajot if p.workflow in t.kelpaa and t.alku <= p.aika <= t.loppu]
+            osumat = [p for p in ajot if p.workflow in t.kelpaa and (t.alku0 or t.alku) <= p.aika <= t.loppu]
             syy = f"{t.nimi}: {t.ottelu.nimi} (alku {_klo(t.ottelu.alku)})"
             if osumat:
                 max(osumat, key=lambda p: p.aika).syyt.append(syy)

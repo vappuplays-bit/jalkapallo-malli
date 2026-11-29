@@ -92,11 +92,20 @@ def test_valmis_piste_tayttaa_tarpeen():
     ott = [S.Ottelu("cs2-malli", T("2026-12-05T06:00"), "X–Y")]
     kiinteat = S._kiinteat_pisteet(_pohja()["kiinteat"], "cs2-malli", nyt, nyt + dt.timedelta(hours=40))
     uudet, _ = S.suunnittele_malli("cs2-malli", ott, _malli("cs2-malli"), kiinteat, [], nyt, 70)
-    # aamuajo 05:12 kattaa vetoikkunan [03:30, 05:00]? ei: ikkuna päättyy 05:00 -> oma ajo 05:00; sulku 05:51
-    assert _ajat(uudet) == ["05:00", "05:51"]
-    ott = [S.Ottelu("cs2-malli", T("2026-12-05T06:30"), "X–Y")]       # vetoikkuna [04:00, 05:30] sisältää 05:12
+    # vetoikkuna [03:30, 05:15] sisältää aamuajon 05:12 -> vain sulku 05:51
+    assert _ajat(uudet) == ["05:51"]
+    ott = [S.Ottelu("cs2-malli", T("2026-12-05T05:45"), "X–Y")]       # vetoikkuna [03:15, 05:00] ei sisällä 05:12
     uudet, _ = S.suunnittele_malli("cs2-malli", ott, _malli("cs2-malli"), kiinteat, [], nyt, 70)
-    assert _ajat(uudet) == ["06:21"]
+    assert _ajat(uudet) == ["05:00", "05:36"]
+
+
+def test_ennen_suunnittelurajaa_sovittu_ajo_kelpaa():
+    # kokoonpanoikkuna [18:47, 19:03]; raja 18:58; kiinteä ajo 18:48 on jo sovittu -> ei uutta ajoa 19:03
+    nyt = T("2026-11-29T17:48")
+    ott = [S.Ottelu("jalkapallo-malli", T("2026-11-29T19:45"), "Como–Juventus")]
+    kiinteat = [S.Ajo("jalkapallo-malli", "pregame.yml", T("2026-11-29T18:48"), ["siirtymä"], "kiintea")]
+    uudet, _ = S.suunnittele_malli("jalkapallo-malli", ott, _malli("jalkapallo-malli"), kiinteat, [], nyt, 70)
+    assert _ajat(uudet) == ["19:36"]                               # vain sulku
 
 
 def test_budjetti_pudottaa_vahiten_tarkean():
