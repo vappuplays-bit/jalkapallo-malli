@@ -294,6 +294,13 @@ def tallenna(ctx: dict) -> None:
         except Exception as e:  # noqa: BLE001
             tila["paperivedot"] = {"virhe": str(e)[:200]}
         tila["data"] = _data()
+        try:
+            # Kaikkien mallien yhteinen aikataulu (Malliajastin lukee saman tiedoston): paneeli laskee siitä
+            # odotetut ajot ja seuraavan ajon jokaiselle mallille.
+            from .config import ROOT
+            tila["ajastus"] = json.loads((ROOT / "config" / "ajastus.json").read_text(encoding="utf-8"))
+        except Exception as e:  # noqa: BLE001
+            tila["ajastus"] = {"virhe": str(e)[:200]}
         repo = os.environ.get("GITHUB_REPOSITORY", "vappuplays-bit/jalkapallo-malli")
         tila["raportti_url"] = f"https://github.com/{repo}/blob/data/reports/viimeisin.md"
         tila["ajohistoria"], tila["ajohistoria_virhe"] = historia()
