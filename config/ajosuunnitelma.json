@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-11-29T17:48:54Z",
+  "paivitetty": "2026-11-29T18:50:19Z",
   "huomiot": {},
   "kiinteat": [
     {
@@ -65,9 +65,9 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 9,
-    "jalkapallo-malli": 21,
-    "nhl-malli": 17
+    "cs2-malli": 7,
+    "jalkapallo-malli": 22,
+    "nhl-malli": 14
   },
   "ajot": [
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-11-29T20:55Z", "klo": "22.55", "syyt": ["maalivahdit ja vedot: BOS–VAN (alku 00.00)"]},
@@ -97,13 +97,12 @@
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-11-30T19:36Z", "klo": "21.36", "syyt": ["sulkukertoimet: Cagliari–AC Milan (alku 21.45)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-11-30T19:51Z", "klo": "21.51", "syyt": ["sulkukertoimet: Espanyol–Getafe (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-11-30T20:06Z", "klo": "22.06", "syyt": ["sulkukertoimet: Casa Pia–S.C. Braga (alku 22.15)", "sulkukertoimet: Benfica–Famalicão (alku 22.15)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T05:00Z", "klo": "07.00", "syyt": ["vedot: Team Liquid–Made in Brazil (alku 08.00)", "vedot: 1w Team–Nemiga Gaming (alku 08.00)", "vedot: Astralis–The Mongolz (alku 08.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T05:51Z", "klo": "07.51", "syyt": ["sulkukertoimet: Team Liquid–Made in Brazil (alku 08.00)", "sulkukertoimet: 1w Team–Nemiga Gaming (alku 08.00)", "sulkukertoimet: Astralis–The Mongolz (alku 08.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T07:30Z", "klo": "09.30", "syyt": ["vedot: FlyQuest–Eternal Fire (alku 10.30)", "vedot: aimclub–xmeta (alku 11.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T07:45Z", "klo": "09.45", "syyt": ["vedot: FlyQuest–Eternal Fire (alku 10.30)", "vedot: aimclub–xmeta (alku 11.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T08:21Z", "klo": "10.21", "syyt": ["sulkukertoimet: FlyQuest–Eternal Fire (alku 10.30)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T08:51Z", "klo": "10.51", "syyt": ["sulkukertoimet: aimclub–xmeta (alku 11.00)", "vedot: 100 Thieves–PARIVISION (alku 13.00)", "vedot: Betclic–Alliance (alku 13.00)", "vedot: Ninjas in Pyjamas–Natus Vincere (alku 13.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T10:51Z", "klo": "12.51", "syyt": ["sulkukertoimet: 100 Thieves–PARIVISION (alku 13.00)", "sulkukertoimet: Betclic–Alliance (alku 13.00)", "sulkukertoimet: Ninjas in Pyjamas–Natus Vincere (alku 13.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T00:00Z", "klo": "02.00", "syyt": ["vedot: Without a Roof–Marsborne (alku 03.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T00:15Z", "klo": "02.15", "syyt": ["vedot: Without a Roof–Marsborne (alku 03.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T00:51Z", "klo": "02.51", "syyt": ["sulkukertoimet: Without a Roof–Marsborne (alku 03.00)"]}
   ]
 }
