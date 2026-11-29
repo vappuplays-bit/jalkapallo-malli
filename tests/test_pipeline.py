@@ -24,10 +24,12 @@ def _odds():
 def test_parse_offers():
     o, unknown = _odds()
     got = set(o["market"])
-    assert {"x12", "ou_goals", "corners_total", "corners_team", "corners_hcp", "sot_total", "sot_team",
-            "shots_total", "player_sot"} <= got
-    assert not (o["criterion"] == "Total Corners - 1st Half").any()
-    assert any(u["label"] == "Total Cards" for u in unknown)
+    assert {"x12", "ou_goals", "corners_total", "corners_team", "corners_hcp3", "corners_1x2", "sot_total",
+            "sot_team", "shots_total", "player_sot", "player_shots"} <= got
+    assert not o["criterion"].str.contains("1st Half").any()
+    assert not o["criterion"].str.contains("Next Corner").any()
+    labels = {u["label"] for u in unknown}
+    assert "Total Cards" in labels and "Goalkeeper Saves (Settled using Opta data)" in labels
     side = o[o["market"] == "corners_team"].groupby("criterion")["side"].first().to_dict()
     assert side == {"Total Corners by Manchester United": "home", "Total Corners by Chelsea": "away"}
 
@@ -44,7 +46,7 @@ def test_full_team_pipeline():
     for s in ("corners", "sot", "shots"):
         assert np.isfinite(pred.loc[0, f"{s}_mu_h"]) and pred.loc[0, f"{s}_mu_h"] > 0
     val = predict.price_team_markets(odds, pred, models)
-    assert len(val) >= 14
+    assert len(val) >= 30
     assert val["p_model"].between(0.01, 0.99).all()
     # yli + alle samalla linjalla = 1 (ei palautuksia puolikkailla linjoilla)
     t = val[(val["market"] == "corners_total") & (val["line"] == 9.5)].set_index("selection")["p_model"]
@@ -52,10 +54,15 @@ def test_full_team_pipeline():
     # korkeampi linja -> pienempi yli-todennäköisyys
     t2 = val[(val["market"] == "corners_total") & (val["line"] == 11.5)].set_index("selection")["p_model"]
     assert t2["over"] < t["over"]
-    hc = val[val["market"] == "corners_hcp"].set_index("selection")
-    assert abs(hc.loc["1", "p_model"] + hc.loc["2", "p_model"] - 1) < 0.02
-    # kirjan hinta devigataan tasoituksen molempien puolten yli (eri linjat ja osallistujat samassa tarjouksessa)
-    assert abs(hc.loc["1", "p_book"] + hc.loc["2", "p_book"] - 1) < 1e-9
+    hc = val[(val["market"] == "corners_hcp3") & (val["line"] == -1.0)].set_index("selection")
+    assert abs(hc["p_model"].sum() - 1) < 1e-9 and abs(hc["p_book"].sum() - 1) < 1e-9
+    # tasoitus -2: kotijoukkueen voitto epätodennäköisempi kuin tasoituksella -1
+    h2 = val[(val["market"] == "corners_hcp3") & (val["line"] == -2.0) & (val["selection"] == "1")]["p_model"].iloc[0]
+    assert h2 < hc.loc["1", "p_model"]
+    # yksipuolinen SOT-tikapuu: kirjan todennäköisyys sovituksesta, laskee linjan noustessa
+    st = val[val["market"] == "sot_total"].sort_values("line")
+    assert st["p_book"].is_monotonic_decreasing and st["book_mu"].notna().all()
+    assert 8.0 < st["book_mu"].iloc[0] < 12.0
     md = report.build(val, pred, {"testi": 1})
     assert "Manchester United – Chelsea" in md
     card = report.bet_card(val.iloc[0].to_dict())

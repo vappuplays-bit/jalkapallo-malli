@@ -21,7 +21,7 @@ from .teamstats import StatModel
 
 CALIB_PATH = ROOT / "config" / "calibration.json"
 STAT_OF_MARKET = {"corners_total": "corners", "corners_team": "corners", "corners_hcp": "corners",
-                  "corners_1x2": "corners", "sot_total": "sot", "sot_team": "sot", "shots_total": "shots",
+                  "corners_hcp3": "corners", "corners_1x2": "corners", "sot_total": "sot", "sot_team": "sot", "shots_total": "shots",
                   "shots_team": "shots"}
 SOURCE_WEIGHT = {"kambi": 1.0, "betfair_ex": 1.5, "pinnacle": 2.0}
 
@@ -185,7 +185,7 @@ def _p_for_row(r, sm: StatModel, mh: float, ma: float, cache: dict) -> float | N
             pmf = cache[key]
         _, p = dist.ev_ou(pmf, float(line), np.array([2.0]), sel)
         return float(p[0])
-    if m in ("corners_hcp", "corners_1x2"):
+    if m in ("corners_hcp", "corners_hcp3", "corners_1x2"):
         key = ("j", r.event_id)
         if key not in cache:
             h, a = dist.joint_samples(np.array([mh]), np.array([ma]), sm.k_home, sm.k_away, sm.rho, n=20000)
@@ -194,6 +194,12 @@ def _p_for_row(r, sm: StatModel, mh: float, ma: float, cache: dict) -> float | N
         diff = h - a
         if m == "corners_1x2":
             return float({"1": np.mean(diff > 0), "X": np.mean(diff == 0), "2": np.mean(diff < 0)}.get(sel, np.nan))
+        if m == "corners_hcp3":
+            # tasoitus kotijoukkueelle; kaikilla kolmella vaihtoehdolla sama linja
+            if line is None or not np.isfinite(line):
+                return None
+            d3 = diff + line
+            return float({"1": np.mean(d3 > 0), "X": np.mean(d3 == 0), "2": np.mean(d3 < 0)}.get(sel, np.nan))
         if line is None or not np.isfinite(line) or sel not in ("1", "2"):
             return None
         d = diff + line if sel == "1" else -diff + line
@@ -216,7 +222,7 @@ def price_team_markets(odds: pd.DataFrame, pred: pd.DataFrame, models: dict[str,
     o = odds[odds["market"].isin(STAT_OF_MARKET)].copy()
     if o.empty:
         return o
-    o["p_book"] = market.book_probs(o)
+    o["p_book"], o["book_mu"] = market.book_probs(o, return_mu=True)
     p = pred.set_index("event_id")
     cache: dict = {}
     vals = []
@@ -309,7 +315,7 @@ def price_player_markets(odds: pd.DataFrame, pred: pd.DataFrame, pmodel, pm_hist
     o = odds[odds["market"].isin(["player_sot", "player_shots"])].copy()
     if o.empty:
         return o
-    o["p_book"] = market.book_probs(o)
+    o["p_book"], o["book_mu"] = market.book_probs(o, return_mu=True)
     p = pred.set_index("event_id")
     rate = pmodel.recent_start_rate(pm_hist) if pm_hist is not None and len(pm_hist) else pd.Series(dtype=float)
     out = []

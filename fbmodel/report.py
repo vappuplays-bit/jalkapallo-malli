@@ -11,7 +11,7 @@ from .config import HELSINKI, LEAGUES, MODEL_VERSION
 from .market import MAX_ODDS, MIN_P
 
 MARKET_FI = {
-    "corners_total": "Kulmat yhteensä", "corners_team": "Joukkueen kulmat", "corners_hcp": "Kulmatasoitus",
+    "corners_total": "Kulmat yhteensä", "corners_team": "Joukkueen kulmat", "corners_hcp": "Kulmatasoitus", "corners_hcp3": "Kulmatasoitus (1X2)",
     "corners_1x2": "Eniten kulmia", "sot_total": "Laukaukset maalia kohti yhteensä",
     "sot_team": "Joukkueen laukaukset maalia kohti", "shots_total": "Laukaukset yhteensä",
     "shots_team": "Joukkueen laukaukset", "player_sot": "Pelaajan laukaukset maalia kohti",
@@ -45,6 +45,8 @@ def pick_text(r) -> str:
     if m == "corners_hcp":
         team = r["home_name"] if r["selection"] == "1" else r["away_name"]
         return f"{team} kulmatasoitus {line:+g}"
+    if m == "corners_hcp3":
+        return f"Kulmatasoitus {r['home_name']} {line:+g}: {sel}"
     if m == "corners_1x2":
         return f"Eniten kulmia: {sel}"
     what = {"corners_total": "Kulmat", "sot_total": "Laukaukset maalia kohti", "shots_total": "Laukaukset"}[m]

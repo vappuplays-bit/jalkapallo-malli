@@ -17,20 +17,20 @@ RATING_BET_MIN = 7
 
 # EV-kynnys markkinoittain (alin pelattava kerroin = (1 + kynnys) / p)
 EV_THRESHOLD = {
-    "corners_total": 0.05, "corners_team": 0.05, "corners_hcp": 0.06, "corners_1x2": 0.06,
+    "corners_total": 0.05, "corners_team": 0.05, "corners_hcp": 0.06, "corners_hcp3": 0.06, "corners_1x2": 0.06,
     "sot_total": 0.05, "sot_team": 0.05, "shots_total": 0.05, "shots_team": 0.05,
     "player_sot": 0.07, "player_shots": 0.07,
 }
 EV_DEFAULT = 0.06
 # Mallin paino lopullisessa todennäköisyydessä (loput kirjan marginaalittomasta hinnasta)
 MODEL_WEIGHT = {
-    "corners_total": 0.5, "corners_team": 0.6, "corners_hcp": 0.5, "corners_1x2": 0.5,
+    "corners_total": 0.5, "corners_team": 0.6, "corners_hcp": 0.5, "corners_hcp3": 0.5, "corners_1x2": 0.5,
     "sot_total": 0.6, "sot_team": 0.6, "shots_total": 0.6, "shots_team": 0.6,
     "player_sot": 0.6, "player_shots": 0.6,
 }
 # Suurin sallittu ero mallin ja kirjan välillä (todennäköisyysyksikköinä)
 MAX_GAP = {
-    "corners_total": 0.08, "corners_team": 0.10, "corners_hcp": 0.08, "corners_1x2": 0.08,
+    "corners_total": 0.08, "corners_team": 0.10, "corners_hcp": 0.08, "corners_hcp3": 0.08, "corners_1x2": 0.08,
     "sot_total": 0.10, "sot_team": 0.10, "shots_total": 0.10, "shots_team": 0.10,
     "player_sot": 0.12, "player_shots": 0.12,
 }
@@ -51,23 +51,95 @@ def kelly(p: float, odds: float, fraction: float = 0.25, cap: float = 0.03) -> f
     return float(np.clip(f * fraction, 0.0, cap))
 
 
+def _txt(s: pd.Series) -> pd.Series:
+    """Merkkijonoksi niin, että puuttuva arvo on tyhjä (pandas 3 säilyttää NaN:n astype(str):ssä)."""
+    return s.astype(object).where(s.notna(), "").astype(str)
+
+
 def offer_key(df: pd.DataFrame) -> pd.Series:
     """Saman hinnoittelun ryhmä: tarjous (bet_offer_id); pelaajamarkkinoissa lisäksi pelaaja ja linja.
 
     Tasoituksessa kotijoukkueen linja on -1.5 ja vierasjoukkueen +1.5 samassa tarjouksessa, joten linjaa tai
     osallistujaa ei saa käyttää ryhmittelyyn muissa kuin pelaajamarkkinoissa."""
     player = df["market"].astype(str).str.startswith("player_") if "market" in df.columns else False
-    extra = df["participant"].astype(str) + "|" + df["line"].astype(str)
-    return df["bet_offer_id"].astype(str) + np.where(player, "|" + extra, "")
+    extra = _txt(df["participant"]) + "|" + _txt(df["line"])
+    return _txt(df["bet_offer_id"]) + np.where(player, "|" + extra, "")
 
 
-def book_probs(df: pd.DataFrame) -> pd.Series:
-    """Kirjan marginaaliton todennäköisyys saman tarjouksen sisällä (yksipuolisessa oletusmarginaali)."""
+# Yksipuolisten (vain yli) linjojen tikapuusovituksen NB-koko markkinoittain
+LADDER_K = {"corners_total": 30.0, "corners_team": 13.0, "sot_total": 40.0, "sot_team": 40.0,
+            "shots_total": 25.0, "shots_team": 25.0, "player_sot": 6.0, "player_shots": 6.0}
+
+
+MAX_LADDER_MARGIN = 0.12   # yksipuolisen tikapuun marginaali rajataan välille 0–12 %
+
+
+def _surv(lines: np.ndarray, mu: float, k: float) -> np.ndarray:
+    from scipy.stats import nbinom
+    return nbinom.sf(np.floor(lines), k, k / (k + mu))
+
+
+def fit_ladder(lines, odds, k: float) -> tuple[float, float]:
+    """Yksipuolinen tikapuu (vain yli-kertoimet usealla linjalla) -> kirjan odotusarvo mu ja marginaali m.
+
+    Malli: 1/kerroin = (1 + m) * P(X > linja), X ~ NB(mu, k). Kiinteällä mu:lla paras log(1+m) on residuaalien
+    keskiarvo, joten haku on yksiulotteinen."""
+    lines = np.asarray(lines, float)
+    y = np.log(1.0 / np.asarray(odds, float))
+    best = (np.inf, np.nan, np.nan)
+    grid = np.exp(np.linspace(np.log(0.05), np.log(80.0), 400))
+    for mu in grid:
+        sv = _surv(lines, mu, k)
+        if np.any(sv <= 1e-9):
+            continue
+        r = y - np.log(sv)
+        lm = float(np.clip(r.mean(), 0.0, np.log(1.0 + MAX_LADDER_MARGIN)))
+        err = float(np.sum((r - lm) ** 2))
+        if err < best[0]:
+            best = (err, mu, np.exp(lm) - 1)
+    return float(best[1]), float(best[2])
+
+
+def book_probs(df: pd.DataFrame, return_mu: bool = False):
+    """Kirjan marginaaliton todennäköisyys.
+
+    - Kaksi- tai kolmisuuntainen tarjous: marginaali poistetaan tarjouksen sisällä.
+    - Yksipuolinen tikapuu (Kambi tarjoaa SOT-, laukaus- ja pelaajalinjoista vain yli-puolen): sovitetaan
+      NB-jakauma ja marginaali kaikkiin saman perheen linjoihin.
+    - Yksittäinen yksipuolinen linja (esim. pelaajan SOT yli 0,5): marginaalina saman ajon tikapuiden mediaani.
+    """
     key = offer_key(df)
     inv = 1.0 / df["odds"]
     s = inv.groupby(key).transform("sum")
     n = inv.groupby(key).transform("size")
-    return pd.Series(np.where(n >= 2, inv / s, inv / ONE_SIDED_MARGIN), index=df.index)
+    out = pd.Series(np.where(n >= 2, inv / s, np.nan), index=df.index)
+    book_mu = pd.Series(np.nan, index=df.index)
+    one = (n == 1) & df["selection"].isin(["over", "yes"])
+    margins: dict[str, list[float]] = {}
+    if one.any():
+        fam = (_txt(df["event_id"]) + "|" + _txt(df["market"]) + "|" + _txt(df["side"]) + "|"
+               + _txt(df["participant"]))
+        x = df[one].assign(fam=fam[one])
+        for f, g in x.groupby("fam"):
+            g = g.drop_duplicates("line")
+            if g["line"].nunique() < 2:
+                continue
+            mkt = str(g["market"].iloc[0])
+            mu, m = fit_ladder(g["line"].values, g["odds"].values, LADDER_K.get(mkt, 20.0))
+            if not np.isfinite(mu):
+                continue
+            idx = x.index[x["fam"] == f]
+            out.loc[idx] = _surv(df.loc[idx, "line"].values.astype(float), mu, LADDER_K.get(mkt, 20.0))
+            book_mu.loc[idx] = mu
+            margins.setdefault(mkt.split("_")[0] if mkt.startswith("player_") else mkt, []).append(m)
+        rest = one & out.isna()
+        for i in df.index[rest]:
+            mkt = str(df.at[i, "market"])
+            pool = margins.get("player" if mkt.startswith("player_") else mkt) or sum(margins.values(), [])
+            m = float(np.median(pool)) if pool else ONE_SIDED_MARGIN - 1
+            out.at[i] = min(inv.at[i] / (1 + m), 0.99)
+    out = out.fillna(inv / ONE_SIDED_MARGIN)
+    return (out, book_mu) if return_mu else out
 
 
 def apply_rules(df: pd.DataFrame) -> pd.DataFrame:

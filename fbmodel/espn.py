@@ -27,9 +27,15 @@ TEAM_STATS = {"totalShots": "shots", "shotsOnTarget": "sot", "wonCorners": "corn
               "redCards": "rc"}
 
 
-def scoreboard(slug: str, start: dt.date, end: dt.date | None = None) -> list[dict]:
-    end = end or start
-    js = http.get_json(f"{API}/{slug}/scoreboard", params={"dates": f"{start:%Y%m%d}-{end:%Y%m%d}", "limit": 500})
+def scoreboard(slug: str, day: dt.date | None = None, month: tuple[int, int] | None = None) -> list[dict]:
+    """Otteluohjelma yhdeltä päivältä (dates=YYYYMMDD) tai kuukaudelta (dates=YYYYMM).
+
+    ESPN:n jalkapallorajapinta ei hyväksy päivävälejä (YYYYMMDD-YYYYMMDD -> 400)."""
+    if month is not None:
+        dates = f"{month[0]:04d}{month[1]:02d}"
+    else:
+        dates = f"{(day or dt.date.today()):%Y%m%d}"
+    js = http.get_json(f"{API}/{slug}/scoreboard", params={"dates": dates, "limit": 500})
     out = []
     for e in js.get("events", []):
         comp = (e.get("competitions") or [{}])[0]
@@ -41,6 +47,14 @@ def scoreboard(slug: str, start: dt.date, end: dt.date | None = None) -> list[di
                     "home_name": (h.get("team") or {}).get("displayName"), "away_name": (a.get("team") or {}).get("displayName"),
                     "home_id": (h.get("team") or {}).get("id"), "away_id": (a.get("team") or {}).get("id"),
                     "home_score": h.get("score"), "away_score": a.get("score")})
+    return out
+
+
+def months_between(start: dt.date, end: dt.date) -> list[tuple[int, int]]:
+    out, y, m = [], start.year, start.month
+    while (y, m) <= (end.year, end.month):
+        out.append((y, m))
+        y, m = (y + 1, 1) if m == 12 else (y, m + 1)
     return out
 
 
@@ -76,6 +90,12 @@ def _sub_minutes(p: dict) -> tuple[bool, float | None, float | None]:
     return starter, m_in, m_out
 
 
+def _position(p: dict) -> str | None:
+    pos = (p.get("position") or {}).get("abbreviation") or (p.get("position") or {}).get("name")
+    # vaihtopenkin pelaajan pelipaikka on 'SUB' -> ei tietoa pelipaikasta
+    return None if not pos or str(pos).upper() in ("SUB", "SUBSTITUTE") else pos
+
+
 def parse_summary(js: dict, espn_id: str, slug: str) -> tuple[pd.DataFrame, pd.DataFrame]:
     """Palauttaa (pelaajat, joukkueet). Pelaajarivi: aloitti, minuutit, laukaukset, SOT ym."""
     players, teams = [], []
@@ -91,7 +111,7 @@ def parse_summary(js: dict, espn_id: str, slug: str) -> tuple[pd.DataFrame, pd.D
             row = {"espn_id": espn_id, "slug": slug, "side": side, "team": team,
                    "player": (p.get("athlete") or {}).get("displayName"),
                    "player_id": str((p.get("athlete") or {}).get("id")),
-                   "position": (p.get("position") or {}).get("abbreviation") or (p.get("position") or {}).get("name"),
+                   "position": _position(p),
                    "formation_place": p.get("formationPlace"), "starter": starter, "min_in": m_in, "min_out": m_out,
                    "completed": completed}
             for s in p.get("stats", []) or []:
@@ -152,16 +172,17 @@ def update_history(slugs: dict[str, str], start: dt.date, end: dt.date, players:
     new_ev, new_pl, new_tm = [], [], []
     done = True
     for lg, slug in slugs.items():
-        d = start
-        while d <= end:
-            d2 = min(d + dt.timedelta(days=chunk_days - 1), end)
+        for ym in months_between(start, end):
             try:
-                sb = scoreboard(slug, d, d2)
+                sb = scoreboard(slug, month=ym)
             except Exception as e:  # noqa: BLE001
-                print(f"espn scoreboard {slug} {d}–{d2} epäonnistui: {e}")
+                print(f"espn scoreboard {slug} {ym} epäonnistui: {e}")
                 sb = []
             for e in sb:
                 if not e.get("completed") or e["espn_id"] in have:
+                    continue
+                d0 = pd.Timestamp(e["start"]).date() if e.get("start") else None
+                if d0 is None or d0 < start or d0 > end:
                     continue
                 if time.monotonic() - t0 > time_budget_s:
                     done = False
@@ -185,7 +206,6 @@ def update_history(slugs: dict[str, str], start: dt.date, end: dt.date, players:
                 have.add(e["espn_id"])
             if not done:
                 break
-            d = d2 + dt.timedelta(days=1)
         if not done:
             break
 

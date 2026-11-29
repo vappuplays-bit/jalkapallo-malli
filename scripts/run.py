@@ -122,7 +122,8 @@ def fetch_lineups(odds: pd.DataFrame, hours_ahead: float = 2.5) -> tuple[dict, d
         day = pd.Timestamp(r["start"]).date()
         if (slug, day) not in sched_cache:
             try:
-                sched_cache[(slug, day)] = pd.DataFrame(espn.scoreboard(slug, day - dt.timedelta(days=1), day))
+                rows = espn.scoreboard(slug, day=day) + espn.scoreboard(slug, day=day - dt.timedelta(days=1))
+                sched_cache[(slug, day)] = pd.DataFrame(rows)
             except Exception as e:  # noqa: BLE001
                 log(f"ESPN scoreboard {slug} epäonnistui: {e}")
                 sched_cache[(slug, day)] = pd.DataFrame()

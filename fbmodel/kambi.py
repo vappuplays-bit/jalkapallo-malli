@@ -62,7 +62,8 @@ def classify(label: str, occurrence: str | None, lifetime: str | None, bo_type: 
                      r"next corner|odd|even|in a row|each half|both", lab):
             return None
         if "handicap" in lab:
-            return "corners_hcp"
+            # Kambin 'Corners 3-Way Handicap': 1/X/2, sama kotijoukkueen tasoitus kaikilla vaihtoehdoilla
+            return "corners_hcp3" if "OT_CROSS" in out_types else "corners_hcp"
         if "most corners" in lab or ({"OT_ONE", "OT_TWO"} <= out_types and "over" not in lab):
             return "corners_1x2"
         if {"OT_OVER", "OT_UNDER"} & out_types:

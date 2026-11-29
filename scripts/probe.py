@@ -141,6 +141,7 @@ def main():
 
     # --- Understat (uudet JSON-rajapinnat ja vanha sivu) ---
     xh = {"X-Requested-With": "XMLHttpRequest", "Referer": "https://understat.com/league/EPL/2026"}
+    fetch("understat_home", "https://understat.com/", "understat_home.html", limit=60_000)
     r = fetch("understat_league_api", "https://understat.com/getLeagueData/EPL/2026", headers=xh)
     match_id = player_id = None
     if r is not None and r.status_code == 200:
@@ -175,24 +176,21 @@ def main():
         if r is not None and r.status_code == 200:
             save_json("understat_player_api.json", r.json(), limit=800_000)
 
-    # --- ESPN (piilotettu API) ---
+    # --- ESPN (piilotettu API): päivä (YYYYMMDD) tai kuukausi (YYYYMM); päivävälit eivät kelpaa ---
     espn = "https://site.api.espn.com/apis/site/v2/sports/soccer"
-    d0 = (today - dt.timedelta(days=2)).strftime("%Y%m%d")
-    d1 = (today + dt.timedelta(days=2)).strftime("%Y%m%d")
     finished = upcoming = None
     for slug in ("eng.1", "eng.2", "eng.3", "eng.4", "sco.1", "ger.1", "ger.2", "ita.1", "ita.2", "esp.1", "esp.2",
-                 "fra.1", "fra.2", "ned.1", "bel.1", "por.1", "tur.1", "gre.1", "uefa.champions", "fin.1"):
-        r = fetch(f"espn_scoreboard_{slug}", f"{espn}/{slug}/scoreboard", params={"dates": f"{d0}-{d1}"})
+                 "fra.1", "fra.2", "ned.1", "bel.1", "por.1", "tur.1", "gre.1"):
+        r = fetch(f"espn_month_{slug}", f"{espn}/{slug}/scoreboard", params={"dates": f"{today:%Y%m}"})
         if r is None or r.status_code != 200:
             continue
         evs = r.json().get("events", [])
         states = collections.Counter(e.get("status", {}).get("type", {}).get("state") for e in evs)
-        record(f"espn_{slug}_events", "-", n=len(evs), states=dict(states))
+        record(f"espn_{slug}_month", "-", n=len(evs), states=dict(states))
         if slug == "eng.1":
-            save_json("espn_scoreboard_eng1.json", r.json(), limit=400_000)
             for e in evs:
                 st = e.get("status", {}).get("type", {}).get("state")
-                if st == "post" and finished is None:
+                if st == "post":
                     finished = e["id"]
                 if st == "pre" and upcoming is None:
                     upcoming = e["id"]
@@ -201,50 +199,38 @@ def main():
             r = fetch(f"espn_summary_{tag}", f"{espn}/eng.1/summary", params={"event": eid})
             if r is not None and r.status_code == 200:
                 js = r.json()
+                for k in ("article", "news", "videos", "commentary", "standings", "leaders", "broadcasts"):
+                    js.pop(k, None)
                 save_json(f"espn_summary_{tag}.json", js)
-                record(f"espn_summary_{tag}_keys", "-", keys=list(js.keys()))
-    fetch("espn_teams_eng1", f"{espn}/eng.1/teams", "espn_teams_eng1.json", limit=200_000)
+                record(f"espn_summary_{tag}_keys", "-", keys=list(js.keys()),
+                       roster_sizes=[len(x.get("roster", []) or []) for x in js.get("rosters", [])])
+    r = fetch("espn_day_eng1", f"{espn}/eng.1/scoreboard", params={"dates": f"{today:%Y%m%d}"})
 
-    # --- Muut ---
-    r = fetch("clubelo_day", f"http://api.clubelo.com/{today:%Y-%m-%d}")
-    if r is not None and r.status_code == 200:
-        save_text("clubelo_head.csv", "\n".join(r.text.splitlines()[:30]))
-    fetch("clubelo_fixtures", "http://api.clubelo.com/Fixtures", "clubelo_fixtures_head.csv", limit=20_000)
-    fetch("oddspapi_nokey", "https://api.oddspapi.io/v4/sports", "oddspapi_nokey.json", limit=5000)
+    # --- Muut (valinnaisia): yksi yritys ja lyhyt aikakatkaisu, jottei luotain jumitu ---
+    import requests
+
+    def quick(name, url, fname=None, limit=20_000, params=None, headers=None):
+        try:
+            r = requests.get(url, params=params, headers=headers, timeout=15)
+            record(name, r.url, status=r.status_code, bytes=len(r.content))
+            if fname and r.status_code == 200:
+                save_text(fname, r.text, limit)
+            return r
+        except Exception as e:  # noqa: BLE001
+            record(name, url, error=f"{type(e).__name__}: {e}")
+            return None
+
+    quick("clubelo_day", f"http://api.clubelo.com/{today:%Y-%m-%d}", "clubelo_head.csv", limit=5000)
+    quick("oddspapi_nokey", "https://api.oddspapi.io/v4/sports", "oddspapi_nokey.json", limit=5000)
+    quick("theoddsapi_nokey", "https://api.the-odds-api.com/v4/sports", "theoddsapi_nokey.json", limit=5000)
+    quick("openmeteo", "https://api.open-meteo.com/v1/forecast", "openmeteo.json",
+          params={"latitude": 51.556, "longitude": -0.106, "hourly": "wind_speed_10m,precipitation", "forecast_days": 2})
     key = os.environ.get("ODDSPAPI_KEY")
     if key:
-        # Ilmainen avain (250 pyyntöä/kk): tallennetaan raakavastaukset jäsentimen kirjoittamista varten.
         base = "https://api.oddspapi.io/v4"
-        fetch("oddspapi_markets", f"{base}/markets", "oddspapi_markets.json", limit=3_000_000, params={"apiKey": key})
-        r = fetch("oddspapi_tournaments", f"{base}/tournaments", "oddspapi_tournaments.json", limit=3_000_000,
-                  params={"sportId": 10, "apiKey": key})
-        tid = None
-        try:
-            for t in r.json():
-                if "premier league" in str(t.get("tournamentName", "")).lower() and "england" in str(t).lower():
-                    tid = t.get("tournamentId")
-                    break
-        except Exception as e:  # noqa: BLE001
-            record("oddspapi_tournaments_parse", "-", error=str(e))
-        if tid:
-            r = fetch("oddspapi_fixtures", f"{base}/fixtures", "oddspapi_fixtures.json", limit=1_000_000,
-                      params={"tournamentId": tid, "apiKey": key})
-            try:
-                fx = r.json()
-                fid = fx[0].get("fixtureId") if isinstance(fx, list) and fx else None
-            except Exception:  # noqa: BLE001
-                fid = None
-            if fid:
-                fetch("oddspapi_odds", f"{base}/odds", "oddspapi_odds.json", limit=3_000_000,
-                      params={"fixtureId": fid, "bookmakers": "pinnacle", "apiKey": key})
-                fetch("oddspapi_hist", f"{base}/historical-odds", "oddspapi_hist.json", limit=3_000_000,
-                      params={"fixtureId": fid, "bookmakers": "pinnacle", "apiKey": key})
-    fetch("theoddsapi_nokey", "https://api.the-odds-api.com/v4/sports", "theoddsapi_nokey.json", limit=5000)
-    fetch("openmeteo", "https://api.open-meteo.com/v1/forecast", "openmeteo.json", limit=20000,
-          params={"latitude": 51.556, "longitude": -0.106, "hourly": "wind_speed_10m,precipitation", "forecast_days": 2})
-    fetch("veikkaus_ebet", "https://www.veikkaus.fi/api/sport-open-games/v1/games/EBET/draws", "veikkaus_ebet.json",
-          limit=50_000, headers={"Accept": "application/json", "X-ESA-API-Key": "ROBOT"})
-    fetch("fbref_home", "https://fbref.com/en/comps/9/Premier-League-Stats", None)
+        quick("oddspapi_markets", f"{base}/markets", "oddspapi_markets.json", limit=3_000_000, params={"apiKey": key})
+        quick("oddspapi_tournaments", f"{base}/tournaments", "oddspapi_tournaments.json", limit=3_000_000,
+              params={"sportId": 10, "apiKey": key})
 
     save_json("summary.json", summary)
     print("valmis:", len(summary), "luotausta")

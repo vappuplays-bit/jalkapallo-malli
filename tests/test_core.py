@@ -53,6 +53,17 @@ def test_kambi_classify():
     assert c("Total Corners by Arsenal", "CORNERS", "FULL_TIME", "Over/Under", {"OT_OVER", "OT_UNDER"}) == "corners_team"
     assert c("Total Corners - 1st Half", "CORNERS", "FIRST_HALF", "Over/Under", {"OT_OVER", "OT_UNDER"}) is None
     assert c("Corner Handicap", "CORNERS", "FULL_TIME", "Handicap", {"OT_ONE", "OT_TWO"}) == "corners_hcp"
+    assert c("Corners 3-Way Handicap", None, "FULL_TIME", "3-Way Handicap", {"OT_ONE", "OT_CROSS", "OT_TWO"}) == "corners_hcp3"
+    assert c("Most Corners", None, "FULL_TIME", "Match", {"OT_ONE", "OT_CROSS", "OT_TWO"}) == "corners_1x2"
+    assert c("Total Corners By Brighton - 1st Half", None, None, "Over/Under", {"OT_OVER", "OT_UNDER"}) is None
+    assert c("Total Shots on Target (Settled using Opta data)", None, "FULL_TIME", "Over/Under", {"OT_OVER"}) == "sot_total"
+    assert c("Total Shots by Brighton (Settled using Opta data)", None, "FULL_TIME", "Over/Under", {"OT_OVER"}) == "shots_team"
+    assert c("Player's shots on target (Settled using Opta data)", None, "FULL_TIME", "Player Occurrence Line",
+             {"OT_OVER"}) == "player_sot"
+    assert c("Player’s Shots on Target - 1st Half (Settled using Opta data)", None, None, "Player Occurrence Line",
+             {"OT_OVER"}) is None
+    assert c("Most Shots on Target (Settled using Opta data)", None, "FULL_TIME", "Match",
+             {"OT_ONE", "OT_CROSS", "OT_TWO"}) is None
     assert c("Total Shots on Target", "SHOTS_ON_TARGET", None, "Over/Under", {"OT_OVER", "OT_UNDER"}) == "sot_total"
     assert c("Total Shots on Target by Chelsea", None, None, "Over/Under", {"OT_OVER", "OT_UNDER"}) == "sot_team"
     assert c("Player's shots on target", "SHOTS_ON_TARGET", None, "Player Occurrence Line",
@@ -62,6 +73,17 @@ def test_kambi_classify():
     assert c("Total Goals", "GOALS", "FULL_TIME", "Over/Under", {"OT_OVER", "OT_UNDER"}) == "ou_goals"
     assert c("Total Goals by Arsenal", "GOALS", None, "Over/Under", {"OT_OVER", "OT_UNDER"}) is None
     assert c("Total Cards", "CARDS", None, "Over/Under", {"OT_OVER", "OT_UNDER"}) is None
+
+
+def test_ladder_fit_recovers_mean():
+    import numpy as np
+    from scipy.stats import nbinom
+    lines = np.array([6.5, 7.5, 8.5, 9.5, 10.5])
+    mu, k = 8.7, 40.0
+    p = nbinom.sf(np.floor(lines), k, k / (k + mu))
+    odds = 1 / (p * 1.06)
+    fmu, fm = market.fit_ladder(lines, odds, k)
+    assert abs(fmu - mu) < 0.15 and abs(fm - 0.06) < 0.01
 
 
 def test_team_side():

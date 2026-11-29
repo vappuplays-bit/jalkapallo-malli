@@ -25,10 +25,12 @@ POS_GROUP = {"G": "G", "GK": "G", "D": "D", "CB": "D", "LB": "D", "RB": "D", "LW
              "M": "M", "F": "F", "CF": "F", "ST": "F", "LW": "F", "RW": "F", "SS": "F", "FW": "F", "A": "F"}
 
 
-def pos_group(p) -> str:
+def pos_group(p) -> str | None:
     if not isinstance(p, str) or not p:
-        return "M"
+        return None
     p = p.upper().strip()
+    if p in ("SUB", "SUBSTITUTE"):
+        return None
     if p in POS_GROUP:
         return POS_GROUP[p]
     if p.startswith("G"):
@@ -63,6 +65,9 @@ class PlayerModel:
             return self
         d["w"] = 0.5 ** ((asof - d["date"]).dt.days / self.half_life)
         d["pos"] = d["position"].map(pos_group)
+        # vaihdosta tulleen pelipaikka: pelaajan yleisin aloituspelipaikka
+        common = d.dropna(subset=["pos"]).groupby("player_key")["pos"].agg(lambda s: s.mode().iat[0])
+        d["pos"] = d["pos"].fillna(d["player_key"].map(common)).fillna("M")
         d["expo"] = d["team_shots"].clip(lower=0) * d["minutes"] / 90.0
         d["sot"] = d["sot"].fillna(0)
         pri = {}
@@ -78,7 +83,7 @@ class PlayerModel:
         g = agg.groupby("player_key").agg(
             ws=("ws", "sum"), wsot=("wsot", "sum"), we=("we", "sum"), wst=("wst", "sum"), wstm=("wstm", "sum"),
             n=("w", "size"), last=("date", "max"), team_key=("team_key", "last"), player=("player", "last"),
-            pos=("pos", lambda s: s.mode().iat[0] if len(s.mode()) else "M"))
+            pos=("pos", lambda s: s.dropna().mode().iat[0] if len(s.dropna().mode()) else "M"))
         p_share = g["pos"].map(lambda p: pri.get(p, pri.get("M", {})).get("share", 0.08))
         p_acc = g["pos"].map(lambda p: pri.get(p, pri.get("M", {})).get("acc", 0.33))
         p_min = g["pos"].map(lambda p: pri.get(p, pri.get("M", {})).get("start_min", 80.0))
@@ -108,7 +113,8 @@ class PlayerModel:
         L["pos"] = L.get("position", pd.Series(index=L.index, dtype=object)).map(pos_group)
         if len(t):
             known_pos = L["player_key"].map(t["pos"])
-            L["pos"] = known_pos.fillna(L["pos"])
+            L["pos"] = L["pos"].fillna(known_pos)
+        L["pos"] = L["pos"].fillna("M")
         pri = self.priors_
         L["share"] = L["share"].fillna(L["pos"].map(lambda p: pri.get(p, {}).get("share", 0.06)))
         L["acc"] = L["acc"].fillna(L["pos"].map(lambda p: pri.get(p, {}).get("acc", 0.33)))

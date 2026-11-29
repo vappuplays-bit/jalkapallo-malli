@@ -163,6 +163,10 @@ def settle(hist: pd.DataFrame, player_stats: pd.DataFrame | None = None, espn_te
                 lines = (line - 0.25, line + 0.25) if frac in (1, 3) else (line,)
                 parts = [0.0 if d + ln == 0 else (1.0 if d + ln > 0 else -1.0) for ln in lines]
                 res = float(np.mean(parts))
+            elif m == "corners_hcp3":
+                val = yh - ya
+                d3 = val + line
+                res = 1.0 if {"1": d3 > 0, "X": d3 == 0, "2": d3 < 0}[b["selection"]] else -1.0
             elif m == "corners_1x2":
                 val = yh - ya
                 res = 1.0 if {"1": val > 0, "X": val == 0, "2": val < 0}[b["selection"]] else -1.0

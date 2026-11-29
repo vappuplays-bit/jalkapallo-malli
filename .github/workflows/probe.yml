@@ -30,10 +30,11 @@ jobs:
         env:
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
       - name: Publish probe results
+        if: always()
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cd probe
+          mkdir -p probe && cd probe
           git init -q
           git config user.name "jalkapallo-malli-bot"
           git config user.email "jalkapallo-malli-bot@users.noreply.github.com"
