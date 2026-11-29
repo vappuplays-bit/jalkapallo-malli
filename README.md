@@ -101,11 +101,19 @@ Minuuttikulutus on arviolta 500–650 min/kk. GitHub Free sisältää yksityisil
 (NHL-malli käyttää noin 1 000). Ilman maksutapaa käyttö vain pysähtyy kiintiön täyttyessä, eli laskua ei voi
 tulla. Jos ajastus jää väliin: `bash ops/ensure_run.sh pregame`.
 
-GitHub ajaa ajastetut työnkulut sen käyttäjän nimissä, joka viimeksi muutti cron-riviä. Muuta siksi
-`.github/workflows/daily.yml`- ja `pregame.yml`-tiedostojen cron-rivejä vain omalla tunnuksellasi (esim. GitHubin
-web-editorilla). Jos ajastukset eivät silti käynnisty, varajärjestely on ilmainen ulkoinen ajastin
-(cron-job.org), joka kutsuu `workflow_dispatch`-rajapintaa hienojakoisella tokenilla (vain tämä repo, Actions: read
-and write).
+### Ajastin (cron-job.org)
+
+GitHub ei käynnistä ajastettuja ajoja luotettavasti yksityisissä Free-repoissa (29.11.2026: NHL-repossa 3 ajoa
+vuorokaudessa ja jopa 5 h myöhässä, tässä repossa ei yhtään). Siksi ilmainen cron-job.org käynnistää kaikkien mallien
+(jalkapallo, NHL, CS2) ajot GitHubin `workflow_dispatch`-rajapinnan kautta.
+
+- Ajat ovat tiedostossa `config/ajastus.json` (UTC). Kun tiedostoa muutetaan, `ajastin`-työnkulku synkronoi
+  cron-job.orgin töiden ajat automaattisesti. Työnkulkujen omat cron-rivit eivät enää ole käytössä.
+- Salaisuudet tämän repon Actions-asetuksissa:
+  - `CRONJOB_API_KEY`: cron-job.org → Settings → API.
+  - `DISPATCH_TOKEN`: hienojakoinen GitHub-token. Vain repot jalkapallo-malli, nhl-malli ja cs2-malli, oikeus
+    Actions: Read and write. Token ei voi lukea koodia.
+- cron-job.org lähettää sähköpostin, jos käynnistys epäonnistuu kahdesti peräkkäin (esim. token vanhentunut).
 
 ## Tulokset
 
