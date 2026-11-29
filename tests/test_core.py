@@ -64,6 +64,9 @@ def test_kambi_classify():
              {"OT_OVER"}) is None
     assert c("Most Shots on Target (Settled using Opta data)", None, "FULL_TIME", "Match",
              {"OT_ONE", "OT_CROSS", "OT_TWO"}) is None
+    assert c("Total Shots on Target Interval - 0:00-14:59 (Settled using Opta data)", None, None, "Over/Under",
+             {"OT_OVER"}) is None
+    assert c("Player's Headed Shots on Target", None, None, "Player Occurrence Line", {"OT_OVER"}) is None
     assert c("Total Shots on Target", "SHOTS_ON_TARGET", None, "Over/Under", {"OT_OVER", "OT_UNDER"}) == "sot_total"
     assert c("Total Shots on Target by Chelsea", None, None, "Over/Under", {"OT_OVER", "OT_UNDER"}) == "sot_team"
     assert c("Player's shots on target", "SHOTS_ON_TARGET", None, "Player Occurrence Line",
@@ -108,6 +111,13 @@ def test_rules_and_rating():
     assert not bool(r.loc[1, "value"]) and r.loc[1, "rating"] <= 6
     assert not bool(r.loc[2, "value"])  # kerroin yli 2,50 ja osuma alle 50 %
     assert abs(r.loc[0, "min_odds"] - 1.05 / r.loc[0, "p_final"]) < 1e-12
+
+
+def test_insane_ev_goes_to_check():
+    df = pd.DataFrame({"market": ["sot_total"], "odds": [2.5], "p_model": [0.998], "p_book": [0.99],
+                       "lineup_ok": [True]})
+    r = market.apply_rules(df)
+    assert not bool(r.loc[0, "value"]) and bool(r.loc[0, "check"])
 
 
 def test_player_props_need_lineup():

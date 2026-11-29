@@ -276,7 +276,11 @@ def shots_scale(teams: pd.DataFrame, mapping: pd.DataFrame, matches: pd.DataFram
     Pelaajan osuus lasketaan ESPN:n laukauksista, joukkueen odotus football-datan asteikolla."""
     if teams is None or teams.empty or mapping is None or mapping.empty:
         return {}
-    t = teams.merge(mapping, on="espn_id")
+    t = teams.copy()
+    t["espn_id"] = t["espn_id"].astype(str)
+    mp = mapping[["espn_id", "match_id"]].copy()
+    mp["espn_id"] = mp["espn_id"].astype(str)
+    t = t.merge(mp, on="espn_id")
     t = t.merge(matches[["match_id", "hs", "as_"]], on="match_id")
     t["fd"] = np.where(t["side"] == "home", t["hs"], t["as_"])
     t = t[t["shots"].notna() & t["fd"].notna()]

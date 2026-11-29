@@ -1,1 +1,1 @@
-espn_from=2026-11-15 budget=600
+espn_from=2025-07-15 budget=4800

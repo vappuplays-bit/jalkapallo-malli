@@ -36,6 +36,7 @@ MAX_GAP = {
 }
 MAX_GAP_DEFAULT = 0.10
 ONE_SIDED_MARGIN = 1.08   # jos vastapuolta ei tarjota, oletetaan 8 %:n marginaali
+MAX_SANE_EV = 0.35        # yli 35 %:n EV on lähes aina luokittelu- tai datavirhe -> tarkista-listalle
 
 
 def ev(p, odds):
@@ -159,9 +160,11 @@ def apply_rules(df: pd.DataFrame) -> pd.DataFrame:
         d["lineup_ok"] = False
     player = d["market"].astype(str).str.startswith("player_")
     # Pelaajavetoja ei lyödä ennen kuin kokoonpano on vahvistettu (minuutit ovat suurin epävarmuus)
+    # epäuskottavat rivit (luokitteluvirhe, jakauman häntä) eivät koskaan ole arvovetoja
+    sane = d["p_model"].between(0.03, 0.97) & (d["ev"] <= MAX_SANE_EV)
     d["value"] = ((d["ev"] >= thr) & (d["odds"] <= MAX_ODDS) & (d["p_final"] > MIN_P) & (d["gap"].abs() <= cap)
-                  & (~player | d["lineup_ok"]))
-    d["check"] = (d["gap"].abs() > cap) & (d["ev_model"] > 0) & (d["odds"] <= MAX_ODDS)
+                  & (~player | d["lineup_ok"]) & sane)
+    d["check"] = (((d["gap"].abs() > cap) & (d["ev_model"] > 0)) | ~sane) & (d["odds"] <= MAX_ODDS) & (d["ev_model"] > 0)
     d["rating"] = [rating(e, m, g, bool(v), bool(lo)) for e, m, g, v, lo in
                    zip(d["ev"], d["market"], d["gap"], d["value"], d["lineup_ok"])]
     d["kelly"] = [kelly(p, o) if v else 0.0 for p, o, v in zip(d["p_final"], d["odds"], d["value"])]

@@ -102,7 +102,11 @@ class PlayerModel:
             x = d[(d["team_key"] == team) & d["match_key"].isin(mks)]
             r = x.groupby("player_key")["starter"].sum() / max(len(mks), 1)
             rows.append(r)
-        return pd.concat(rows) if rows else pd.Series(dtype=float)
+        if not rows:
+            return pd.Series(dtype=float)
+        r = pd.concat(rows)
+        # siirtyneellä pelaajalla voi olla rivi kahdessa joukkueessa: suurempi aloitusosuus (uusi joukkue)
+        return r.groupby(level=0).max()
 
     def predict(self, lineup: pd.DataFrame, team_shots_mu: float) -> pd.DataFrame:
         """lineup: player_key, starter (bool) [, p_start]. Palauttaa mu_shots, mu_sot ja todennäköisyydet."""

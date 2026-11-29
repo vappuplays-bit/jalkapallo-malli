@@ -57,6 +57,11 @@ def classify(label: str, occurrence: str | None, lifetime: str | None, bo_type: 
     if lifetime and lifetime not in ("FULL_TIME", "FULL_TIME_EXCLUDING_OVERTIME"):
         return None
     is_player = "player" in bot or "player" in lab
+    # aikavälit (esim. 'Interval - 0:00-14:59'), puoliajat ja erikoislaukaukset eivät ole koko ottelun markkinoita
+    if re.search(r"interval|\d+:\d+|minute|1st half|2nd half|first half|second half|half time|halftime", lab):
+        return None
+    if re.search(r"head(ed|er)|outside the box|inside the box|woodwork|free kick|penalt", lab):
+        return None
     if "corner" in lab or occ == "CORNERS":
         if re.search(r"1st half|2nd half|first half|second half|minute|\d+:\d+|race|first corner|last corner|"
                      r"next corner|odd|even|in a row|each half|both", lab):
@@ -98,6 +103,17 @@ def classify(label: str, occurrence: str | None, lifetime: str | None, bo_type: 
         if {"OT_OVER", "OT_UNDER"} <= out_types:
             return "ou_goals"
     return None
+
+
+_BAD_STORED = re.compile(r"interval|\d+:\d+|minute|1st half|2nd half|first half|second half|half time|halftime|"
+                         r"head(ed|er)|outside the box|inside the box|woodwork|free kick|penalt", re.I)
+
+
+def drop_invalid(odds: pd.DataFrame) -> pd.DataFrame:
+    """Tallennetuista kertoimista pois rivit, joita nykyinen luokittelu ei hyväksy (vanhat tilannekuvat)."""
+    if odds is None or odds.empty or "criterion" not in odds.columns:
+        return odds
+    return odds[~odds["criterion"].astype(str).str.contains(_BAD_STORED)].copy()
 
 
 def team_side(label: str, participant: str | None, home: str, away: str) -> str | None:

@@ -97,7 +97,7 @@ def snapshot_odds(hours_ahead: float) -> pd.DataFrame:
 def latest_odds() -> pd.DataFrame:
     d = DATA_DIR / "live" / today_str()
     files = sorted(d.glob("odds_*.parquet")) if d.exists() else []
-    return pd.read_parquet(files[-1]) if files else pd.DataFrame()
+    return kambi.drop_invalid(pd.read_parquet(files[-1])) if files else pd.DataFrame()
 
 
 # ---------------------------------------------------------------- ennuste
@@ -156,22 +156,28 @@ def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
     ev = predict.attach_lambdas(ev, hist, store.read("live/fixtures"))
     pred = predict.team_predictions(ev, models)
     value = predict.price_team_markets(odds, pred, models)
-    # pelaajat
+    # pelaajat (virhe pelaajaosassa ei kaada joukkue-ennusteita)
     pv = pd.DataFrame()
-    tm_hist = store.read("hist/espn_teams")
-    pm_hist = espn.player_matches(store.read("hist/espn_players"), tm_hist)
-    if len(pm_hist):
-        mapping = espn.map_to_fd(store.read("hist/espn_events"), hist, store.read("hist/espn_fd_map"))
-        if len(mapping):
-            store.write(mapping, "hist/espn_fd_map")
-        scale = espn.shots_scale(tm_hist, mapping, hist)
-        for c in ("shots_mu_h", "shots_mu_a"):
-            pred[c + "_espn"] = pred[c] * pred["league"].map(scale).fillna(1.0)
-        pc = calib.get("players", {})
-        pmodel = PlayerModel(**{k: v for k, v in pc.items() if k in PlayerModel.__dataclass_fields__})
-        pmodel.fit(pm_hist, asof)
-        ids, lineups = fetch_lineups(odds) if with_lineups else ({}, {})
-        pv = predict.price_player_markets(odds, pred, pmodel, pm_hist, lineups, ids)
+    try:
+        tm_hist = store.read("hist/espn_teams")
+        pm_hist = espn.player_matches(store.read("hist/espn_players"), tm_hist)
+        if len(pm_hist):
+            mapping = espn.map_to_fd(store.read("hist/espn_events"), hist, store.read("hist/espn_fd_map"))
+            if len(mapping):
+                store.write(mapping, "hist/espn_fd_map")
+            scale = espn.shots_scale(tm_hist, mapping, hist)
+            for c in ("shots_mu_h", "shots_mu_a"):
+                pred[c + "_espn"] = pred[c] * pred["league"].map(scale).fillna(1.0)
+            pc = calib.get("players", {})
+            pmodel = PlayerModel(**{k: v for k, v in pc.items() if k in PlayerModel.__dataclass_fields__})
+            pmodel.fit(pm_hist, asof)
+            ids, lineups = fetch_lineups(odds) if with_lineups else ({}, {})
+            pv = predict.price_player_markets(odds, pred, pmodel, pm_hist, lineups, ids)
+            log(f"Pelaajamalli: {pm_hist['player_key'].nunique()} pelaajaa historiassa, "
+                f"{len(pv)} pelaajariviä hinnoiteltu, laukausasteikko {scale}")
+    except Exception:  # noqa: BLE001
+        traceback.print_exc()
+        log("Pelaajaosa epäonnistui – joukkue-ennusteet jatkuvat")
     allv = pd.concat([value, pv], ignore_index=True) if len(pv) else value
     date = today_str()
     if len(allv):
@@ -279,7 +285,7 @@ def main():
     if a.telegram and new is not None and len(new):
         step("telegram", telegram, new)
     prune_live()
-    (DATA_DIR / "status.json").write_text(json.dumps({"utc": dt.datetime.utcnow().isoformat(), **status}),
+    (DATA_DIR / "status.json").write_text(json.dumps({"utc": dt.datetime.now(dt.timezone.utc).isoformat(), **status}),
                                           encoding="utf-8")
     log(f"Valmis: {status}")
     if "virhe" in status.values():
