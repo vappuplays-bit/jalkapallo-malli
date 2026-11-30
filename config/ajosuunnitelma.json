@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-11-30T03:19:52Z",
+  "paivitetty": "2026-11-30T07:41:40Z",
   "huomiot": {},
   "kiinteat": [
     {
@@ -29,7 +29,7 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 9,
+    "cs2-malli": 11,
     "jalkapallo-malli": 21,
     "nhl-malli": 18
   },
@@ -50,7 +50,7 @@
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-11-29T19:36Z", "klo": "21.36", "syyt": ["sulkukertoimet: Como–Juventus (alku 21.45)", "sulkukertoimet: Lyon–AS Monaco (alku 21.45)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-11-29T20:21Z", "klo": "22.21", "syyt": ["sulkukertoimet: FC Porto–Sporting Lisbon (alku 22.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "aika": "2026-11-30T03:16Z", "klo": "05.16", "syyt": ["ajosuunnitelman päivitys (jalkapallomallilla ei muuta ajoa 6 tuntiin)"]},
-    {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "aika": "2026-11-30T13:36Z", "klo": "15.36", "syyt": ["ajosuunnitelman päivitys (jalkapallomallilla ei muuta ajoa 6 tuntiin)"]},
+    {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "aika": "2026-11-30T13:41Z", "klo": "15.41", "syyt": ["ajosuunnitelman päivitys (jalkapallomallilla ei muuta ajoa 6 tuntiin)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-11-30T15:18Z", "klo": "17.18", "syyt": ["kokoonpanot ja vedot: Göztepe–Trabzonspor (alku 18.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-11-30T15:51Z", "klo": "17.51", "syyt": ["sulkukertoimet: Göztepe–Trabzonspor (alku 18.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-11-30T16:48Z", "klo": "18.48", "syyt": ["kokoonpanot ja vedot: Lecce–Atalanta (alku 19.30)"]},
@@ -64,14 +64,20 @@
     {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "aika": "2026-12-01T02:06Z", "klo": "04.06", "syyt": ["ajosuunnitelman päivitys (jalkapallomallilla ei muuta ajoa 6 tuntiin)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-01T18:18Z", "klo": "20.18", "syyt": ["kokoonpanot ja vedot: Leyton Orient–Peterborough United (alku 21.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-01T18:51Z", "klo": "20.51", "syyt": ["sulkukertoimet: Leyton Orient–Peterborough United (alku 21.00)"]},
+    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-01T19:03Z", "klo": "21.03", "syyt": ["kokoonpanot ja vedot: Bradford City–Milton Keynes Dons (alku 21.45)", "kokoonpanot ja vedot: Cambridge United–Leicester City (alku 21.45)", "kokoonpanot ja vedot: Plymouth Argyle–Bromley FC (alku 21.45)", "kokoonpanot ja vedot: Barnsley–Wycombe Wanderers (alku 21.45)", "kokoonpanot ja vedot: Blackpool–Luton Town (alku 21.45)", "kokoonpanot ja vedot: Mansfield Town–Stockport County (alku 21.45)", "kokoonpanot ja vedot: Burton Albion–Wigan Athletic (alku 21.45)", "kokoonpanot ja vedot: Huddersfield Town–Stevenage FC (alku 21.45)", "kokoonpanot ja vedot: Oxford United–Sheffield Wednesday (alku 21.45)", "kokoonpanot ja vedot: Notts County–AFC Wimbledon (alku 21.45)", "kokoonpanot ja vedot: Cheltenham–Rochdale (alku 21.45)", "kokoonpanot ja vedot: Oldham Athletic–Bristol Rovers (alku 21.45)", "+11 muuta"]},
+    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-01T19:36Z", "klo": "21.36", "syyt": ["sulkukertoimet: Bradford City–Milton Keynes Dons (alku 21.45)", "sulkukertoimet: Cambridge United–Leicester City (alku 21.45)", "sulkukertoimet: Plymouth Argyle–Bromley FC (alku 21.45)", "sulkukertoimet: Barnsley–Wycombe Wanderers (alku 21.45)", "sulkukertoimet: Blackpool–Luton Town (alku 21.45)", "sulkukertoimet: Mansfield Town–Stockport County (alku 21.45)", "sulkukertoimet: Burton Albion–Wigan Athletic (alku 21.45)", "sulkukertoimet: Huddersfield Town–Stevenage FC (alku 21.45)", "sulkukertoimet: Oxford United–Sheffield Wednesday (alku 21.45)", "sulkukertoimet: Notts County–AFC Wimbledon (alku 21.45)", "sulkukertoimet: Cheltenham–Rochdale (alku 21.45)", "sulkukertoimet: Oldham Athletic–Bristol Rovers (alku 21.45)", "+9 muuta"]},
+    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-01T19:51Z", "klo": "21.51", "syyt": ["sulkukertoimet: Coventry City–Ipswich Town (alku 22.00)", "sulkukertoimet: Reading–Doncaster Rovers (alku 22.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T05:51Z", "klo": "07.51", "syyt": ["sulkukertoimet: Team Liquid–Made in Brazil (alku 08.00)", "sulkukertoimet: 1w Team–Nemiga Gaming (alku 08.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T07:45Z", "klo": "09.45", "syyt": ["vedot: FlyQuest–Eternal Fire (alku 10.30)", "vedot: Astralis–The Mongolz (alku 10.30)", "vedot: WOPA Esport–WRAITH PCIFIC (alku 11.00)", "vedot: MAYBE–SAW Youngsters (alku 11.00)", "vedot: aimclub–xmeta (alku 11.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T08:21Z", "klo": "10.21", "syyt": ["sulkukertoimet: FlyQuest–Eternal Fire (alku 10.30)", "sulkukertoimet: Astralis–The Mongolz (alku 10.30)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T08:51Z", "klo": "10.51", "syyt": ["sulkukertoimet: WOPA Esport–WRAITH PCIFIC (alku 11.00)", "sulkukertoimet: MAYBE–SAW Youngsters (alku 11.00)", "sulkukertoimet: aimclub–xmeta (alku 11.00)", "vedot: 100 Thieves–PARIVISION (alku 13.00)", "vedot: Betclic–Alliance (alku 13.00)", "vedot: Ninjas in Pyjamas–Natus Vincere (alku 13.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T10:51Z", "klo": "12.51", "syyt": ["sulkukertoimet: 100 Thieves–PARIVISION (alku 13.00)", "sulkukertoimet: Betclic–Alliance (alku 13.00)", "sulkukertoimet: Ninjas in Pyjamas–Natus Vincere (alku 13.00)", "vedot: Team Spirit Academy–Lunacy (alku 14.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T09:01Z", "klo": "11.01", "syyt": ["sulkukertoimet: WOPA Esport–WRAITH PCIFIC (alku 11.10)", "sulkukertoimet: MAYBE–SAW Youngsters (alku 11.10)", "sulkukertoimet: aimclub–xmeta (alku 11.10)", "vedot: 100 Thieves–PARIVISION (alku 13.00)", "vedot: Ninjas in Pyjamas–Natus Vincere (alku 13.00)", "vedot: Betclic–Alliance (alku 13.10)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T10:51Z", "klo": "12.51", "syyt": ["sulkukertoimet: 100 Thieves–PARIVISION (alku 13.00)", "sulkukertoimet: Ninjas in Pyjamas–Natus Vincere (alku 13.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T11:01Z", "klo": "13.01", "syyt": ["sulkukertoimet: Betclic–Alliance (alku 13.10)", "vedot: Team Spirit Academy–Lunacy (alku 14.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T11:51Z", "klo": "13.51", "syyt": ["sulkukertoimet: Team Spirit Academy–Lunacy (alku 14.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T14:15Z", "klo": "16.15", "syyt": ["vedot: Leo Team–Team Spirit Academy (alku 17.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T14:51Z", "klo": "16.51", "syyt": ["sulkukertoimet: Leo Team–Team Spirit Academy (alku 17.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T14:15Z", "klo": "16.15", "syyt": ["vedot: Leo Team–Team Spirit Academy (alku 17.00)", "vedot: Donstu Esports–Honvéd Esports (alku 17.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T14:51Z", "klo": "16.51", "syyt": ["sulkukertoimet: Leo Team–Team Spirit Academy (alku 17.00)", "sulkukertoimet: Donstu Esports–Honvéd Esports (alku 17.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T17:15Z", "klo": "19.15", "syyt": ["vedot: Hype Tech–Lunacy (alku 20.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Hype Tech–Lunacy (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T10:15Z", "klo": "12.15", "syyt": ["vedot: B8–PURE (alku 13.00)", "vedot: Sangal Esports–Iberian Soul (alku 13.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T10:51Z", "klo": "12.51", "syyt": ["sulkukertoimet: B8–PURE (alku 13.00)", "sulkukertoimet: Sangal Esports–Iberian Soul (alku 13.00)"]}
   ]
