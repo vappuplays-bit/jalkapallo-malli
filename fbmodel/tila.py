@@ -281,7 +281,8 @@ def tallenna(ctx: dict) -> None:
             vedot = [kortti(r) for r in vv.sort_values(["rating", "ev"], ascending=False).to_dict("records")]
             ehd = V.iloc[0:0]
             if len(V) and "value" in V.columns:
-                ehd = V[(~V["value"]) & (V["odds"] <= 2.50) & (V["p_final"] > 0.5) & (V["ev"] > 0)]
+                ehd = V[(~V["value"]) & (V["odds"] <= 2.50) & (V["p_final"] > 0.5) & (V["ev"] > 0)
+                        & ~V["market"].astype(str).str.startswith("player_")]     # vain joukkuevedot
                 ehd = ehd.sort_values(["rating", "ev"], ascending=False).head(6)
             tila.update({"ennuste_aika": aika(nyt), "ottelut": _tulevat(ott, nyt)[:40],
                          "vedot": _tulevat(vedot, nyt),

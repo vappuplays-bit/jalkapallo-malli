@@ -23,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import pandas as pd  # noqa: E402
 
-from fbmodel import bets, espn, footballdata, kambi, marketstrength, predict, report, store, tila, tracking  # noqa: E402
+from fbmodel import bets, config, espn, footballdata, kambi, marketstrength, predict, report, store, tila, tracking  # noqa: E402
 from fbmodel.config import DATA_DIR, FIRST_SEASON, HELSINKI, LEAGUES, REPORT_DIR, current_season_start  # noqa: E402
 from fbmodel.players import PlayerModel  # noqa: E402
 
@@ -187,6 +187,9 @@ def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
         traceback.print_exc()
         log("Pelaajaosa epäonnistui – joukkue-ennusteet jatkuvat")
     allv = pd.concat([value, pv], ignore_index=True) if len(pv) else value
+    if not config.PELAAJAVEDOT and len(allv) and "value" in allv:
+        pel = allv["market"].astype(str).str.startswith("player_")
+        allv.loc[pel, "value"] = False          # vain joukkuevedot (pelaajarivit jäävät seurantaan)
     date = today_str()
     if len(allv):
         tracking.save_model_snapshot(allv, date)
