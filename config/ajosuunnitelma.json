@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-11-30T17:20:28Z",
+  "paivitetty": "2026-11-30T17:54:56Z",
   "huomiot": {},
   "kiinteat": [
     {
@@ -29,9 +29,9 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 7,
-    "jalkapallo-malli": 14,
-    "nhl-malli": 14
+    "cs2-malli": 6,
+    "jalkapallo-malli": 13,
+    "nhl-malli": 13
   },
   "ajot": [
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-11-29T20:55Z", "klo": "22.55", "syyt": ["maalivahdit ja vedot: BOS–VAN (alku 00.00)"]},
@@ -90,8 +90,8 @@
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-11-30T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: MOUZ NXT–LFO 10 (alku 20.00)", "sulkukertoimet: Hype Tech–Lunacy (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T05:51Z", "klo": "07.51", "syyt": ["sulkukertoimet: Nemiga Gaming–Made in Brazil (alku 08.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T07:45Z", "klo": "09.45", "syyt": ["vedot: 100 Thieves–FlyQuest (alku 10.30)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T08:21Z", "klo": "10.21", "syyt": ["sulkukertoimet: 100 Thieves–FlyQuest (alku 10.30)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T10:15Z", "klo": "12.15", "syyt": ["vedot: B8–PURE (alku 13.00)", "vedot: Sangal Esports–Iberian Soul (alku 13.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T08:21Z", "klo": "10.21", "syyt": ["sulkukertoimet: 100 Thieves–FlyQuest (alku 10.30)", "vedot: The Mongolz–Natus Vincere (alku 12.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T09:51Z", "klo": "11.51", "syyt": ["sulkukertoimet: The Mongolz–Natus Vincere (alku 12.00)", "vedot: B8–PURE (alku 13.00)", "vedot: Sangal Esports–Iberian Soul (alku 13.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T10:51Z", "klo": "12.51", "syyt": ["sulkukertoimet: B8–PURE (alku 13.00)", "sulkukertoimet: Sangal Esports–Iberian Soul (alku 13.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-02T00:15Z", "klo": "02.15", "syyt": ["vedot: Without a Roof–Marsborne (alku 03.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-02T00:51Z", "klo": "02.51", "syyt": ["sulkukertoimet: Without a Roof–Marsborne (alku 03.00)"]}
