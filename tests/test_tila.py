@@ -25,7 +25,10 @@ def test_tila_json_written(tmpdata):
            "market": "player_shots", "side": "away", "selection": "over", "line": 0.5, "participant": "Amir Rrahmani",
            "odds": 1.90, "min_odds": 1.90, "stake_u": 2.0, "rating": 8, "ev": 0.072, "p_final": 0.564,
            "lineup_ok": True, "value": True, "book": "unibet"}
-    V = pd.DataFrame([row, {**row, "participant": "X", "value": False, "rating": 5, "ev": 0.03}])
+    V = pd.DataFrame([row, {**row, "participant": "X", "value": False, "rating": 5, "ev": 0.03},
+                      # pelaajarivi ei kelpaa ehdokkaaksi (vain joukkuevedot), joukkuerivi kelpaa
+                      {**row, "market": "corners_total", "selection": "over", "line": 9.5, "participant": None,
+                       "value": False, "rating": 5, "ev": 0.02}])
     P = pd.DataFrame([{"league": "I1", "home_name": "Sassuolo", "away_name": "Napoli", "start": start,
                        "corners_mu_h": 4.2, "corners_mu_a": 5.9, "sot_mu_h": float("nan")}])
     ctx = tila.aloita()
