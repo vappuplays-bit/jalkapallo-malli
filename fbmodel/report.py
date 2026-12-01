@@ -170,14 +170,17 @@ def tracking_section() -> list[str]:
         roi = s.get("roi")
         out += [f"Paperivedot (versio {MODEL_VERSION}): {s['n_logged']} kirjattu, {s.get('n_settled', 0)} ratkaistu"
                 + (f", tulos {s['profit_u']:+.2f}U / {s['staked_u']:.2f}U (ROI {100 * roi:+.1f} %)" if roi is not None else "")
-                + (f", CLV {100 * s['mean_clv']:+.2f} % ({s['n_clv']} vetoa, positiivisia {100 * s['clv_positive_share']:.0f} %)"
-                   if s.get("n_clv") else ""), ""]
+                + (f", CLV {100 * s['mean_clv']:+.2f} % (hinta, {s['n_clv']} vetoa, positiivisia {100 * s['clv_positive_share']:.0f} %)"
+                   if s.get("n_clv") else "")
+                + (f" · CLV reilu {100 * s['mean_clv_fair']:+.2f} % ({s['n_clv_fair']} vetoa)"
+                   if s.get("n_clv_fair") else ""), ""]
         bm = bets.by_market()
         if len(bm):
             bm = bm.reset_index()
             bm["clv"] = 100 * bm["clv"]
-            out += _table(bm, ["market", "n", "ratkaistu", "voitot", "tulos_u", "clv"],
-                          ["Markkina", "Vetoja", "Ratkaistu", "Voitot", "Tulos U", "CLV %"])
+            bm["clv_fair"] = 100 * bm["clv_fair"]
+            out += _table(bm, ["market", "n", "ratkaistu", "voitot", "tulos_u", "clv", "clv_fair"],
+                          ["Markkina", "Vetoja", "Ratkaistu", "Voitot", "Tulos U", "CLV % (hinta)", "CLV % (reilu)"])
     lm = tracking.line_move_summary()
     if lm.get("n_sig"):
         out += [f"Linjaliiketesti: {lm['n_sig']} riviä, joissa malli ≥ 3 pp eri mieltä kirjan kanssa ({lm['days']} pv). "

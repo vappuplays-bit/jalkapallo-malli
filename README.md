@@ -33,6 +33,12 @@ CLV-seuranta. Kaikki on ilmaista ja pyörii GitHub Actionsissa samalla tavalla k
    arvion 1–10. Arvio 7–10 on arvoveto, 1–6 ei vetoa. Panos on ¼ Kelly, enintään 3 % kassasta (1 U = 1 %).
 6. **Kirjanpito:** arvovedot kirjataan paperivetoina. Sulkukerroin ja CLV päivittyvät ennen ottelua, ja vedot
    ratkaistaan tilastoista. Linjaliiketesti mittaa, liikkuuko kirjan hinta mallin suuntaan (ei tarvitse vetoja).
+   Kaikki marginaalinpoisto tehdään samalla menetelmällä kuin hinnoittelussa: kaksi- ja kolmisuuntaiset
+   tarjoukset devigataan tarjouksen sisällä ja yksipuoliset linjat (SOT, laukaukset, pelaajavedot) NB-tikapuulla,
+   jossa hajonta `k` sovitetaan kirjan omista linjoista. CLV raportoidaan kahdella tavalla: hinnan muutoksena
+   (avauskerroin / sulkukerroin − 1) ja reilua sulkutodennäköisyyttä vastaan (avauskerroin × reilu sulku − 1).
+   Näin CLV ei ole pelkkä marginaalioletus, ja sama rivi saa saman "reilun" hinnan sekä hinnoittelussa että
+   seurannassa.
 
 ## Backtest (walk-forward, vain aiemmalla datalla)
 
@@ -123,6 +129,9 @@ Kaikki tuotettu data on `data`-haarassa:
 - `reports/PÄIVÄ/linjat.csv`: kaikki hinnoitellut kerroinrivit
 - `logs/bets.parquet`: paperivedot, sulkukertoimet, CLV ja tulokset
 - `logs/kambi_unknown.parquet`: Kambin markkinat, joita malli ei vielä tunnista
+
+Ennen 1.12.2026 kirjatut rivit käyttävät reilun sulun osalta vanhaa 8 %:n marginaalioletusta; niiden `clv`
+(hinnan muutos) on laskettu jälkikäteen samalla kaavalla kuin uusien rivien.
 
 ## Valinnaiset lisät (ilmaisia, vaativat oman tunnuksen)
 

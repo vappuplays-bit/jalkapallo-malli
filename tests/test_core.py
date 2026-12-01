@@ -85,8 +85,8 @@ def test_ladder_fit_recovers_mean():
     mu, k = 8.7, 40.0
     p = nbinom.sf(np.floor(lines), k, k / (k + mu))
     odds = 1 / (p * 1.06)
-    fmu, fm = market.fit_ladder(lines, odds, k)
-    assert abs(fmu - mu) < 0.15 and abs(fm - 0.06) < 0.01
+    fmu, fm, fk = market.fit_ladder(lines, odds, k)
+    assert abs(fmu - mu) < 0.15 and abs(fm - 0.06) < 0.01 and fk == k
 
 
 def test_team_side():

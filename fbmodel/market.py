@@ -8,8 +8,15 @@ Samat periaatteet kuin NHL-mallissa (käyttäjän päätökset 29.11.2026):
 """
 from __future__ import annotations
 
+import json
+from functools import lru_cache
+
 import numpy as np
 import pandas as pd
+from scipy.stats import nbinom, poisson
+
+from . import dist
+from .config import ROOT
 
 MAX_ODDS = 2.50
 MIN_P = 0.50
@@ -67,38 +74,119 @@ def offer_key(df: pd.DataFrame) -> pd.Series:
     return _txt(df["bet_offer_id"]) + np.where(player, "|" + extra, "")
 
 
-# Yksipuolisten (vain yli) linjojen tikapuusovituksen NB-koko markkinoittain
-LADDER_K = {"corners_total": 30.0, "corners_team": 13.0, "sot_total": 40.0, "sot_team": 40.0,
-            "shots_total": 25.0, "shots_team": 25.0, "player_sot": 6.0, "player_shots": 6.0}
-
-
 MAX_LADDER_MARGIN = 0.12   # yksipuolisen tikapuun marginaali rajataan välille 0–12 %
 
 
+@lru_cache(maxsize=1)
+def _calibration() -> dict:
+    """Mallin kalibrointi (NB-koko k ja koti/vieras-korrelaatio). Sama lähde kuin ennusteissa."""
+    p = ROOT / "config" / "calibration.json"
+    if not p.exists():
+        return {}
+    return json.loads(p.read_text(encoding="utf-8"))
+
+
+def _stat_of(market_name: str) -> str | None:
+    for s in ("corners", "sot", "shots"):
+        if market_name.startswith(s + "_"):
+            return s
+    return None
+
+
+def ladder_k(market_name: str, side: str | None = None, mu: float | None = None) -> float:
+    """Yksipuolisen tikapuun NB-koko samasta jakaumasta kuin mallin ennuste.
+
+    Ennen tämä oli markkinoittain kiinteä (esim. pelaajille 6, vaikka mallin k on 8,06), jolloin tikapuun
+    hajonta ja mallin hajonta erosivat ja ``p_model - p_book`` -ero syntyi osittain väärästä hajonnasta.
+    Nyt:
+    - pelaajat: calibration.players.k_nb_sot / k_nb_shots
+    - joukkueen linjat: calibration.<stat>.k_home / k_away
+    - yhteensä-linjat: NB-kokonaisjakauman k hetkellä mu (dist.total_moments_nb), olettaen tasainen jako
+    """
+    c = _calibration()
+    if market_name.startswith("player_"):
+        p = c.get("players", {})
+        key = "k_nb_sot" if market_name == "player_sot" else "k_nb_shots"
+        return float(p.get(key, 8.0))
+    stat = _stat_of(market_name)
+    if stat is None:
+        return 20.0
+    s = c.get(stat, {})
+    kh = float(s.get("k_home", 15.0))
+    ka = float(s.get("k_away", 12.0))
+    rho = float(s.get("rho", -0.2))
+    if market_name.endswith("_team"):
+        return kh if side == "home" else ka
+    if mu is None or not np.isfinite(mu) or mu <= 0:
+        return 4.0 * kh * ka / max(kh + ka, 1e-9)
+    _, kt = dist.total_moments_nb(np.array([mu / 2.0]), np.array([mu / 2.0]), kh, ka, rho)
+    return float(max(kt[0], 1.0))
+
+
 def _surv(lines: np.ndarray, mu: float, k: float) -> np.ndarray:
-    from scipy.stats import nbinom
+    if k >= 1e6:
+        return poisson.sf(np.floor(lines), mu)
     return nbinom.sf(np.floor(lines), k, k / (k + mu))
 
 
-def fit_ladder(lines, odds, k: float) -> tuple[float, float]:
-    """Yksipuolinen tikapuu (vain yli-kertoimet usealla linjalla) -> kirjan odotusarvo mu ja marginaali m.
+def _surv_grid(lines: np.ndarray, mus: np.ndarray, k: float) -> np.ndarray:
+    """(linjat x mu-verkko) -matriisi P(X > linja)."""
+    x = np.floor(np.asarray(lines, float))[:, None]
+    mus = np.asarray(mus, float)[None, :]
+    if k >= 1e6:
+        return poisson.sf(x, mus)
+    return nbinom.sf(x, k, k / (k + mus))
+
+
+LADDER_K_GRID = np.exp(np.linspace(np.log(2.0), np.log(200.0), 32))
+
+
+def fit_ladder(lines, odds, k: float | None = None, market_name: str = "",
+               side: str | None = None, fit_k: bool = False) -> tuple[float, float, float]:
+    """Yksipuolinen tikapuu (vain yli-kertoimet usealla linjalla) -> (mu, marginaali m, NB-koko k).
 
     Malli: 1/kerroin = (1 + m) * P(X > linja), X ~ NB(mu, k). Kiinteällä mu:lla paras log(1+m) on residuaalien
-    keskiarvo, joten haku on yksiulotteinen."""
+    keskiarvo, joten haku on yksiulotteinen.
+
+    - k annettu: käytetään sitä (testit, 2 linjan perheet).
+    - fit_k=True: k sovitetaan kirjan omista linjoista (3+ linjaa). Tämä on tärkeää: kiinteä k (esim. pelaajille 8)
+      sai marginaalin näyttämään liian pieneltä ja loi keinotekoisia eroja malliin.
+    - muuten: k tulee mallin kalibraatiosta (ladder_k).
+    """
     lines = np.asarray(lines, float)
     y = np.log(1.0 / np.asarray(odds, float))
-    best = (np.inf, np.nan, np.nan)
     grid = np.exp(np.linspace(np.log(0.05), np.log(80.0), 400))
-    for mu in grid:
-        sv = _surv(lines, mu, k)
+    best = (np.inf, np.nan, np.nan, np.nan)
+
+    if fit_k and k is None:
+        for kk in LADDER_K_GRID:
+            # Erittäin pieni mu tuottaa nollan; log(max(...)) pitää laskennan äärellisenä ja virhe kasvaa suureksi.
+            sv = np.maximum(_surv_grid(lines, grid, float(kk)), 1e-300)
+            r = y[:, None] - np.log(sv)
+            lm = np.clip(r.mean(axis=0), 0.0, np.log(1.0 + MAX_LADDER_MARGIN))
+            err = ((r - lm) ** 2).sum(axis=0)
+            i = int(np.argmin(err))
+            if err[i] < best[0]:
+                best = (float(err[i]), float(grid[i]), float(np.exp(lm[i]) - 1), float(kk))
+        return best[1], best[2], best[3]
+
+    if k is not None:
+        ks = np.full(len(grid), float(k))
+    elif market_name:
+        ks = np.array([ladder_k(market_name, side, mu) for mu in grid])
+    else:
+        ks = np.full(len(grid), 20.0)
+    for i, mu in enumerate(grid):
+        kk = float(ks[i])
+        sv = _surv(lines, mu, kk)
         if np.any(sv <= 1e-9):
             continue
         r = y - np.log(sv)
         lm = float(np.clip(r.mean(), 0.0, np.log(1.0 + MAX_LADDER_MARGIN)))
         err = float(np.sum((r - lm) ** 2))
         if err < best[0]:
-            best = (err, mu, np.exp(lm) - 1)
-    return float(best[1]), float(best[2])
+            best = (err, mu, np.exp(lm) - 1, kk)
+    return float(best[1]), float(best[2]), float(best[3])
 
 
 def book_probs(df: pd.DataFrame, return_mu: bool = False):
@@ -121,25 +209,58 @@ def book_probs(df: pd.DataFrame, return_mu: bool = False):
         fam = (_txt(df["event_id"]) + "|" + _txt(df["market"]) + "|" + _txt(df["side"]) + "|"
                + _txt(df["participant"]))
         x = df[one].assign(fam=fam[one])
+
+        def prefix(mkt: str) -> str:
+            return "player" if mkt.startswith("player_") else mkt
+
+        # 1. kierros: 3+ linjan perheet. Sovitetaan sekä mu, marginaali että hajonta (k) kirjan omista linjoista.
+        fits: dict[str, tuple[float, float, float]] = {}
+        k_by_prefix: dict[str, list[float]] = {}
         for f, g in x.groupby("fam"):
             g = g.drop_duplicates("line")
-            if g["line"].nunique() < 2:
+            if g["line"].nunique() < 3:
                 continue
             mkt = str(g["market"].iloc[0])
-            mu, m = fit_ladder(g["line"].values, g["odds"].values, LADDER_K.get(mkt, 20.0))
+            side = g["side"].iloc[0] if "side" in g.columns else None
+            mu, m, kk = fit_ladder(g["line"].values, g["odds"].values, market_name=mkt, side=side, fit_k=True)
             if not np.isfinite(mu):
                 continue
+            fits[f] = (mu, m, kk)
+            k_by_prefix.setdefault(prefix(mkt), []).append(kk)
+
+        k_pool = {p: float(np.median(v)) for p, v in k_by_prefix.items()}
+
+        # 2. kierros: 2 linjan perheet. k pooled-arvosta (2 pisteestä ei voi sovittaa kolmea parametria).
+        for f, g in x.groupby("fam"):
+            if f in fits:
+                continue
+            g = g.drop_duplicates("line")
+            if g["line"].nunique() != 2:
+                continue
+            mkt = str(g["market"].iloc[0])
+            side = g["side"].iloc[0] if "side" in g.columns else None
+            kk = k_pool.get(prefix(mkt), ladder_k(mkt, side))
+            mu, m, _ = fit_ladder(g["line"].values, g["odds"].values, k=kk)
+            if np.isfinite(mu):
+                fits[f] = (mu, m, kk)
+
+        for f, (mu, m, kk) in fits.items():
             idx = x.index[x["fam"] == f]
-            out.loc[idx] = _surv(df.loc[idx, "line"].values.astype(float), mu, LADDER_K.get(mkt, 20.0))
+            out.loc[idx] = _surv(df.loc[idx, "line"].values.astype(float), mu, kk)
             book_mu.loc[idx] = mu
-            margins.setdefault(mkt.split("_")[0] if mkt.startswith("player_") else mkt, []).append(m)
+            margins.setdefault(prefix(str(df.at[idx[0], "market"])), []).append(m)
+
+        # 3. Yksittäinen linja: marginaali saman markkinan tikapuiden mediaanista.
         rest = one & out.isna()
         for i in df.index[rest]:
             mkt = str(df.at[i, "market"])
-            pool = margins.get("player" if mkt.startswith("player_") else mkt) or sum(margins.values(), [])
+            pool = margins.get(prefix(mkt)) or sum(margins.values(), [])
             m = float(np.median(pool)) if pool else ONE_SIDED_MARGIN - 1
             out.at[i] = min(inv.at[i] / (1 + m), 0.99)
+
     out = out.fillna(inv / ONE_SIDED_MARGIN)
+    # Kirja ei voi antaa negatiivista marginaalia: p_fair ≤ 1/kerroin. Estää 2–3 linjan sovituksen ylilyönnit.
+    out = np.minimum(out, inv)
     return (out, book_mu) if return_mu else out
 
 

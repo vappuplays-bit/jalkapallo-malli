@@ -12,7 +12,7 @@ import numpy as np
 import pandas as pd
 
 from . import store
-from .market import offer_key
+from .market import book_probs
 from .config import MODEL_VERSION
 
 LOG = "logs/bets"
@@ -58,23 +58,47 @@ def log_value_bets(value: pd.DataFrame) -> pd.DataFrame:
 
 
 def fair_probs(snapshot: pd.DataFrame) -> pd.DataFrame:
+    """Kirjan marginaaliton hinta samalla devigillä kuin hinnoittelussa.
+
+    Tärkeä: yksipuoliset linjat (SOT, laukaukset, pelaajavedot) devigataan samalla tikapuumenetelmällä kuin
+    hinnoittelussa (market.book_probs). Ennen tässä oli kiinteä 8 %:n marginaali, jolloin sama rivi sai kaksi
+    eri "reilua" hintaa ja CLV oli osittain pelkkä marginaalioletus.
+    """
     s = snapshot.copy()
-    key = offer_key(s)
-    inv = 1 / s["odds"]
-    tot = inv.groupby(key).transform("sum")
-    n = inv.groupby(key).transform("size")
-    s["p_fair"] = np.where(n >= 2, inv / tot, inv / 1.08)
+    s["p_fair"] = book_probs(s)
     return s
 
 
+def _prepare(b: pd.DataFrame | None) -> pd.DataFrame | None:
+    """Yhdenmukaistaa vanhat lokit: clv = hinnan muutos, clv_fair = reilu sulkutodennäköisyys.
+
+    Ennen 1.12.2026 ``clv`` oli reilua sulkutodennäköisyyttä vastaan laskettu. Jotta vanhat ja uudet rivit ovat
+    vertailukelpoisia, vanha ``clv`` siirretään sarakkeeseen ``clv_fair`` ja ``clv`` lasketaan hinnasta.
+    """
+    if b is None or b.empty:
+        return b
+    b = b.copy()
+    if "clv_fair" not in b.columns:
+        b["clv_fair"] = b["clv"] if "clv" in b.columns else np.nan
+    if {"odds", "close_odds"} <= set(b.columns):
+        co = pd.to_numeric(b["close_odds"], errors="coerce")
+        od = pd.to_numeric(b["odds"], errors="coerce")
+        b["clv"] = np.where(co > 1, od / co - 1, np.nan)
+    return b
+
+
 def record_closing(snapshot: pd.DataFrame, minutes_ahead: int = 90) -> int:
-    """Päivittää pian alkavien otteluiden vedoille viimeisimmän ennakkokertoimen (sulku) ja CLV:n."""
-    bets = store.read(LOG)
+    """Päivittää pian alkavien otteluiden vedoille sulkukertoimen ja molemmat CLV:t.
+
+    - clv      = avauskerroin / sulkukerroin - 1 (hinnan muutos; 0, jos kerroin ei liiku)
+    - clv_fair = avauskerroin * reilu sulkutodennäköisyys - 1 (sama devig kuin hinnoittelussa)
+    """
+    bets = _prepare(store.read(LOG))
     if bets is None or bets.empty or snapshot is None or snapshot.empty:
         return 0
     now = pd.Timestamp.now(tz="UTC").tz_localize(None)
     start = _start_utc(bets["start"])
-    for c in ("close_odds", "close_p", "clv", "close_utc"):
+    for c in ("close_odds", "close_p", "clv", "clv_fair", "close_utc"):
         if c not in bets.columns:
             bets[c] = np.nan if c != "close_utc" else pd.NaT
     due = (start <= now + pd.Timedelta(minutes=minutes_ahead)) & (start > now)
@@ -87,9 +111,12 @@ def record_closing(snapshot: pd.DataFrame, minutes_ahead: int = 90) -> int:
         oid = bets.at[i, "outcome_id"]
         if oid not in by_outcome.index:
             continue
-        bets.at[i, "close_odds"] = by_outcome.at[oid, "odds"]
-        bets.at[i, "close_p"] = by_outcome.at[oid, "p_fair"]
-        bets.at[i, "clv"] = bets.at[i, "odds"] * by_outcome.at[oid, "p_fair"] - 1
+        close_odds = float(by_outcome.at[oid, "odds"])
+        close_p = float(by_outcome.at[oid, "p_fair"])
+        bets.at[i, "close_odds"] = close_odds
+        bets.at[i, "close_p"] = close_p
+        bets.at[i, "clv"] = float(bets.at[i, "odds"]) / close_odds - 1 if close_odds > 1 else np.nan
+        bets.at[i, "clv_fair"] = float(bets.at[i, "odds"]) * close_p - 1
         bets.at[i, "close_utc"] = now
         cnt += 1
     if cnt:
@@ -116,7 +143,7 @@ def _profit(res: float, odds: float, stake: float) -> float:
 
 def settle(hist: pd.DataFrame, player_stats: pd.DataFrame | None = None, espn_teams: pd.DataFrame | None = None) -> int:
     """Ratkaisee vedot, joiden ottelun tilastot löytyvät."""
-    bets = store.read(LOG)
+    bets = _prepare(store.read(LOG))
     if bets is None or bets.empty:
         return 0
     for c in ("result", "profit_u", "settled_value"):
@@ -198,7 +225,7 @@ def settle(hist: pd.DataFrame, player_stats: pd.DataFrame | None = None, espn_te
 
 
 def summary(version: str = MODEL_VERSION) -> dict:
-    bets = store.read(LOG)
+    bets = _prepare(store.read(LOG))
     if bets is None or bets.empty or "model_version" not in bets.columns:
         return {"n_logged": 0}
     b = bets[bets["model_version"] == version]
@@ -215,17 +242,22 @@ def summary(version: str = MODEL_VERSION) -> dict:
         out["mean_clv"] = round(float(b["clv"].mean()), 4)
         out["n_clv"] = int(b["clv"].notna().sum())
         out["clv_positive_share"] = round(float((b.loc[b["clv"].notna(), "clv"] > 0).mean()), 3)
+    if "clv_fair" in b.columns and b["clv_fair"].notna().any():
+        out["mean_clv_fair"] = round(float(b["clv_fair"].mean()), 4)
+        out["n_clv_fair"] = int(b["clv_fair"].notna().sum())
+        out["clv_fair_positive_share"] = round(float((b.loc[b["clv_fair"].notna(), "clv_fair"] > 0).mean()), 3)
     return out
 
 
 def by_market(version: str = MODEL_VERSION) -> pd.DataFrame:
-    b = store.read(LOG)
+    b = _prepare(store.read(LOG))
     if b is None or b.empty or "model_version" not in b.columns:
         return pd.DataFrame()
     b = b[b["model_version"] == version].copy()
-    for c in ("result", "profit_u", "clv"):
+    for c in ("result", "profit_u", "clv", "clv_fair"):
         if c not in b.columns:
             b[c] = np.nan
     return b.groupby("market").agg(n=("market", "size"), ratkaistu=("result", lambda x: int(x.notna().sum())),
                                    voitot=("result", lambda x: int((x == "win").sum())),
-                                   tulos_u=("profit_u", "sum"), clv=("clv", "mean"))
+                                   tulos_u=("profit_u", "sum"), clv=("clv", "mean"),
+                                   clv_fair=("clv_fair", "mean"))
