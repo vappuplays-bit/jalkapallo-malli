@@ -188,7 +188,8 @@ def tracking_section() -> list[str]:
                 f"keskiliike mallin suuntaan {lm['move_pp']:+.2f} pp.", ""]
     else:
         out += ["Linjaliiketesti: ei vielä dataa (tarvitsee ensimmäisen ennusteajon ja sulkukertoimet).", ""]
-    out += ["Pelaa oikealla rahalla vasta, kun keskimääräinen CLV on usean sadan vedon otoksella positiivinen.", ""]
+    out += ["Pelaa oikealla rahalla vasta, kun CLV (hinta) on usean sadan vedon otoksella positiivinen. "
+            "CLV (reilu) on tiukempi mittari: se on marginaalin verran negatiivinen, jos kerroin ei liiku.", ""]
     return out
 
 
