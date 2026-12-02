@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-02T19:25:43Z",
+  "paivitetty": "2026-12-02T20:10:36Z",
   "huomiot": {},
   "kiinteat": [
     {
@@ -30,8 +30,8 @@
   ],
   "arvio_min_vrk": {
     "cs2-malli": 10,
-    "jalkapallo-malli": 12,
-    "nhl-malli": 11
+    "jalkapallo-malli": 10,
+    "nhl-malli": 13
   },
   "ajot": [
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-01T20:00Z", "klo": "22.00", "syyt": ["aikaiset vedot: DET–CGY (alku 02.00)", "aikaiset vedot: NYI–FLA (alku 02.00)", "aikaiset vedot: WSH–VAN (alku 02.00)", "aikaiset vedot: NJD–SJS (alku 02.30)", "aikaiset vedot: BOS–COL (alku 03.00)", "aikaiset vedot: EDM–BUF (alku 03.00)"]},
@@ -75,7 +75,6 @@
     {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "aika": "2026-12-03T13:36Z", "klo": "15.36", "syyt": ["ajosuunnitelman päivitys (jalkapallomallilla ei muuta ajoa 6 tuntiin)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-03T19:18Z", "klo": "21.18", "syyt": ["kokoonpanot ja vedot: Tottenham–Fulham (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-03T19:51Z", "klo": "21.51", "syyt": ["sulkukertoimet: Tottenham–Fulham (alku 22.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-01T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: NT–Donstu Esports (alku 20.00)", "sulkukertoimet: BakS eSports–Spectre (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-02T00:15Z", "klo": "02.15", "syyt": ["vedot: Without a Roof–Marsborne (alku 03.00)", "vedot: LAG Gaming–EMPIRE (alku 03.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-02T00:51Z", "klo": "02.51", "syyt": ["sulkukertoimet: Without a Roof–Marsborne (alku 03.00)", "sulkukertoimet: LAG Gaming–EMPIRE (alku 03.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-02T03:15Z", "klo": "05.15", "syyt": ["vedot: Team Falcons–100 Thieves (alku 06.00)", "vedot: BetBoom–Nemiga Gaming (alku 06.00)"]},
