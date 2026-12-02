@@ -58,6 +58,15 @@ def test_safe_watchlist_requires_odds_in_range():
     assert report.safe_watchlist(_frame(_row(min_odds=2.09))).empty
 
 
+def test_safe_watchlist_one_row_per_match():
+    rows = [
+        _row(event_id="e1", market="corners_total", p_final=0.72, min_odds=1.46),
+        _row(event_id="e1", market="corners_1x2", p_final=0.69, min_odds=1.53),
+    ]
+    w = report.safe_watchlist(_frame(*rows))
+    assert len(w) == 1
+
+
 def test_safe_watchlist_sorts_by_probability():
     rows = [
         _row(event_id="e1", home_name="Matala", p_final=0.62, min_odds=1.70),

@@ -130,7 +130,8 @@ def safe_watchlist(value: pd.DataFrame, max_n: int = SAFE_MAX_N) -> pd.DataFrame
           & (pd.to_numeric(w["min_odds"], errors="coerce") >= SAFE_MIN_ODDS)
           & (pd.to_numeric(w["min_odds"], errors="coerce") <= yla))
     w = w[ok].sort_values(["p_final", "min_odds"], ascending=[False, True])
-    w = w.drop_duplicates(["event_id", "market"], keep="first")
+    # Vain yksi rivi per ottelu: estää saman ottelun päällekkäiset/korreloituneet rivit (esim. yli 10.5 ja alle 12.5).
+    w = w.drop_duplicates(["event_id"], keep="first")
     return w.head(max_n)
 
 
@@ -152,7 +153,7 @@ def watchlist_lines(value: pd.DataFrame, max_n: int = SAFE_MAX_N) -> str | None:
 
     parts = [f"🎯 <b>Varmimmat vedot (top {len(w)})</b>\n"
              f"Kriteeri: mallin osuma ≥ {100 * SAFE_MIN_P:.0f} %, kerroin "
-             f"{SAFE_MIN_ODDS:.2f}–{min(USER_MAX_ODDS, MAX_ODDS):.2f}."]
+             f"{SAFE_MIN_ODDS:.2f}–{min(USER_MAX_ODDS, MAX_ODDS):.2f}, yksi rivi per ottelu."]
     parts.extend(card(r) for r in w.to_dict("records"))
     parts.append("Jos et saa vähintään ilmoitettua kerrointa: älä lyö. Koko lista on raportissa.")
     return "\n\n".join(parts)
