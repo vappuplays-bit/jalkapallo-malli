@@ -39,17 +39,40 @@ for i, side in ((1, "home"), (2, "away")):
     TARGET_TYPES[f"teamtotals-shots-team{i}"] = ("shots_team", side)
 
 
+_OK: tuple[str, str] | None = None
+
+
 def _key() -> str | None:
-    return (os.environ.get("ODDSPAPI_KEY") or "").strip() or None
+    k = (os.environ.get("ODDSPAPI_KEY") or "").strip().strip('"').strip("'")
+    return k or None
 
 
 def _get(path: str, params: dict | None = None):
+    global _OK
     key = _key()
     if not key:
         raise RuntimeError("ODDSPAPI_KEY puuttuu")
-    p = dict(params or {})
-    p["apiKey"] = key
-    return http.get_json(f"{API}/{path}", params=p, timeout=60.0)
+    bases = list(dict.fromkeys([os.environ.get("ODDSPAPI_BASE") or API,
+                                "https://api.oddspapi.io/v1", "https://api.oddspapi.io"]))
+    modes = [("param", {}), ("header", {"X-API-Key": key}), ("bearer", {"Authorization": f"Bearer {key}"})]
+    cand = [_OK] if _OK else [(b, m) for b in bases for m, _ in modes]
+    last = None
+    for base, mode in cand:
+        p = dict(params or {})
+        headers = {}
+        if mode == "param":
+            p["apiKey"] = key
+        elif mode == "header":
+            headers = {"X-API-Key": key}
+        else:
+            headers = {"Authorization": f"Bearer {key}"}
+        try:
+            js = http.get_json(f"{base}/{path}", params=p, headers=headers, timeout=60.0)
+            _OK = (base, mode)
+            return js
+        except Exception as exc:  # noqa: BLE001
+            last = exc
+    raise last or RuntimeError("OddsPapi-haku epäonnistui")
 
 
 def _fixtures():
