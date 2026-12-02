@@ -1,0 +1,45 @@
+name: viesti
+
+# Lahettaa kasin kirjoitetun Telegram-viestin mallin kanavalle. Kaytetaan esim. korjauksiin.
+on:
+  workflow_dispatch:
+    inputs:
+      viesti:
+        description: "Telegram-viesti (HTML sallittu)"
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hae data-haara (Telegram-chat)
+        run: git clone -q -b data --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" data
+      - name: Laheta viesti
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          VIESTI: ${{ inputs.viesti }}
+        run: |
+          pip install -q requests
+          python - <<'PY'
+          import json, os, requests
+
+          tok = os.environ["TELEGRAM_TOKEN"]
+          chat = (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+          if not chat:
+              chat = str(json.load(open("data/logs/telegram.json"))["chat_id"])
+          r = requests.post(
+              f"https://api.telegram.org/bot{tok}/sendMessage",
+              data={"chat_id": chat, "text": os.environ["VIESTI"],
+                    "parse_mode": "HTML", "disable_web_page_preview": "true"},
+              timeout=30,
+          )
+          print(r.status_code, r.text[:300])
+          r.raise_for_status()
+          PY
