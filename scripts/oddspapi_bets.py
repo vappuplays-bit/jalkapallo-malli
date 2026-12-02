@@ -184,11 +184,19 @@ def _message(rows: list[dict]) -> str:
     return "\n\n".join(lines)
 
 
+def _status(text: str) -> None:
+    try:
+        Telegram(DATA_DIR, "Jalkapallo").laheta(text)
+    except Exception as exc:  # noqa: BLE001
+        print(f"Telegram-status epäonnistui: {exc}", flush=True)
+
+
 def main() -> int:
     try:
         o, _ = kambi.snapshot(hours_ahead=14)
     except Exception as exc:  # noqa: BLE001
         print(f"Kambi-haku epäonnistui: {exc}")
+        _status("⚽ Pinnacle-ankkuri: Kambi-haku epäonnistui, ei vetoja tänään.")
         return 1
     if o is None or o.empty:
         print("Ei Kambi-kertoimia")
@@ -199,6 +207,9 @@ def main() -> int:
         markets = _markets()
     except Exception as exc:  # noqa: BLE001
         print(f"OddsPapi-haku epäonnistui: {exc}")
+        _status("⚽ <b>Pinnacle-ankkuri ei ole käytössä</b>\n\n"
+                f"OddsPapi vastasi virheellä: {exc}. Tarkista <code>ODDSPAPI_KEY</code> "
+                "(ilmainen avain, aktivoitu) ja aja uudelleen. Ei vetoja tänään.")
         return 1
     sharp = _sharp_map(fixtures, o, markets)
     rows = []
