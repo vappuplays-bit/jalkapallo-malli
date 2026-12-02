@@ -8,7 +8,8 @@ import numpy as np
 import pandas as pd
 
 from . import bets, tracking
-from .config import HELSINKI, LEAGUES, MODEL_VERSION, SAFE_MAX_N, SAFE_MIN_ODDS, SAFE_MIN_P, USER_MAX_ODDS
+from .config import (FEASIBLE_MAX_PREMIUM, HELSINKI, LEAGUES, MODEL_VERSION, SAFE_MAX_N, SAFE_MIN_ODDS,
+                     SAFE_MIN_P, USER_MAX_ODDS)
 from .market import MAX_GAP, MAX_GAP_DEFAULT, MAX_ODDS, MIN_P
 
 MARKET_FI = {
@@ -126,9 +127,13 @@ def safe_watchlist(value: pd.DataFrame, max_n: int = SAFE_MAX_N) -> pd.DataFrame
     if w.empty:
         return w
     yla = min(float(USER_MAX_ODDS), float(MAX_ODDS))
+    min_odds = pd.to_numeric(w["min_odds"], errors="coerce")
+    odds = pd.to_numeric(w["odds"], errors="coerce")
     ok = ((pd.to_numeric(w["p_final"], errors="coerce") >= SAFE_MIN_P)
-          & (pd.to_numeric(w["min_odds"], errors="coerce") >= SAFE_MIN_ODDS)
-          & (pd.to_numeric(w["min_odds"], errors="coerce") <= yla))
+          & (min_odds >= SAFE_MIN_ODDS)
+          & (min_odds <= yla)
+          # Vain realistisesti saatavat kertoimet: ei 20 %:n ylilyöntejä markkinaan.
+          & (min_odds <= odds * (1.0 + FEASIBLE_MAX_PREMIUM)))
     w = w[ok].sort_values(["p_final", "min_odds"], ascending=[False, True])
     # Vain yksi rivi per ottelu: estää saman ottelun päällekkäiset/korreloituneet rivit (esim. yli 10.5 ja alle 12.5).
     w = w.drop_duplicates(["event_id"], keep="first")
@@ -139,7 +144,9 @@ def watchlist_lines(value: pd.DataFrame, max_n: int = SAFE_MAX_N) -> str | None:
     """Telegram-teksti vain varmimmista riveistä: 'pelaa vain jos kerroin ≥ X'."""
     w = safe_watchlist(value, max_n=max_n)
     if w.empty:
-        return None
+        return ("🎯 <b>Varmimmat vedot</b>\n\nEi rivejä tänään: mallin vaatima kerroin on yli "
+                f"{100 * FEASIBLE_MAX_PREMIUM:.0f} % markkinahintaa korkeampi. Se on mallin ja markkinan "
+                "erimielisyys, ei vetokohde.")
 
     def card(r) -> str:
         ev_min = 100 * (float(r["p_final"]) * float(r["min_odds"]) - 1)

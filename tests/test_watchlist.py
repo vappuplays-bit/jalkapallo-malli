@@ -10,7 +10,7 @@ def _row(**over):
     base = {
         "event_id": "e1", "market": "corners_total", "side": None, "line": 10.5, "selection": "over",
         "participant": None, "league": "E0", "home_name": "A", "away_name": "B",
-        "start": "2026-12-02T20:00:00Z", "odds": 1.35, "p_model": 0.70, "p_final": 0.66,
+        "start": "2026-12-02T20:00:00Z", "odds": 1.50, "p_model": 0.70, "p_final": 0.66,
         "gap": 0.05, "min_odds": 1.60, "ev_model": 0.10, "ev": 0.0, "value": False,
         "stake_u": 0.0, "rating": 5,
     }
@@ -60,7 +60,7 @@ def test_safe_watchlist_requires_odds_in_range():
 
 def test_safe_watchlist_one_row_per_match():
     rows = [
-        _row(event_id="e1", market="corners_total", p_final=0.72, min_odds=1.46),
+        _row(event_id="e1", market="corners_total", p_final=0.72, min_odds=1.60),
         _row(event_id="e1", market="corners_1x2", p_final=0.69, min_odds=1.53),
     ]
     w = report.safe_watchlist(_frame(*rows))
@@ -69,13 +69,19 @@ def test_safe_watchlist_one_row_per_match():
 
 def test_safe_watchlist_sorts_by_probability():
     rows = [
-        _row(event_id="e1", home_name="Matala", p_final=0.62, min_odds=1.70),
-        _row(event_id="e2", home_name="Korkea", p_final=0.72, min_odds=1.55),
+        _row(event_id="e1", home_name="Matala", p_final=0.62, odds=1.55, min_odds=1.70),
+        _row(event_id="e2", home_name="Korkea", p_final=0.72, odds=1.45, min_odds=1.55),
     ]
     w = report.safe_watchlist(_frame(*rows))
     assert list(w["home_name"]) == ["Korkea", "Matala"]
 
 
+def test_safe_watchlist_excludes_unreachable_odds():
+    # 1.46 vs 1.22 on ~20 % markkinahinnan yläpuolella -> ei vetokohde.
+    assert report.safe_watchlist(_frame(_row(odds=1.22, min_odds=1.46))).empty
+
+
 def test_watchlist_empty_when_no_rows():
     assert report.watchlist(_frame(_row(value=True))).empty
-    assert report.watchlist_lines(_frame(_row(value=True))) is None
+    txt = report.watchlist_lines(_frame(_row(value=True)))
+    assert txt is not None and "Ei rivejä" in txt
