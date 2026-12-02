@@ -1,8 +1,11 @@
 ﻿"""Pinnacle-ankkuri jalkapallon kulma- ja laukausmarkkinoille (OddsPapi v4).
 
 Hakee OddsPapin ilmaisella avaimella Pinnaclen kertoimet, devigaa ne ja vertaa Kambin/Unibetin
-hintoihin. Veto syntyy vain, jos Pinnaclen reilu todennÃ¤kÃ¶isyys antaa Unibetin kertoimella vÃ¤hintÃ¤Ã¤n
-2 % EV:n, osuma on yli 50 % ja kerroin enintÃ¤Ã¤n 2,00.
+hintoihin. Veto syntyy vain, jos Pinnaclen reilu todennäköisyys antaa Unibetin kertoimella vähintään
+2 % EV:n, osuma on yli 50 % ja kerroin enintään 2,00.
+
+Ottelut yhdistetään sekä nimillä että alkamisajalla, jotta esim. eri sarjojen samannimiset
+joukkueet tai simulaatiosarjat (SRL) eivät sekoitu keskenään.
 """
 from __future__ import annotations
 
@@ -24,9 +27,10 @@ API = "https://api.oddspapi.io/v4"
 MIN_EV = 0.02
 MIN_P = 0.50
 MAX_ODDS = 2.00
-MAX_FIXTURES = 8          # free-plané…é¢: 250 pyyntÃ¶Ã¤/kk
+MAX_FIXTURES = 5          # free-plan kiintiö: 250 pyyntöä/kk
 BOOK = "pinnacle"
-WAIT = 2.2                # v4:n minimivÃ¤li samaan endpointtiin
+WAIT = 2.2                # v4:n minimiväli samaan endpointtiin
+KICKOFF_H = 3.0           # sallittu ero Kambin ja OddsPapin alkamisajassa
 
 TARGET = {
     "totals-corners": ("corners_total", None),
@@ -66,7 +70,7 @@ def _get(path: str, params: dict | None = None):
 def _fixtures() -> list[dict]:
     today = dt.datetime.now(dt.timezone.utc).date()
     js = _get("fixtures", {"sportId": 10, "from": today.isoformat(),
-                           "to": (today + dt.timedelta(days=1)).isoformat()})
+                           "to": (today + dt.timedelta(days=2)).isoformat()})
     lst = js if isinstance(js, list) else (js.get("fixtures") or js.get("data") or [])
     return lst
 
@@ -77,13 +81,42 @@ def _markets() -> dict[int, dict]:
     return {int(m["marketId"]): m for m in lst if m.get("marketId") is not None}
 
 
-def _match(ev: dict, home: str, away: str) -> bool:
-    a, b = ev.get("participant1Name"), ev.get("participant2Name")
-    if not a or not b:
-        return False
-    h = names.best_match(home, [a, b])
-    aw = names.best_match(away, [a, b])
-    return bool(h and aw and h != aw)
+def _kickoff(value) -> pd.Timestamp | None:
+    try:
+        t = pd.Timestamp(value)
+    except (TypeError, ValueError):
+        return None
+    if pd.isna(t):
+        return None
+    return t.tz_localize("UTC") if t.tzinfo is None else t.tz_convert("UTC")
+
+
+def _fixture_for(ev, fixtures: list[dict]) -> dict | None:
+    """Valitse ottelu, jonka molemmat nimet täsmäävät ja joka alkaa samaan aikaan."""
+    t0 = _kickoff(getattr(ev, "start", None))
+    scored = []
+    for f in fixtures:
+        if not f.get("hasOdds"):
+            continue
+        if str(f.get("statusName") or "").lower() != "pre-game":
+            continue
+        a, b = f.get("participant1Name"), f.get("participant2Name")
+        if not a or not b:
+            continue
+        if t0 is not None:
+            t1 = _kickoff(f.get("startTime"))
+            if t1 is None or abs((t1 - t0).total_seconds()) > KICKOFF_H * 3600:
+                continue
+        sh, sa = names.similarity(ev.home_name, a), names.similarity(ev.away_name, b)
+        if min(sh, sa) < 0.85:
+            continue
+        scored.append((sh + sa, f))
+    if not scored:
+        return None
+    scored.sort(key=lambda x: -x[0])
+    if len(scored) > 1 and scored[0][0] - scored[1][0] < 0.10:
+        return None
+    return scored[0][1]
 
 
 def _sharp_map(k_events: pd.DataFrame, fixtures: list[dict], markets: dict[int, dict]) -> dict:
@@ -92,13 +125,14 @@ def _sharp_map(k_events: pd.DataFrame, fixtures: list[dict], markets: dict[int, 
     for ev in k_events.drop_duplicates("event_id").itertuples(index=False):
         if used >= MAX_FIXTURES:
             break
-        fx = next((f for f in fixtures if _match(f, ev.home_name, ev.away_name) and f.get("hasOdds")), None)
+        fx = _fixture_for(ev, fixtures)
         if fx is None:
+            print(f"ei otteluparia: {ev.home_name}-{ev.away_name}", flush=True)
             continue
         try:
             js = _get("odds", {"fixtureId": fx["fixtureId"], "bookmakers": BOOK})
         except Exception as exc:  # noqa: BLE001
-            print(f"odds epÃ¤onnistui {ev.home_name}-{ev.away_name}: {exc}", flush=True)
+            print(f"odds epäonnistui {ev.home_name}-{ev.away_name}: {exc}", flush=True)
             continue
         used += 1
         bo = (js.get("bookmakerOdds") or {}).get(BOOK) or {}
@@ -134,7 +168,7 @@ def _sharp_map(k_events: pd.DataFrame, fixtures: list[dict], markets: dict[int, 
             s = sum(inv.values())
             for sel, p in (("over", inv["over"] / s), ("under", inv["under"] / s)):
                 out[(ev.event_id, market, side, line, sel)] = float(p)
-    print(f"OddsPapi: {used} ottelua, {len(out)} sharp-riviÃ¤", flush=True)
+    print(f"OddsPapi: {used} ottelua, {len(out)} sharp-riviä", flush=True)
     return out
 
 
@@ -144,21 +178,24 @@ def _pick(r) -> str:
     label = MKT_FI.get(str(r.market), str(r.market))
     if str(r.market).endswith("_total"):
         return f"{label} {sel} {line:g}"
-    return f"{r.participant}: {label} {sel} {line:g}"
+    team = str(getattr(r, "participant", "") or "")
+    if not team or team.lower() == "nan":
+        team = r.home_name if str(r.side) == "home" else r.away_name
+    return f"{team}: {label} {sel} {line:g}"
 
 
 def _message(rows: list[dict]) -> str:
     if not rows:
-        return ("âš½ <b>Pinnacle-ankkuri: ei vetoja tÃ¤nÃ¤Ã¤n</b>\n\n"
-                "YksikÃ¤Ã¤n kulma- tai laukausrivi ei yltÃ¤nyt 2 %:n EV:hen Pinnaclen reilua hintaa vastaan "
-                "(osuma > 50 %, kerroin â‰¤ 2,00).")
-    lines = ["âš½ <b>Pinnacle-ankkuri â€“ tÃ¤mÃ¤n pÃ¤ivÃ¤n vedot</b>",
+        return ("⚽ <b>Pinnacle-ankkuri: ei vetoja tänään</b>\n\n"
+                "Yksikään kulma- tai laukausrivi ei yltänyt 2 %:n EV:hen Pinnaclen reilua hintaa vastaan "
+                "(osuma > 50 %, kerroin ≤ 2,00).")
+    lines = ["⚽ <b>Pinnacle-ankkuri – tämän päivän vedot</b>",
              "Reilu hinta Pinnaclelta, vastapuoli Unibet. Pelaa vain alla olevalla kertoimella."]
     for r in rows[:10]:
         lines.append(
-            f"<b>{r['home']} â€“ {r['away']}</b>\n"
+            f"<b>{r['home']} – {r['away']}</b>\n"
             f"{r['pick']}\n"
-            f"Unibet {r['odds']:.2f} Â· EV {100 * r['ev']:+.1f} % Â· Pinnacle {100 * r['p']:.0f} %"
+            f"Unibet {r['odds']:.2f} · EV {100 * r['ev']:+.1f} % · Pinnacle {100 * r['p']:.0f} %"
         )
     return "\n\n".join(lines)
 
@@ -167,15 +204,15 @@ def _status(text: str) -> None:
     try:
         Telegram(DATA_DIR, "Jalkapallo").laheta(text)
     except Exception as exc:  # noqa: BLE001
-        print(f"Telegram-status epÃ¤onnistui: {exc}", flush=True)
+        print(f"Telegram-status epäonnistui: {exc}", flush=True)
 
 
 def main() -> int:
     try:
         o, _ = kambi.snapshot(hours_ahead=14)
     except Exception as exc:  # noqa: BLE001
-        print(f"Kambi-haku epÃ¤onnistui: {exc}")
-        _status("âš½ Pinnacle-ankkuri: Kambi-haku epÃ¤onnistui, ei vetoja tÃ¤nÃ¤Ã¤n.")
+        print(f"Kambi-haku epäonnistui: {exc}")
+        _status("⚽ Pinnacle-ankkuri: Kambi-haku epäonnistui, ei vetoja tänään.")
         return 1
     if o is None or o.empty:
         print("Ei Kambi-kertoimia")
@@ -185,9 +222,9 @@ def main() -> int:
         fixtures = _fixtures()
         markets = _markets()
     except Exception as exc:  # noqa: BLE001
-        print(f"OddsPapi-haku epÃ¤onnistui: {exc}")
-        _status("âš½ <b>Pinnacle-ankkuri ei ole kÃ¤ytÃ¶ssÃ¤</b>\n\n"
-                f"OddsPapi vastasi virheellÃ¤: {exc}. Tarkista avain ja aja uudelleen. Ei vetoja tÃ¤nÃ¤Ã¤n.")
+        print(f"OddsPapi-haku epäonnistui: {exc}")
+        _status("⚽ <b>Pinnacle-ankkuri ei ole käytössä</b>\n\n"
+                f"OddsPapi vastasi virheellä: {exc}. Tarkista avain ja aja uudelleen. Ei vetoja tänään.")
         return 1
     sharp = _sharp_map(o, fixtures, markets)
     rows = []
@@ -202,8 +239,8 @@ def main() -> int:
                          "odds": float(r.odds), "p": p, "ev": ev})
     rows.sort(key=lambda x: -x["ev"])
     for r in rows:
-        print(f"VETO {r['home']}-{r['away']} | {r['pick']} | {r['odds']:.2f} | p={r['p']:.3f} ev={r['ev']:.3%}",
-              flush=True)
+        print(f"VETO {r['home']}-{r['away']} | {r['pick']} | {r['odds']:.2f} | "
+              f"p={r['p']:.3f} ev={r['ev']:.3%}", flush=True)
     tg = Telegram(DATA_DIR, "Jalkapallo")
     ok = tg.laheta(_message(rows))
     print(f"Vetoja {len(rows)}; Telegram: {'OK' if ok else 'VIRHE'} {tg.virhe or ''}")
@@ -212,4 +249,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
-
