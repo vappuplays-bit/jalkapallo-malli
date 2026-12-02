@@ -67,10 +67,11 @@ def main() -> int:
         text = f"🤖 @{bot}\n\n{text}"
     chats = _private_chats(tg)
     if chats:
-        ok = True
-        for cid in chats:
-            ok = tg._laheta_osa(cid, text) and ok
-        print(f"Lähetettiin {len(chats)} chatille: {', '.join(chats)}")
+        sent = sum(1 for cid in chats if tg._laheta_osa(cid, text))
+        ok = sent > 0
+        if sent:
+            tg.virhe = None
+        print(f"Lähetettiin {sent}/{len(chats)} chatille: {', '.join(chats)}")
     else:
         ok = tg.laheta(text)
     print(f"Tiedosto: {p}")
