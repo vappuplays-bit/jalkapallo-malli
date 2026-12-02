@@ -38,10 +38,7 @@ CLV-seuranta. Kaikki on ilmaista ja pyörii GitHub Actionsissa samalla tavalla k
    jossa hajonta `k` sovitetaan kirjan omista linjoista. CLV raportoidaan kahdella tavalla: hinnan muutoksena
    (avauskerroin / sulkukerroin − 1) ja reilua sulkutodennäköisyyttä vastaan (avauskerroin × reilu sulku − 1).
    Näin CLV ei ole pelkkä marginaalioletus, ja sama rivi saa saman "reilun" hinnan sekä hinnoittelussa että
-   seurannassa. Telegramin päiväviestiin lisätään vain varmimmat ehdolliset rivit (enintään 5): mallin osuma
-   vähintään 60 %, kerroin 1,40–2,00 ja vaadittu kerroin enintään 10 % nykyistä markkinahintaa korkeampi.
-   Muodossa "pelaa vain jos kerroin ≥ X". Jos markkina ei tarjoa vaadittua kerrointa, riviä ei ehdoteta – se on
-   mallin ja markkinan erimielisyys, ei vetokohde. Koko lista on raportissa.
+   seurannassa.
 
 ## Backtest (walk-forward, vain aiemmalla datalla)
 

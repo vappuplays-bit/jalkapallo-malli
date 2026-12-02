@@ -18,15 +18,6 @@ MODEL_VERSION = "1.0"
 # Käyttäjän päätös 30.11.2026: vain joukkuevedot. Pelaajamarkkinat hinnoitellaan edelleen (data ja seuranta),
 # mutta niistä ei kirjata vetoja eikä lähetetä Telegramiin.
 PELAAJAVEDOT = False
-# Käyttäjän oma kerroinkatto (2.0). Ehdolliset vedot merkitään, jos vaadittu kerroin ylittää tämän.
-USER_MAX_ODDS = 2.00
-# Telegramin "varmimmat" -suodatin: vain korkean osumatodennäköisyyden rivit, järkevällä kertoimella.
-SAFE_MIN_P = 0.60
-SAFE_MIN_ODDS = 1.40
-SAFE_MAX_N = 5
-# Kuinka paljon vaadittu kerroin saa olla yli nykyisen markkinahinnan. Yli tämän se on mallin ja markkinan
-# erimielisyys, ei realistinen vetokohde (kirjojen välinen hajonta on yleensä muutamia prosentteja).
-FEASIBLE_MAX_PREMIUM = 0.10
 USER_AGENT = "jalkapallo-malli/1.0 (personal research; github.com)"
 
 # Ensimmäinen kausi, joka ladataan football-data.co.uk:sta (alkuvuosi). Tilastot (kulmat, laukaukset) ovat

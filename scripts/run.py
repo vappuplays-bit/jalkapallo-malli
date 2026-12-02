@@ -207,10 +207,7 @@ def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
     md = report.build(allv, pred, info)
     (out / "raportti.md").write_text(md, encoding="utf-8")
     (REPORT_DIR / "viimeisin.md").write_text(md, encoding="utf-8")
-    wl = report.watchlist_lines(allv)
-    if wl:
-        CTX["watchlist"] = wl
-    log(f"Raportti: {info}" + (f", ehdollisia rivejä {len(report.watchlist(allv, max_n=10_000))}" if wl else ""))
+    log(f"Raportti: {info}")
     return allv
 
 
@@ -252,7 +249,7 @@ def ilmoita():
     try:
         from fbmodel import telegram
         telegram.ilmoita(DATA_DIR, "Jalkapallo", "⚽", paivan_katsaus=os.environ.get("GITHUB_WORKFLOW") == "daily",
-                         lisa=_suunnitelmarivit(), ehdolliset=CTX.get("watchlist"), loki=log)
+                         lisa=_suunnitelmarivit(), loki=log)
     except Exception:  # noqa: BLE001
         traceback.print_exc()
 

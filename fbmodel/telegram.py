@@ -409,8 +409,7 @@ def halytykset(tg: Telegram, tila: dict, nyt: dt.datetime) -> None:
 
 
 def ilmoita(data_dir: Path, malli: str, laji: str, paivan_katsaus: bool = False, lisa: list[str] | None = None,
-            ehdolliset: str | None = None, nyt: dt.datetime | None = None, loki=print,
-            tg: Telegram | None = None) -> dict:
+            nyt: dt.datetime | None = None, loki=print, tg: Telegram | None = None) -> dict:
     """Ajon lopussa: lukee tila.json-tiedoston ja lähettää uudet vedot, hälytykset ja (aamuajossa) päivän
     katsauksen. Kirjaa Telegramin tilan tila.json-tiedostoon ohjauspaneelia varten. Ei koskaan kaada ajoa."""
     nyt = (nyt or dt.datetime.now(UTC)).astimezone(UTC)
@@ -436,13 +435,6 @@ def ilmoita(data_dir: Path, malli: str, laji: str, paivan_katsaus: bool = False,
         tg.chat_id()   # keskustelu talteen heti (getUpdates säilyttää /start-viestin vain vuorokauden)
         uudet_vedot(tg, tila, laji, nyt)
         halytykset(tg, tila, nyt)
-        # Ehdolliset vedot omana viestinään: voidaan lähettää myös silloin, kun päivän katsaus on jo lähetetty.
-        if ehdolliset:
-            # v2: pakottaa tämän päivän uudelleenlähetyksen, kun chat-kohteen korjaus otettiin käyttöön.
-            avain_e = f"ehdolliset2|{nyt.astimezone(HELSINKI).date().isoformat()}"
-            if not tg.on_lahetetty(avain_e):
-                if tg.laheta(ehdolliset):
-                    tg.merkitse(avain_e)
         avain = f"katsaus|{nyt.astimezone(HELSINKI).date().isoformat()}"
         if paivan_katsaus and not tg.on_lahetetty(avain):
             if tg.laheta(katsaus(tila, laji, nyt, lisa)):

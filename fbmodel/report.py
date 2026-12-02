@@ -2,15 +2,13 @@
 from __future__ import annotations
 
 import datetime as dt
-import html
 
 import numpy as np
 import pandas as pd
 
 from . import bets, tracking
-from .config import (FEASIBLE_MAX_PREMIUM, HELSINKI, LEAGUES, MODEL_VERSION, SAFE_MAX_N, SAFE_MIN_ODDS,
-                     SAFE_MIN_P, USER_MAX_ODDS)
-from .market import MAX_GAP, MAX_GAP_DEFAULT, MAX_ODDS, MIN_P
+from .config import HELSINKI, LEAGUES, MODEL_VERSION
+from .market import MAX_ODDS, MIN_P
 
 MARKET_FI = {
     "corners_total": "Kulmat yhteensä", "corners_team": "Joukkueen kulmat", "corners_hcp": "Kulmatasoitus", "corners_hcp3": "Kulmatasoitus (1X2)",
@@ -80,89 +78,6 @@ def _table(df: pd.DataFrame, cols: list[str], heads: list[str]) -> list[str]:
         out.append("| " + " | ".join(cells) + " |")
     out.append("")
     return out
-
-
-def watchlist(value: pd.DataFrame, max_n: int = 8) -> pd.DataFrame:
-    """Ehdolliset vedot: rivi ei ole veto Kambin hinnalla, mutta olisi jos kerroin olisi vähintään min_odds.
-
-    Mukaan otetaan vain rivit, jotka läpäisevät muut säännöt (osuma > 50 %, gap-cap, kerroin korkeintaan
-    MAX_ODDS) ja joilla min_odds on suurempi kuin nykyinen kerroin. Pelaajavedot jätetään pois, koska ne ovat
-    toistaiseksi pois päältä.
-    """
-    need = {"value", "p_final", "gap", "min_odds", "odds", "market", "event_id", "side", "line", "p_model", "ev_model"}
-    if value is None or value.empty or not need <= set(value.columns):
-        return pd.DataFrame()
-    v = value.copy()
-    cap = v["market"].map(MAX_GAP).fillna(MAX_GAP_DEFAULT)
-    v["min_odds"] = pd.to_numeric(v["min_odds"], errors="coerce")
-    v["odds"] = pd.to_numeric(v["odds"], errors="coerce")
-    ok = (
-        (~v["value"].fillna(False).astype(bool))
-        & (v["p_final"] > MIN_P)
-        & (v["gap"].abs() <= cap)
-        & v["min_odds"].notna()
-        & np.isfinite(v["min_odds"])
-        & (v["min_odds"] <= MAX_ODDS)
-        & (v["min_odds"] > v["odds"])
-        & v["p_model"].between(0.03, 0.97)
-        & (~v["market"].astype(str).str.startswith("player_"))
-    )
-    w = v[ok].copy()
-    if w.empty:
-        return w
-    # Korkeimmat (arvokkaimmat) ehdolliset rivit ensin; matalien kertoimien rivi jää listan häntään.
-    w = w.sort_values(["min_odds", "ev_model"], ascending=[False, False])
-    # Ei dedupeä tässä: safe_watchlist valitsee ensin todennäköisimmän linjan ja vasta sitten yhden per ottelu.
-    return w.head(max_n)
-
-
-def safe_watchlist(value: pd.DataFrame, max_n: int = SAFE_MAX_N) -> pd.DataFrame:
-    """Varmimmat ehdolliset rivit: korkea mallin osuma, järkevä kerroin ja oma kerroinkatto.
-
-    Kriteeri: p_final >= SAFE_MIN_P, min_odds välillä SAFE_MIN_ODDS..USER_MAX_ODDS. Järjestys osuman mukaan,
-    joten "varmin" on ensimmäisenä. Yksi rivi per ottelu ja markkina.
-    """
-    w = watchlist(value, max_n=10_000)
-    if w.empty:
-        return w
-    yla = min(float(USER_MAX_ODDS), float(MAX_ODDS))
-    min_odds = pd.to_numeric(w["min_odds"], errors="coerce")
-    odds = pd.to_numeric(w["odds"], errors="coerce")
-    ok = ((pd.to_numeric(w["p_final"], errors="coerce") >= SAFE_MIN_P)
-          & (min_odds >= SAFE_MIN_ODDS)
-          & (min_odds <= yla)
-          # Vain realistisesti saatavat kertoimet: ei 20 %:n ylilyöntejä markkinaan.
-          & (min_odds <= odds * (1.0 + FEASIBLE_MAX_PREMIUM)))
-    w = w[ok].sort_values(["p_final", "min_odds"], ascending=[False, True])
-    # Vain yksi rivi per ottelu: estää saman ottelun päällekkäiset/korreloituneet rivit (esim. yli 10.5 ja alle 12.5).
-    w = w.drop_duplicates(["event_id"], keep="first")
-    return w.head(max_n)
-
-
-def watchlist_lines(value: pd.DataFrame, max_n: int = SAFE_MAX_N) -> str | None:
-    """Telegram-teksti vain varmimmista riveistä: 'pelaa vain jos kerroin ≥ X'."""
-    w = safe_watchlist(value, max_n=max_n)
-    if w.empty:
-        return ("🎯 <b>Varmimmat vedot</b>\n\nEi rivejä tänään: mallin vaatima kerroin on yli "
-                f"{100 * FEASIBLE_MAX_PREMIUM:.0f} % markkinahintaa korkeampi. Se on mallin ja markkinan "
-                "erimielisyys, ei vetokohde.")
-
-    def card(r) -> str:
-        ev_min = 100 * (float(r["p_final"]) * float(r["min_odds"]) - 1)
-        return (
-            f"<b>{html.escape(str(r['home_name']))} – {html.escape(str(r['away_name']))}</b> "
-            f"({html.escape(local_time(r['start']))})\n"
-            f"{html.escape(pick_text(r))}\n"
-            f"Kambi {float(r['odds']):.2f} · <b>pelaa vain jos kerroin ≥ {float(r['min_odds']):.2f}</b> · "
-            f"mallin osuma {100 * float(r['p_final']):.0f} % · EV {ev_min:+.0f} %"
-        )
-
-    parts = [f"🎯 <b>Varmimmat vedot (top {len(w)})</b>\n"
-             f"Kriteeri: mallin osuma ≥ {100 * SAFE_MIN_P:.0f} %, kerroin "
-             f"{SAFE_MIN_ODDS:.2f}–{min(USER_MAX_ODDS, MAX_ODDS):.2f}, yksi rivi per ottelu."]
-    parts.extend(card(r) for r in w.to_dict("records"))
-    parts.append("Jos et saa vähintään ilmoitettua kerrointa: älä lyö. Koko lista on raportissa.")
-    return "\n\n".join(parts)
 
 
 def build(value: pd.DataFrame, pred: pd.DataFrame, run_info: dict) -> str:
