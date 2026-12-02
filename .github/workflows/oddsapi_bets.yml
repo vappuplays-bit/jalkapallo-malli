@@ -1,0 +1,38 @@
+name: oddsapi-bets
+
+# Pinnacle-ankkuri (Odds-API.io): kulmat, laukaukset ja SOT. Lähettää Unibetia vastaan syntyvät vedot
+# Telegramiin. Käynnistyy, kun ops/oddsapi_bets.txt muuttuu.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "ops/oddsapi_bets.txt"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: oddsapi-bets
+  cancel-in-progress: true
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Hae data-haara (Telegram-chat)
+        run: git clone -q -b data --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" data
+      - name: Hae Pinnacle ja lähetä vedot
+        env:
+          FB_DATA_DIR: data
+          ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/oddsapi_bets.py
