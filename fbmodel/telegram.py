@@ -133,34 +133,53 @@ class Telegram:
             raise RuntimeError(f"Telegram {method}: {js.get('error_code')} {js.get('description')}")
         return js
 
+    def _bot_username(self) -> str | None:
+        if self.tila.get("bot_username"):
+            return str(self.tila["bot_username"])
+        try:
+            js = self._kutsu("getMe", {})
+            u = (js.get("result") or {}).get("username")
+            if u:
+                self.tila["bot_username"] = u
+                self.tallenna()
+            return u
+        except Exception:  # noqa: BLE001
+            return None
+
     def chat_id(self) -> str | None:
         if self._chat_env:
             return self._chat_env
-        if self.tila.get("chat_id"):
-            return str(self.tila["chat_id"])
+        # Haetaan aina viimeisin yksityisviesti. Muuten tallennettu chat_id jää voimaan eikä /start uudesta
+        # keskustelusta vaihda kohdetta (esim. käyttäjä vaihtoi tiliä tai bottia).
+        chats = []
         try:
             js = self._kutsu("getUpdates", {"limit": 100, "timeout": 0})
-        except Exception as ex:  # noqa: BLE001
-            self.virhe = f"keskustelun haku epäonnistui: {ex}"
-            return None
-        chats = []
-        for u in js.get("result", []):
-            for k in ("message", "edited_message", "channel_post", "my_chat_member"):
-                m = u.get(k)
-                if isinstance(m, dict) and isinstance(m.get("chat"), dict):
-                    chats.append((m["chat"].get("type") == "private", u.get("update_id", 0), m["chat"]))
-        if not chats:
-            self.virhe = "botti ei ole vielä saanut viestejä: lähetä botille Telegramissa /start"
-            return None
-        chats.sort(key=lambda x: (x[0], x[1]))
-        chat = chats[-1][2]
-        self.tila["chat_id"] = chat["id"]
-        self.tila["chat_nimi"] = chat.get("username") or chat.get("title") or chat.get("first_name")
-        self.tila["yhdistetty"] = dt.datetime.now(UTC).isoformat(timespec="seconds")
-        self.tallenna()
-        self._laheta_osa(str(chat["id"]), f"✅ <b>{e(self.malli)}-malli yhdistetty.</b> Tänne tulevat uudet vedot "
-                                          "heti kun malli kirjaa ne, päivän katsaus ja virhehälytykset.")
-        return str(chat["id"])
+            for u in js.get("result", []):
+                for k in ("message", "edited_message", "channel_post", "my_chat_member"):
+                    m = u.get(k)
+                    if isinstance(m, dict) and isinstance(m.get("chat"), dict):
+                        chats.append((m["chat"].get("type") == "private", u.get("update_id", 0), m["chat"]))
+        except Exception:  # noqa: BLE001
+            chats = []
+        if chats:
+            chats.sort(key=lambda x: (x[0], x[1]))
+            chat = chats[-1][2]
+            uusi = str(chat["id"])
+            vaihtui = uusi != str(self.tila.get("chat_id") or "")
+            self.tila["chat_id"] = chat["id"]
+            self.tila["chat_nimi"] = chat.get("username") or chat.get("title") or chat.get("first_name")
+            self.tila["yhdistetty"] = dt.datetime.now(UTC).isoformat(timespec="seconds")
+            if vaihtui:
+                self.tallenna()
+                bot = self._bot_username()
+                nimi = f" (@{e(bot)})" if bot else ""
+                self._laheta_osa(uusi, f"✅ <b>{e(self.malli)}-malli yhdistetty{nimi}.</b> Tänne tulevat uudet "
+                                       "vedot heti kun malli kirjaa ne, päivän katsaus ja virhehälytykset.")
+            return uusi
+        if self.tila.get("chat_id"):
+            return str(self.tila["chat_id"])
+        self.virhe = "botti ei ole vielä saanut viestejä: lähetä botille Telegramissa /start"
+        return None
 
     def _laheta_osa(self, chat: str, teksti: str) -> bool:
         params = {"chat_id": chat, "text": teksti, "parse_mode": "HTML", "disable_web_page_preview": "true"}
@@ -419,7 +438,8 @@ def ilmoita(data_dir: Path, malli: str, laji: str, paivan_katsaus: bool = False,
         halytykset(tg, tila, nyt)
         # Ehdolliset vedot omana viestinään: voidaan lähettää myös silloin, kun päivän katsaus on jo lähetetty.
         if ehdolliset:
-            avain_e = f"ehdolliset|{nyt.astimezone(HELSINKI).date().isoformat()}"
+            # v2: pakottaa tämän päivän uudelleenlähetyksen, kun chat-kohteen korjaus otettiin käyttöön.
+            avain_e = f"ehdolliset2|{nyt.astimezone(HELSINKI).date().isoformat()}"
             if not tg.on_lahetetty(avain_e):
                 if tg.laheta(ehdolliset):
                     tg.merkitse(avain_e)
