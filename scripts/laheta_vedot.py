@@ -9,11 +9,13 @@ import datetime as dt
 import sys
 from pathlib import Path
 
-import pandas as pd
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from fbmodel import report
-from fbmodel.config import DATA_DIR, HELSINKI
-from fbmodel.telegram import Telegram
+import pandas as pd  # noqa: E402
+
+from fbmodel import report  # noqa: E402
+from fbmodel.config import DATA_DIR, HELSINKI  # noqa: E402
+from fbmodel.telegram import Telegram  # noqa: E402
 
 
 def latest_linjat() -> Path | None:
