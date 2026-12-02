@@ -251,11 +251,8 @@ def ilmoita():
     """Telegram-viestit tila.json-tiedostosta (fbmodel/telegram.py). Ei koskaan kaada ajoa."""
     try:
         from fbmodel import telegram
-        lisa = _suunnitelmarivit()
-        if CTX.get("watchlist"):
-            lisa = lisa + [CTX["watchlist"]]
         telegram.ilmoita(DATA_DIR, "Jalkapallo", "⚽", paivan_katsaus=os.environ.get("GITHUB_WORKFLOW") == "daily",
-                         lisa=lisa, loki=log)
+                         lisa=_suunnitelmarivit(), ehdolliset=CTX.get("watchlist"), loki=log)
     except Exception:  # noqa: BLE001
         traceback.print_exc()
 
