@@ -14,6 +14,8 @@ BASES = [
     "https://oddspapi.io/api/v5/en",
     "https://us.api.oddspapi.io/v5/en",
     "https://v5.oddspapi.io/us",
+    "https://api.odds-api.io/v3",
+    "https://api.the-odds-api.com/v4",
 ]
 PATHS = ["/bookmakers", "/fixtures/today"]
 MODES = ["param", "header", "bearer"]
