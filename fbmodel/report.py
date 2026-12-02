@@ -112,8 +112,7 @@ def watchlist(value: pd.DataFrame, max_n: int = 8) -> pd.DataFrame:
         return w
     # Korkeimmat (arvokkaimmat) ehdolliset rivit ensin; matalien kertoimien rivi jää listan häntään.
     w = w.sort_values(["min_odds", "ev_model"], ascending=[False, False])
-    # Yksi rivi per ottelu ja markkina: useat linjat samasta markkinasta eivät täytä listaa.
-    w = w.drop_duplicates(["event_id", "market"], keep="first")
+    # Ei dedupeä tässä: safe_watchlist valitsee ensin todennäköisimmän linjan ja vasta sitten yhden per ottelu.
     return w.head(max_n)
 
 
