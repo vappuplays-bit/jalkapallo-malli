@@ -111,11 +111,12 @@ def watchlist(value: pd.DataFrame, max_n: int = 8) -> pd.DataFrame:
         return w
     # Korkeimmat (arvokkaimmat) ehdolliset rivit ensin; matalien kertoimien rivi jää listan häntään.
     w = w.sort_values(["min_odds", "ev_model"], ascending=[False, False])
-    w = w.drop_duplicates(["event_id", "market", "side", "line"], keep="first")
+    # Yksi rivi per ottelu ja markkina: useat linjat samasta markkinasta eivät täytä listaa.
+    w = w.drop_duplicates(["event_id", "market"], keep="first")
     return w.head(max_n)
 
 
-def watchlist_lines(value: pd.DataFrame, max_n: int = 5, max_exceptions: int = 3) -> str | None:
+def watchlist_lines(value: pd.DataFrame, max_n: int = 6, max_exceptions: int = 12) -> str | None:
     """Telegram-yhteensopiva teksti: jokaiselle riville 'pelaa vain jos kerroin ≥ X'.
 
     Ryhmitelty niin, että omaan 2.0-kattoon sopivat rivit ovat ensin ja yli katon menevät erikseen.

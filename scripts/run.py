@@ -210,7 +210,7 @@ def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
     wl = report.watchlist_lines(allv)
     if wl:
         CTX["watchlist"] = wl
-    log(f"Raportti: {info}" + (f", ehdollisia rivejä {len(report.watchlist(allv))}" if wl else ""))
+    log(f"Raportti: {info}" + (f", ehdollisia rivejä {len(report.watchlist(allv, max_n=10_000))}" if wl else ""))
     return allv
 
 
