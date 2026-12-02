@@ -1,0 +1,37 @@
+name: laheta-vedot
+
+# Lähetä nyt -nappi: lukee data-haaran viimeisimmän reports/PÄIVÄ/linjat.csv:n ja lähettää päivän ehdolliset
+# vedot Telegramiin. Ei aja mallia uudelleen. Käynnistyy, kun ops/laheta_vedot.txt muuttuu.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "ops/laheta_vedot.txt"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-send
+  cancel-in-progress: true
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -q -r requirements.txt
+      - name: Hae data-haara
+        run: git clone -q -b data --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" data
+      - name: Lähetä ehdolliset vedot
+        env:
+          FB_DATA_DIR: data
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/laheta_vedot.py
