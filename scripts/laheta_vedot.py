@@ -29,6 +29,26 @@ def latest_linjat() -> Path | None:
     return None
 
 
+def _private_chats(tg: Telegram, limit: int = 5) -> list[str]:
+    """Viimeisimmät yksityischatit getUpdatesista. Käytetään manuaalisessa lähetyksessä, jotta viesti ei jää
+    vanhaan chattiin, jos käyttäjä on joskus kirjoittanut botille useammasta keskustelusta."""
+    try:
+        js = tg._kutsu("getUpdates", {"limit": 100, "timeout": 0})
+    except Exception:  # noqa: BLE001
+        return []
+    ids: list[str] = []
+    for u in js.get("result", []):
+        for k in ("message", "edited_message", "channel_post", "my_chat_member"):
+            m = u.get(k)
+            if isinstance(m, dict) and isinstance(m.get("chat"), dict):
+                c = m["chat"]
+                if c.get("type") == "private":
+                    cid = str(c["id"])
+                    if cid not in ids:
+                        ids.append(cid)
+    return ids[-limit:]
+
+
 def main() -> int:
     p = latest_linjat()
     if p is None:
@@ -43,7 +63,14 @@ def main() -> int:
     bot = tg._bot_username()
     if bot:
         text = f"🤖 @{bot}\n\n{text}"
-    ok = tg.laheta(text)
+    chats = _private_chats(tg)
+    if chats:
+        ok = True
+        for cid in chats:
+            ok = tg._laheta_osa(cid, text) and ok
+        print(f"Lähetettiin {len(chats)} chatille: {', '.join(chats)}")
+    else:
+        ok = tg.laheta(text)
     print(f"Tiedosto: {p}")
     print(f"Telegram: {'OK' if ok else 'VIRHE'} {tg.virhe or ''} (viestejä {tg.lahetetty})")
     return 0 if ok else 1
