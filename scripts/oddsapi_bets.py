@@ -231,6 +231,8 @@ def _message(rows: list[dict], near: list[dict] | None = None) -> str:
         if near:
             lines.append("<b>Parhaat erot (ei pelata)</b>")
             lines.extend(_row_text(r) for r in near[:3])
+            if max(r["ev"] for r in near) <= 0:
+                lines.append("Kaikki rivit ovat Pinnaclen reilua hintaa huonompia.")
         return "\n\n".join(lines)
     lines = ["⚽ <b>Pinnacle-ankkuri – tämän päivän vedot</b>",
              "Reilu hinta Pinnaclelta, vastapuoli Unibet. Pelaa vain alla olevalla kertoimella."]
