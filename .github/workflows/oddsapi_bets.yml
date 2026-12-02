@@ -1,9 +1,12 @@
 ﻿name: oddsapi-bets
 
-# Pinnacle-ankkuri (OddsPapi v4): kulmat ja laukaukset. LÃ¤hettÃ¤Ã¤ Unibetia vastaan syntyvÃ¤t vedot
-# Telegramiin. KÃ¤ynnistyy, kun ops/oddsapi_bets.txt muuttuu.
+# Pinnacle-ankkuri (OddsPapi v4): kulmat ja laukaukset. Lahettaa Unibetia vastaan syntyvat vedot
+# Telegramiin. Kaynnistyy ajastuksella, ops/oddsapi_bets.txt muutoksesta tai kasin.
 on:
   workflow_dispatch:
+  schedule:
+    - cron: "0 12 * * *"    # 14:00 Suomen aikaa
+    - cron: "30 16 * * *"   # 18:30 Suomen aikaa
   push:
     branches: [main]
     paths:
@@ -29,7 +32,7 @@ jobs:
       - run: pip install -q -r requirements.txt
       - name: Hae data-haara (Telegram-chat)
         run: git clone -q -b data --depth 1 "https://github.com/${GITHUB_REPOSITORY}.git" data
-      - name: Hae Pinnacle ja lÃ¤hetÃ¤ vedot
+      - name: Hae Pinnacle ja laheta vedot
         env:
           FB_DATA_DIR: data
           ODDSPAPI_KEY: ${{ secrets.ODDSPAPI_KEY }}
