@@ -2,13 +2,14 @@
 from __future__ import annotations
 
 import datetime as dt
+import html
 
 import numpy as np
 import pandas as pd
 
 from . import bets, tracking
-from .config import HELSINKI, LEAGUES, MODEL_VERSION
-from .market import MAX_ODDS, MIN_P
+from .config import HELSINKI, LEAGUES, MODEL_VERSION, USER_MAX_ODDS
+from .market import MAX_GAP, MAX_GAP_DEFAULT, MAX_ODDS, MIN_P
 
 MARKET_FI = {
     "corners_total": "Kulmat yhteensä", "corners_team": "Joukkueen kulmat", "corners_hcp": "Kulmatasoitus", "corners_hcp3": "Kulmatasoitus (1X2)",
@@ -78,6 +79,75 @@ def _table(df: pd.DataFrame, cols: list[str], heads: list[str]) -> list[str]:
         out.append("| " + " | ".join(cells) + " |")
     out.append("")
     return out
+
+
+def watchlist(value: pd.DataFrame, max_n: int = 8) -> pd.DataFrame:
+    """Ehdolliset vedot: rivi ei ole veto Kambin hinnalla, mutta olisi jos kerroin olisi vähintään min_odds.
+
+    Mukaan otetaan vain rivit, jotka läpäisevät muut säännöt (osuma > 50 %, gap-cap, kerroin korkeintaan
+    MAX_ODDS) ja joilla min_odds on suurempi kuin nykyinen kerroin. Pelaajavedot jätetään pois, koska ne ovat
+    toistaiseksi pois päältä.
+    """
+    need = {"value", "p_final", "gap", "min_odds", "odds", "market", "event_id", "side", "line", "p_model", "ev_model"}
+    if value is None or value.empty or not need <= set(value.columns):
+        return pd.DataFrame()
+    v = value.copy()
+    cap = v["market"].map(MAX_GAP).fillna(MAX_GAP_DEFAULT)
+    v["min_odds"] = pd.to_numeric(v["min_odds"], errors="coerce")
+    v["odds"] = pd.to_numeric(v["odds"], errors="coerce")
+    ok = (
+        (~v["value"].fillna(False).astype(bool))
+        & (v["p_final"] > MIN_P)
+        & (v["gap"].abs() <= cap)
+        & v["min_odds"].notna()
+        & np.isfinite(v["min_odds"])
+        & (v["min_odds"] <= MAX_ODDS)
+        & (v["min_odds"] > v["odds"])
+        & v["p_model"].between(0.03, 0.97)
+        & (~v["market"].astype(str).str.startswith("player_"))
+    )
+    w = v[ok].copy()
+    if w.empty:
+        return w
+    # Korkeimmat (arvokkaimmat) ehdolliset rivit ensin; matalien kertoimien rivi jää listan häntään.
+    w = w.sort_values(["min_odds", "ev_model"], ascending=[False, False])
+    w = w.drop_duplicates(["event_id", "market", "side", "line"], keep="first")
+    return w.head(max_n)
+
+
+def watchlist_lines(value: pd.DataFrame, max_n: int = 5, max_exceptions: int = 3) -> str | None:
+    """Telegram-yhteensopiva teksti: jokaiselle riville 'pelaa vain jos kerroin ≥ X'.
+
+    Ryhmitelty niin, että omaan 2.0-kattoon sopivat rivit ovat ensin ja yli katon menevät erikseen.
+    """
+    # Haetaan kaikki ehdokkaat ja vasta sitten ryhmitellään, jotta katon alle mahtuvat eivät jää listan ulkopuolelle.
+    w = watchlist(value, max_n=10_000)
+    if w.empty:
+        return None
+
+    def card(r) -> str:
+        ev_min = 100 * (float(r["p_final"]) * float(r["min_odds"]) - 1)
+        return (
+            f"<b>{html.escape(str(r['home_name']))} – {html.escape(str(r['away_name']))}</b> "
+            f"({html.escape(local_time(r['start']))})\n"
+            f"{html.escape(pick_text(r))}\n"
+            f"Kambi {float(r['odds']):.2f} · <b>pelaa vain jos kerroin ≥ {float(r['min_odds']):.2f}</b> "
+            f"(EV {ev_min:+.0f} % kertoimella {float(r['min_odds']):.2f})"
+        )
+
+    fit = w[w["min_odds"] <= USER_MAX_ODDS].head(max_n)
+    over = w[w["min_odds"] > USER_MAX_ODDS].head(max_exceptions)
+    parts = ["📋 <b>Ehdolliset vedot – vain jos kerroin on vähintään X</b>"]
+    if len(fit):
+        parts.append(f"✅ <b>Sopii {USER_MAX_ODDS:.2f}-kattoon</b>")
+        parts.extend(card(r) for r in fit.to_dict("records"))
+    else:
+        parts.append(f"✅ Ei {USER_MAX_ODDS:.2f}-kattoon sopivia rivejä tänään.")
+    if len(over):
+        parts.append(f"⚠️ <b>Vaatii poikkeuksen (yli {USER_MAX_ODDS:.2f})</b>")
+        parts.extend(card(r) for r in over.to_dict("records"))
+    parts.append("Jos et saa vähintään ilmoitettua kerrointa: älä lyö. Muuten ei.")
+    return "\n\n".join(parts)
 
 
 def build(value: pd.DataFrame, pred: pd.DataFrame, run_info: dict) -> str:

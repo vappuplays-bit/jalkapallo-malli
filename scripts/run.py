@@ -207,7 +207,10 @@ def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
     md = report.build(allv, pred, info)
     (out / "raportti.md").write_text(md, encoding="utf-8")
     (REPORT_DIR / "viimeisin.md").write_text(md, encoding="utf-8")
-    log(f"Raportti: {info}")
+    wl = report.watchlist_lines(allv)
+    if wl:
+        CTX["watchlist"] = wl
+    log(f"Raportti: {info}" + (f", ehdollisia rivejä {len(report.watchlist(allv))}" if wl else ""))
     return allv
 
 
@@ -248,8 +251,11 @@ def ilmoita():
     """Telegram-viestit tila.json-tiedostosta (fbmodel/telegram.py). Ei koskaan kaada ajoa."""
     try:
         from fbmodel import telegram
+        lisa = _suunnitelmarivit()
+        if CTX.get("watchlist"):
+            lisa = lisa + [CTX["watchlist"]]
         telegram.ilmoita(DATA_DIR, "Jalkapallo", "⚽", paivan_katsaus=os.environ.get("GITHUB_WORKFLOW") == "daily",
-                         lisa=_suunnitelmarivit(), loki=log)
+                         lisa=lisa, loki=log)
     except Exception:  # noqa: BLE001
         traceback.print_exc()
 
