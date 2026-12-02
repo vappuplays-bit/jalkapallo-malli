@@ -47,7 +47,7 @@ def test_message_near_miss_is_shown_without_bet():
            "odds": 2.45, "p": 0.415, "ev": 0.017}
     msg = ob._message([], [row])
     assert "ei vetoja" in msg
-    assert "Lähimpänä" in msg
+    assert "Parhaat erot" in msg
     assert "2.45" in msg
 
 

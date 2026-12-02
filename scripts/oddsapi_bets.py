@@ -229,14 +229,14 @@ def _message(rows: list[dict], near: list[dict] | None = None) -> str:
                  "Yksikään kulma- tai laukausrivi ei yltänyt 2 %:n EV:hen Pinnaclen reilua hintaa "
                  "vastaan (osuma > 50 %, kerroin ≤ 2,00)."]
         if near:
-            lines.append("<b>Lähimpänä (ei pelata)</b>")
+            lines.append("<b>Parhaat erot (ei pelata)</b>")
             lines.extend(_row_text(r) for r in near[:3])
         return "\n\n".join(lines)
     lines = ["⚽ <b>Pinnacle-ankkuri – tämän päivän vedot</b>",
              "Reilu hinta Pinnaclelta, vastapuoli Unibet. Pelaa vain alla olevalla kertoimella."]
     lines.extend(_row_text(r) for r in rows[:10])
     if near:
-        lines.append("<b>Lähimpänä, ei pelata</b>")
+        lines.append("<b>Parhaat erot (ei pelata)</b>")
         lines.extend(_row_text(r) for r in near[:3])
     return "\n\n".join(lines)
 
@@ -280,7 +280,7 @@ def main() -> int:
                "odds": float(r.odds), "p": p, "ev": ev}
         if ev >= MIN_EV and p > MIN_P and float(r.odds) <= MAX_ODDS:
             rows.append(row)
-        elif ev > 0 and p > MIN_P:
+        elif p > MIN_P:
             near.append(row)
     rows.sort(key=lambda x: -x["ev"])
     near.sort(key=lambda x: -x["ev"])
