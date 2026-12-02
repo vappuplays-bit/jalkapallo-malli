@@ -5,7 +5,8 @@ hintoihin. Veto syntyy vain, jos Pinnaclen reilu todennäköisyys antaa Unibetin
 2 % EV:n, osuma on yli 50 % ja kerroin enintään 2,00.
 
 Ottelut yhdistetään sekä nimillä että alkamisajalla, jotta esim. eri sarjojen samannimiset
-joukkueet tai simulaatiosarjat (SRL) eivät sekoitu keskenään.
+joukkueet tai simulaatiosarjat (SRL) eivät sekoitu keskenään. Kertoimet haetaan kerralla koko
+liigasta (/odds-by-tournaments), jotta ilmaisen planin pyyntökiintiö riittää pidemmälle.
 """
 from __future__ import annotations
 
@@ -27,7 +28,7 @@ API = "https://api.oddspapi.io/v4"
 MIN_EV = 0.02
 MIN_P = 0.50
 MAX_ODDS = 2.00
-MAX_FIXTURES = 5          # free-plan kiintiö: 250 pyyntöä/kk
+MAX_MATCHES = 20          # korkeintaan näin monta ottelua per skannaus
 BOOK = "pinnacle"
 WAIT = 2.2                # v4:n minimiväli samaan endpointtiin
 KICKOFF_H = 3.0           # sallittu ero Kambin ja OddsPapin alkamisajassa
@@ -62,7 +63,7 @@ def _get(path: str, params: dict | None = None):
     p = dict(params or {})
     p["apiKey"] = key
     try:
-        return http.get_json(f"{API}/{path}", params=p, timeout=60.0)
+        return http.get_json(f"{API}/{path}", params=p, timeout=90.0)
     finally:
         _last = time.time()
 
@@ -119,26 +120,54 @@ def _fixture_for(ev, fixtures: list[dict]) -> dict | None:
     return scored[0][1]
 
 
+def _odds_by_tournaments(fixtures: list[dict]) -> dict[str, dict]:
+    """Hae koko liigan kertoimet yhdellä pyynnöllä (max 5 liigaa / pyyntö)."""
+    tids: list[int] = []
+    for f in fixtures:
+        try:
+            tid = int(f["tournamentId"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if tid not in tids:
+            tids.append(tid)
+    out: dict[str, dict] = {}
+    for i in range(0, len(tids), 5):
+        chunk = tids[i:i + 5]
+        js = _get("odds-by-tournaments", {"tournamentIds": ",".join(map(str, chunk)),
+                                          "bookmaker": BOOK})
+        lst = js if isinstance(js, list) else (js.get("fixtures") or js.get("data") or [])
+        for ev in lst:
+            bo = (ev.get("bookmakerOdds") or {}).get(BOOK) or {}
+            if bo.get("bookmakerIsActive") is False or bo.get("suspended"):
+                continue
+            mdict = bo.get("markets") if isinstance(bo.get("markets"), dict) else bo
+            if isinstance(mdict, dict) and mdict:
+                out[str(ev.get("fixtureId"))] = mdict
+    return out
+
+
 def _sharp_map(k_events: pd.DataFrame, fixtures: list[dict], markets: dict[int, dict]) -> dict:
     out = {}
-    used = 0
+    matched = []
     for ev in k_events.drop_duplicates("event_id").itertuples(index=False):
-        if used >= MAX_FIXTURES:
+        if len(matched) >= MAX_MATCHES:
             break
         fx = _fixture_for(ev, fixtures)
         if fx is None:
             print(f"ei otteluparia: {ev.home_name}-{ev.away_name}", flush=True)
             continue
-        try:
-            js = _get("odds", {"fixtureId": fx["fixtureId"], "bookmakers": BOOK})
-        except Exception as exc:  # noqa: BLE001
-            print(f"odds epäonnistui {ev.home_name}-{ev.away_name}: {exc}", flush=True)
+        matched.append((ev, fx))
+    odds_map = _odds_by_tournaments([fx for _, fx in matched])
+    used = 0
+    for ev, fx in matched:
+        mdict = odds_map.get(str(fx.get("fixtureId")))
+        if not mdict:
             continue
         used += 1
-        bo = (js.get("bookmakerOdds") or {}).get(BOOK) or {}
-        mdict = bo.get("markets") if isinstance(bo.get("markets"), dict) else bo
         for mid, md in mdict.items():
             if not str(mid).isdigit():
+                continue
+            if md.get("marketActive") is False:
                 continue
             meta = markets.get(int(mid)) or {}
             typ = str(meta.get("marketType") or "")
@@ -153,8 +182,11 @@ def _sharp_map(k_events: pd.DataFrame, fixtures: list[dict], markets: dict[int, 
                      for o in (meta.get("outcomes") or []) if o.get("outcomeId") is not None}
             prices = {}
             for oid, od in (md.get("outcomes") or {}).items():
+                entry = (od.get("players") or {}).get("0") or {}
+                if entry.get("active") is False:
+                    continue
                 try:
-                    price = float((od.get("players") or {}).get("0", {}).get("price"))
+                    price = float(entry.get("price"))
                 except (TypeError, ValueError):
                     continue
                 nm = oname.get(int(oid), "")
@@ -168,7 +200,7 @@ def _sharp_map(k_events: pd.DataFrame, fixtures: list[dict], markets: dict[int, 
             s = sum(inv.values())
             for sel, p in (("over", inv["over"] / s), ("under", inv["under"] / s)):
                 out[(ev.event_id, market, side, line, sel)] = float(p)
-    print(f"OddsPapi: {used} ottelua, {len(out)} sharp-riviä", flush=True)
+    print(f"OddsPapi: {used}/{len(matched)} ottelua, {len(out)} sharp-riviä", flush=True)
     return out
 
 
