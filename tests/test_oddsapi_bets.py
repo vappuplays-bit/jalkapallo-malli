@@ -41,6 +41,16 @@ def test_fixture_for_requires_close_kickoff():
     assert ob._fixture_for(ev, fixtures) is None
 
 
+def test_message_near_miss_is_shown_without_bet():
+    ob = _mod()
+    row = {"home": "Kilmarnock", "away": "Hibernian", "pick": "Kulmat yli 11.5",
+           "odds": 2.45, "p": 0.415, "ev": 0.017}
+    msg = ob._message([], [row])
+    assert "ei vetoja" in msg
+    assert "Lähimpänä" in msg
+    assert "2.45" in msg
+
+
 def test_fixture_for_skips_non_pregame():
     ob = _mod()
     fixtures = [

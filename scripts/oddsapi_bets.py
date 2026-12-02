@@ -216,19 +216,28 @@ def _pick(r) -> str:
     return f"{team}: {label} {sel} {line:g}"
 
 
-def _message(rows: list[dict]) -> str:
+def _row_text(r: dict) -> str:
+    return (f"<b>{r['home']} – {r['away']}</b>\n"
+            f"{r['pick']}\n"
+            f"Unibet {r['odds']:.2f} · EV {100 * r['ev']:+.1f} % · Pinnacle {100 * r['p']:.0f} %")
+
+
+def _message(rows: list[dict], near: list[dict] | None = None) -> str:
+    near = near or []
     if not rows:
-        return ("⚽ <b>Pinnacle-ankkuri: ei vetoja tänään</b>\n\n"
-                "Yksikään kulma- tai laukausrivi ei yltänyt 2 %:n EV:hen Pinnaclen reilua hintaa vastaan "
-                "(osuma > 50 %, kerroin ≤ 2,00).")
+        lines = ["⚽ <b>Pinnacle-ankkuri: ei vetoja tänään</b>",
+                 "Yksikään kulma- tai laukausrivi ei yltänyt 2 %:n EV:hen Pinnaclen reilua hintaa "
+                 "vastaan (osuma > 50 %, kerroin ≤ 2,00)."]
+        if near:
+            lines.append("<b>Lähimpänä (ei pelata)</b>")
+            lines.extend(_row_text(r) for r in near[:3])
+        return "\n\n".join(lines)
     lines = ["⚽ <b>Pinnacle-ankkuri – tämän päivän vedot</b>",
              "Reilu hinta Pinnaclelta, vastapuoli Unibet. Pelaa vain alla olevalla kertoimella."]
-    for r in rows[:10]:
-        lines.append(
-            f"<b>{r['home']} – {r['away']}</b>\n"
-            f"{r['pick']}\n"
-            f"Unibet {r['odds']:.2f} · EV {100 * r['ev']:+.1f} % · Pinnacle {100 * r['p']:.0f} %"
-        )
+    lines.extend(_row_text(r) for r in rows[:10])
+    if near:
+        lines.append("<b>Lähimpänä, ei pelata</b>")
+        lines.extend(_row_text(r) for r in near[:3])
     return "\n\n".join(lines)
 
 
@@ -260,21 +269,29 @@ def main() -> int:
         return 1
     sharp = _sharp_map(o, fixtures, markets)
     rows = []
+    near = []
     for r in o.itertuples(index=False):
         side = r.side if isinstance(r.side, str) and r.side else None
         p = sharp.get((r.event_id, r.market, side, float(r.line) if pd.notna(r.line) else None, r.selection))
         if p is None:
             continue
         ev = p * float(r.odds) - 1
+        row = {"home": r.home_name, "away": r.away_name, "pick": _pick(r),
+               "odds": float(r.odds), "p": p, "ev": ev}
         if ev >= MIN_EV and p > MIN_P and float(r.odds) <= MAX_ODDS:
-            rows.append({"home": r.home_name, "away": r.away_name, "pick": _pick(r),
-                         "odds": float(r.odds), "p": p, "ev": ev})
+            rows.append(row)
+        elif ev > 0 and p > MIN_P:
+            near.append(row)
     rows.sort(key=lambda x: -x["ev"])
+    near.sort(key=lambda x: -x["ev"])
     for r in rows:
         print(f"VETO {r['home']}-{r['away']} | {r['pick']} | {r['odds']:.2f} | "
               f"p={r['p']:.3f} ev={r['ev']:.3%}", flush=True)
+    for r in near[:3]:
+        print(f"LAHELLA {r['home']}-{r['away']} | {r['pick']} | {r['odds']:.2f} | "
+              f"p={r['p']:.3f} ev={r['ev']:.3%}", flush=True)
     tg = Telegram(DATA_DIR, "Jalkapallo")
-    ok = tg.laheta(_message(rows))
+    ok = tg.laheta(_message(rows, near))
     print(f"Vetoja {len(rows)}; Telegram: {'OK' if ok else 'VIRHE'} {tg.virhe or ''}")
     return 0 if ok else 1
 
