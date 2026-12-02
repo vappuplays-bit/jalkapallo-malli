@@ -40,15 +40,16 @@ for i, side in ((1, "home"), (2, "away")):
 
 
 def _key() -> str | None:
-    return os.environ.get("ODDSPAPI_KEY")
+    return (os.environ.get("ODDSPAPI_KEY") or "").strip() or None
 
 
 def _get(path: str, params: dict | None = None):
     key = _key()
     if not key:
         raise RuntimeError("ODDSPAPI_KEY puuttuu")
-    return http.get_json(f"{API}/{path}", params=params or {}, timeout=60.0,
-                         headers={"X-API-Key": key})
+    p = dict(params or {})
+    p["apiKey"] = key
+    return http.get_json(f"{API}/{path}", params=p, timeout=60.0)
 
 
 def _fixtures():
