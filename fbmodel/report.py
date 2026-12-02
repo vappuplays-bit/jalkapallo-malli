@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 
 from . import bets, tracking
-from .config import HELSINKI, LEAGUES, MODEL_VERSION, USER_MAX_ODDS
+from .config import HELSINKI, LEAGUES, MODEL_VERSION, SAFE_MAX_N, SAFE_MIN_ODDS, SAFE_MIN_P, USER_MAX_ODDS
 from .market import MAX_GAP, MAX_GAP_DEFAULT, MAX_ODDS, MIN_P
 
 MARKET_FI = {
@@ -116,13 +116,27 @@ def watchlist(value: pd.DataFrame, max_n: int = 8) -> pd.DataFrame:
     return w.head(max_n)
 
 
-def watchlist_lines(value: pd.DataFrame, max_n: int = 6, max_exceptions: int = 12) -> str | None:
-    """Telegram-yhteensopiva teksti: jokaiselle riville 'pelaa vain jos kerroin ≥ X'.
+def safe_watchlist(value: pd.DataFrame, max_n: int = SAFE_MAX_N) -> pd.DataFrame:
+    """Varmimmat ehdolliset rivit: korkea mallin osuma, järkevä kerroin ja oma kerroinkatto.
 
-    Ryhmitelty niin, että omaan 2.0-kattoon sopivat rivit ovat ensin ja yli katon menevät erikseen.
+    Kriteeri: p_final >= SAFE_MIN_P, min_odds välillä SAFE_MIN_ODDS..USER_MAX_ODDS. Järjestys osuman mukaan,
+    joten "varmin" on ensimmäisenä. Yksi rivi per ottelu ja markkina.
     """
-    # Haetaan kaikki ehdokkaat ja vasta sitten ryhmitellään, jotta katon alle mahtuvat eivät jää listan ulkopuolelle.
     w = watchlist(value, max_n=10_000)
+    if w.empty:
+        return w
+    yla = min(float(USER_MAX_ODDS), float(MAX_ODDS))
+    ok = ((pd.to_numeric(w["p_final"], errors="coerce") >= SAFE_MIN_P)
+          & (pd.to_numeric(w["min_odds"], errors="coerce") >= SAFE_MIN_ODDS)
+          & (pd.to_numeric(w["min_odds"], errors="coerce") <= yla))
+    w = w[ok].sort_values(["p_final", "min_odds"], ascending=[False, True])
+    w = w.drop_duplicates(["event_id", "market"], keep="first")
+    return w.head(max_n)
+
+
+def watchlist_lines(value: pd.DataFrame, max_n: int = SAFE_MAX_N) -> str | None:
+    """Telegram-teksti vain varmimmista riveistä: 'pelaa vain jos kerroin ≥ X'."""
+    w = safe_watchlist(value, max_n=max_n)
     if w.empty:
         return None
 
@@ -132,22 +146,15 @@ def watchlist_lines(value: pd.DataFrame, max_n: int = 6, max_exceptions: int = 1
             f"<b>{html.escape(str(r['home_name']))} – {html.escape(str(r['away_name']))}</b> "
             f"({html.escape(local_time(r['start']))})\n"
             f"{html.escape(pick_text(r))}\n"
-            f"Kambi {float(r['odds']):.2f} · <b>pelaa vain jos kerroin ≥ {float(r['min_odds']):.2f}</b> "
-            f"(EV {ev_min:+.0f} % kertoimella {float(r['min_odds']):.2f})"
+            f"Kambi {float(r['odds']):.2f} · <b>pelaa vain jos kerroin ≥ {float(r['min_odds']):.2f}</b> · "
+            f"mallin osuma {100 * float(r['p_final']):.0f} % · EV {ev_min:+.0f} %"
         )
 
-    fit = w[w["min_odds"] <= USER_MAX_ODDS].head(max_n)
-    over = w[w["min_odds"] > USER_MAX_ODDS].head(max_exceptions)
-    parts = ["📋 <b>Ehdolliset vedot – vain jos kerroin on vähintään X</b>"]
-    if len(fit):
-        parts.append(f"✅ <b>Sopii {USER_MAX_ODDS:.2f}-kattoon</b>")
-        parts.extend(card(r) for r in fit.to_dict("records"))
-    else:
-        parts.append(f"✅ Ei {USER_MAX_ODDS:.2f}-kattoon sopivia rivejä tänään.")
-    if len(over):
-        parts.append(f"⚠️ <b>Vaatii poikkeuksen (yli {USER_MAX_ODDS:.2f})</b>")
-        parts.extend(card(r) for r in over.to_dict("records"))
-    parts.append("Jos et saa vähintään ilmoitettua kerrointa: älä lyö. Muuten ei.")
+    parts = [f"🎯 <b>Varmimmat vedot (top {len(w)})</b>\n"
+             f"Kriteeri: mallin osuma ≥ {100 * SAFE_MIN_P:.0f} %, kerroin "
+             f"{SAFE_MIN_ODDS:.2f}–{min(USER_MAX_ODDS, MAX_ODDS):.2f}."]
+    parts.extend(card(r) for r in w.to_dict("records"))
+    parts.append("Jos et saa vähintään ilmoitettua kerrointa: älä lyö. Koko lista on raportissa.")
     return "\n\n".join(parts)
 
 

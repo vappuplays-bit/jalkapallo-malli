@@ -20,6 +20,10 @@ MODEL_VERSION = "1.0"
 PELAAJAVEDOT = False
 # Käyttäjän oma kerroinkatto (2.0). Ehdolliset vedot merkitään, jos vaadittu kerroin ylittää tämän.
 USER_MAX_ODDS = 2.00
+# Telegramin "varmimmat" -suodatin: vain korkean osumatodennäköisyyden rivit, järkevällä kertoimella.
+SAFE_MIN_P = 0.60
+SAFE_MIN_ODDS = 1.40
+SAFE_MAX_N = 5
 USER_AGENT = "jalkapallo-malli/1.0 (personal research; github.com)"
 
 # Ensimmäinen kausi, joka ladataan football-data.co.uk:sta (alkuvuosi). Tilastot (kulmat, laukaukset) ovat
