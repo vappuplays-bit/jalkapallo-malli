@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-04T17:25:09Z",
+  "paivitetty": "2026-12-04T18:20:37Z",
   "huomiot": {
     "nhl-malli": [
       "05.12.: päiväbudjetti 24 min – pois jätetty: aikaiset vedot",
@@ -37,9 +37,9 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 7,
-    "jalkapallo-malli": 38,
-    "nhl-malli": 12
+    "cs2-malli": 6,
+    "jalkapallo-malli": 40,
+    "nhl-malli": 14
   },
   "ajot": [
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-03T20:00Z", "klo": "22.00", "syyt": ["aikaiset vedot: TOR–FLA (alku 02.00)", "aikaiset vedot: OTT–NJD (alku 02.00)", "aikaiset vedot: DET–COL (alku 02.00)", "aikaiset vedot: NYR–SJS (alku 02.00)", "aikaiset vedot: CAR–CBJ (alku 02.00)", "aikaiset vedot: PHI–NYI (alku 02.30)", "aikaiset vedot: NSH–CHI (alku 03.00)", "aikaiset vedot: CGY–BUF (alku 03.00)", "aikaiset vedot: EDM–WSH (alku 03.00)"]},
