@@ -262,6 +262,10 @@ def main() -> int:
         print("Ei Kambi-kertoimia (ei tulevia otteluita)")
         return 0
     o = o[o["market"].isin(["corners_total", "corners_team", "shots_total", "shots_team"])].copy()
+    if o.empty:
+        # Otteluita voi olla, mutta ei kulma-/laukausmarkkinoita: ei raportoitavaa.
+        print("Ei kulma- tai laukausmarkkinoita")
+        return 0
     try:
         fixtures = _fixtures()
         markets = _markets()
