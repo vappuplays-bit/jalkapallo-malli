@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-04T16:50:14Z",
+  "paivitetty": "2026-12-04T17:25:09Z",
   "huomiot": {
     "nhl-malli": [
       "05.12.: päiväbudjetti 24 min – pois jätetty: aikaiset vedot",
@@ -37,9 +37,9 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 8,
-    "jalkapallo-malli": 37,
-    "nhl-malli": 10
+    "cs2-malli": 7,
+    "jalkapallo-malli": 38,
+    "nhl-malli": 12
   },
   "ajot": [
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-03T20:00Z", "klo": "22.00", "syyt": ["aikaiset vedot: TOR–FLA (alku 02.00)", "aikaiset vedot: OTT–NJD (alku 02.00)", "aikaiset vedot: DET–COL (alku 02.00)", "aikaiset vedot: NYR–SJS (alku 02.00)", "aikaiset vedot: CAR–CBJ (alku 02.00)", "aikaiset vedot: PHI–NYI (alku 02.30)", "aikaiset vedot: NSH–CHI (alku 03.00)", "aikaiset vedot: CGY–BUF (alku 03.00)", "aikaiset vedot: EDM–WSH (alku 03.00)"]},
@@ -95,7 +95,6 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-05T18:48Z", "klo": "20.48", "syyt": ["kokoonpanot ja vedot: Hannover 96–Hertha BSC (alku 21.30)", "kokoonpanot ja vedot: Napoli–Lecce (alku 21.45)", "kokoonpanot ja vedot: Paris FC–Le Mans (alku 21.45)", "kokoonpanot ja vedot: AS Monaco–Angers (alku 21.45)", "kokoonpanot ja vedot: Lens–Le Havre (alku 21.45)", "kokoonpanot ja vedot: Strasbourg–Lorient (alku 21.45)", "kokoonpanot ja vedot: Saint-Étienne–Nancy (alku 21.45)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-05T19:18Z", "klo": "21.18", "syyt": ["kokoonpanot ja vedot: Brentford–Manchester City (alku 22.00)", "kokoonpanot ja vedot: FC Barcelona–Celta Vigo (alku 22.00)", "kokoonpanot ja vedot: CD Tenerife–CD Eldense (alku 22.00)", "kokoonpanot ja vedot: Fortuna Sittard–PEC Zwolle (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-05T19:48Z", "klo": "21.48", "syyt": ["kokoonpanot ja vedot: S.C. Braga–Arouca (alku 22.30)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-03T14:51Z", "klo": "16.51", "syyt": ["sulkukertoimet: ex-RUSTEC–Leo Team (alku 17.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-03T21:15Z", "klo": "23.15", "syyt": ["vedot: Isurus Gaming–Galorys (alku 00.00)", "vedot: paiN Gaming–RED Canids Academy (alku 00.00)", "vedot: Turma do Pagode–Low Cortisol BR (alku 00.00)", "vedot: Alka–BARCA (alku 00.00)", "vedot: ShindeN–borracheiros (alku 00.00)", "vedot: AXORFY–Procyon (alku 00.00)", "vedot: DENDELE CS–BTH (alku 00.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-03T21:51Z", "klo": "23.51", "syyt": ["sulkukertoimet: Isurus Gaming–Galorys (alku 00.00)", "sulkukertoimet: paiN Gaming–RED Canids Academy (alku 00.00)", "sulkukertoimet: Turma do Pagode–Low Cortisol BR (alku 00.00)", "sulkukertoimet: Alka–BARCA (alku 00.00)", "sulkukertoimet: ShindeN–borracheiros (alku 00.00)", "sulkukertoimet: AXORFY–Procyon (alku 00.00)", "sulkukertoimet: DENDELE CS–BTH (alku 00.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-04T01:15Z", "klo": "03.15", "syyt": ["vedot: Team Voca–Wanted Goons (alku 04.00)", "vedot: LAG Gaming–NuTorious (alku 04.00)", "vedot: Overtake Sector–Villainous (alku 04.00)", "vedot: Desi Boyz–EMPIRE (alku 04.00)"]},
