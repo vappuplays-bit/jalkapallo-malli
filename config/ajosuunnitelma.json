@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-04T19:20:23Z",
+  "paivitetty": "2026-12-04T19:40:10Z",
   "huomiot": {
     "nhl-malli": [
       "05.12.: päiväbudjetti 24 min – pois jätetty: aikaiset vedot",
@@ -38,7 +38,7 @@
   ],
   "arvio_min_vrk": {
     "cs2-malli": 6,
-    "jalkapallo-malli": 40,
+    "jalkapallo-malli": 39,
     "nhl-malli": 16
   },
   "ajot": [
@@ -97,8 +97,9 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-05T19:48Z", "klo": "21.48", "syyt": ["kokoonpanot ja vedot: S.C. Braga–Arouca (alku 22.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T09:48Z", "klo": "11.48", "syyt": ["kokoonpanot ja vedot: Erzurumspor–Kocaelispor (alku 12.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-06T10:21Z", "klo": "12.21", "syyt": ["sulkukertoimet: Erzurumspor–Kocaelispor (alku 12.30)"]},
-    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T10:33Z", "klo": "12.33", "syyt": ["kokoonpanot ja vedot: SC Heerenveen–Cambuur Leeuwarden (alku 13.15)"]},
+    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T10:33Z", "klo": "12.33", "syyt": ["kokoonpanot ja vedot: SC Heerenveen–Cambuur Leeuwarden (alku 13.15)", "kokoonpanot ja vedot: Genoa–Torino (alku 13.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-06T11:06Z", "klo": "13.06", "syyt": ["sulkukertoimet: SC Heerenveen–Cambuur Leeuwarden (alku 13.15)"]},
+    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-06T11:21Z", "klo": "13.21", "syyt": ["sulkukertoimet: Genoa–Torino (alku 13.30)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-03T21:15Z", "klo": "23.15", "syyt": ["vedot: Isurus Gaming–Galorys (alku 00.00)", "vedot: paiN Gaming–RED Canids Academy (alku 00.00)", "vedot: Turma do Pagode–Low Cortisol BR (alku 00.00)", "vedot: Alka–BARCA (alku 00.00)", "vedot: ShindeN–borracheiros (alku 00.00)", "vedot: AXORFY–Procyon (alku 00.00)", "vedot: DENDELE CS–BTH (alku 00.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-03T21:51Z", "klo": "23.51", "syyt": ["sulkukertoimet: Isurus Gaming–Galorys (alku 00.00)", "sulkukertoimet: paiN Gaming–RED Canids Academy (alku 00.00)", "sulkukertoimet: Turma do Pagode–Low Cortisol BR (alku 00.00)", "sulkukertoimet: Alka–BARCA (alku 00.00)", "sulkukertoimet: ShindeN–borracheiros (alku 00.00)", "sulkukertoimet: AXORFY–Procyon (alku 00.00)", "sulkukertoimet: DENDELE CS–BTH (alku 00.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-04T01:15Z", "klo": "03.15", "syyt": ["vedot: Team Voca–Wanted Goons (alku 04.00)", "vedot: LAG Gaming–NuTorious (alku 04.00)", "vedot: Overtake Sector–Villainous (alku 04.00)", "vedot: Desi Boyz–EMPIRE (alku 04.00)"]},
