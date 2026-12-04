@@ -258,8 +258,9 @@ def main() -> int:
         _status("⚽ Pinnacle-ankkuri: Kambi-haku epäonnistui, ei vetoja tänään.")
         return 1
     if o is None or o.empty:
-        print("Ei Kambi-kertoimia")
-        return 1
+        # Ei tulevia otteluita ikkunassa: ei virhe, ei Telegram-viestiä eikä hälytystä.
+        print("Ei Kambi-kertoimia (ei tulevia otteluita)")
+        return 0
     o = o[o["market"].isin(["corners_total", "corners_team", "shots_total", "shots_team"])].copy()
     try:
         fixtures = _fixtures()
