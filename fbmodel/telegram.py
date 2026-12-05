@@ -546,8 +546,10 @@ def viikkoraportti(tila: dict, nyt: dt.datetime) -> str | None:
         rivit = []
         for m, x in t.items():
             sulku = f" · sulku {x['sulku']:.3f}" if x.get("sulku") is not None else ""
+            pin = (f" · Pinnacle {x['pinnacle']:.3f} (malli samoissa otteluissa {x['malli_pin_otos']:.3f})"
+                   if x.get("pinnacle") is not None else "")
             rivit.append(f"{m}: malli {x['malli']:.3f} · yhdistelmä {x['yhdistelma']:.3f} · Unibet {x['kirja']:.3f}"
-                         f"{sulku} (n={x['n']})")
+                         f"{sulku}{pin} (n={x['n']})")
         out.append("🎯 <b>Ennustetarkkuus 7 pv</b> (log loss, pienempi on parempi)\n" + "\n".join(e(r) for r in rivit))
     if a.get("tulkinta"):
         out.append(f"💡 {e(a['tulkinta'])}")
