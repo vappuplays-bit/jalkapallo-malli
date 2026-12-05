@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-05T18:50:38Z",
+  "paivitetty": "2026-12-05T19:21:02Z",
   "huomiot": {
     "jalkapallo-malli": [
       "06.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet"
@@ -33,9 +33,9 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 12,
+    "cs2-malli": 14,
     "jalkapallo-malli": 40,
-    "nhl-malli": 20
+    "nhl-malli": 19
   },
   "ajot": [
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-04T22:55Z", "klo": "00.55", "syyt": ["maalivahdit ja vedot: NYI–SJS (alku 02.00)"]},
@@ -66,7 +66,6 @@
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-06T23:51Z", "klo": "01.51", "syyt": ["sulkukertoimet: MTL–OTT (alku 02.00)", "sulkukertoimet: CHI–EDM (alku 02.00)"]},
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-06T23:55Z", "klo": "01.55", "syyt": ["maalivahdit ja vedot: ANA–WPG (alku 03.00)", "maalivahdit ja vedot: SEA–BUF (alku 03.00)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-07T00:51Z", "klo": "02.51", "syyt": ["sulkukertoimet: ANA–WPG (alku 03.00)", "sulkukertoimet: SEA–BUF (alku 03.00)"]},
-    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-04T17:21Z", "klo": "19.21", "syyt": ["sulkukertoimet: Energie Cottbus–VfL Osnabrück (alku 19.30)", "sulkukertoimet: Arminia Bielefeld–Dynamo Dresden (alku 19.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-04T18:18Z", "klo": "20.18", "syyt": ["kokoonpanot ja vedot: Clermont–Metz (alku 21.00)", "kokoonpanot ja vedot: Dijon–Sochaux (alku 21.00)", "kokoonpanot ja vedot: Annecy FC–Stade Lavallois (alku 21.00)", "kokoonpanot ja vedot: Montpellier–Nantes (alku 21.00)", "kokoonpanot ja vedot: Boulogne–Pau (alku 21.00)", "kokoonpanot ja vedot: Grenoble–Guingamp (alku 21.00)", "kokoonpanot ja vedot: SC Telstar–FC Groningen (alku 21.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-04T18:48Z", "klo": "20.48", "syyt": ["kokoonpanot ja vedot: Bayern Munich–SC Paderborn 07 (alku 21.30)", "kokoonpanot ja vedot: Pisa–Sampdoria (alku 21.30)", "kokoonpanot ja vedot: Bologna–Roma (alku 21.45)", "kokoonpanot ja vedot: Toulouse–PSG (alku 21.45)", "sulkukertoimet: Clermont–Metz (alku 21.00)", "sulkukertoimet: Dijon–Sochaux (alku 21.00)", "sulkukertoimet: Annecy FC–Stade Lavallois (alku 21.00)", "sulkukertoimet: Montpellier–Nantes (alku 21.00)", "sulkukertoimet: Boulogne–Pau (alku 21.00)", "sulkukertoimet: Grenoble–Guingamp (alku 21.00)", "sulkukertoimet: SC Telstar–FC Groningen (alku 21.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-04T19:18Z", "klo": "21.18", "syyt": ["kokoonpanot ja vedot: Sheffield United–West Ham (alku 22.00)", "kokoonpanot ja vedot: Alaves–Espanyol (alku 22.00)", "kokoonpanot ja vedot: Sporting Lisbon–Marítimo Funchal (alku 22.15)", "sulkukertoimet: Bayern Munich–SC Paderborn 07 (alku 21.30)", "sulkukertoimet: Pisa–Sampdoria (alku 21.30)"]},
@@ -110,7 +109,6 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T17:48Z", "klo": "19.48", "syyt": ["kokoonpanot ja vedot: Virtus Entella–Empoli (alku 20.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T19:03Z", "klo": "21.03", "syyt": ["kokoonpanot ja vedot: AC Milan–Parma (alku 21.45)", "kokoonpanot ja vedot: Marseille–Nice (alku 21.45)", "kokoonpanot ja vedot: Atlético Madrid–Real Betis (alku 22.00)", "kokoonpanot ja vedot: Girona–Valladolid (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T19:48Z", "klo": "21.48", "syyt": ["kokoonpanot ja vedot: Famalicão–Académico Viseu (alku 22.30)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-04T17:15Z", "klo": "19.15", "syyt": ["vedot: Hype Tech–Johnny Speeds (alku 20.00)", "vedot: WBT–Lunacy (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-04T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: WBT–Lunacy (alku 20.00)", "sulkukertoimet: Hype Tech–Johnny Speeds (alku 20.00)", "sulkukertoimet: Coinstep United–SökerOrg (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T05:51Z", "klo": "07.51", "syyt": ["sulkukertoimet: Nemiga Gaming–Legacy (alku 08.00)", "sulkukertoimet: Ninjas in Pyjamas–Team Vitality (alku 08.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T07:45Z", "klo": "09.45", "syyt": ["vedot: Natus Vincere–BetBoom (alku 10.30)", "vedot: 1w Team–MOUZ (alku 10.30)", "vedot: GenOne–Leo Team (alku 11.00)", "vedot: Teletubisie–Inner Circle Academy (alku 11.00)"]},
@@ -134,6 +132,8 @@
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T10:45Z", "klo": "12.45", "syyt": ["vedot: Fire Flux Esports–WRAITH PCIFIC (alku 13.30)", "sulkukertoimet: MOUZ–Team Spirit (alku 13.00)", "vedot: Johnny Speeds–Leo Team (alku 14.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T11:21Z", "klo": "13.21", "syyt": ["sulkukertoimet: Fire Flux Esports–WRAITH PCIFIC (alku 13.30)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T11:51Z", "klo": "13.51", "syyt": ["sulkukertoimet: Johnny Speeds–Leo Team (alku 14.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T14:15Z", "klo": "16.15", "syyt": ["vedot: Phantom–Hype Tech (alku 17.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T14:51Z", "klo": "16.51", "syyt": ["sulkukertoimet: Phantom–Hype Tech (alku 17.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T21:15Z", "klo": "23.15", "syyt": ["vedot: paiN Gaming–Turma do Pagode (alku 00.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T21:51Z", "klo": "23.51", "syyt": ["sulkukertoimet: paiN Gaming–Turma do Pagode (alku 00.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T01:15Z", "klo": "03.15", "syyt": ["vedot: LAG Gaming–Without a Roof (alku 04.00)"]},
