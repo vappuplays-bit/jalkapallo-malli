@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-05T11:21:18Z",
+  "paivitetty": "2026-12-05T11:51:19Z",
   "huomiot": {
     "jalkapallo-malli": [
       "05.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet",
@@ -109,7 +109,6 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T17:48Z", "klo": "19.48", "syyt": ["kokoonpanot ja vedot: Virtus Entella–Empoli (alku 20.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T19:03Z", "klo": "21.03", "syyt": ["kokoonpanot ja vedot: AC Milan–Parma (alku 21.45)", "kokoonpanot ja vedot: Marseille–Nice (alku 21.45)", "kokoonpanot ja vedot: Atlético Madrid–Real Betis (alku 22.00)", "kokoonpanot ja vedot: Girona–Valladolid (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T19:48Z", "klo": "21.48", "syyt": ["kokoonpanot ja vedot: Famalicão–Académico Viseu (alku 22.30)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-04T09:51Z", "klo": "11.51", "syyt": ["sulkukertoimet: MarkandLarry–5dads (alku 12.00)", "sulkukertoimet: KZG–Ground Zero.AU (alku 12.00)", "sulkukertoimet: Team Abyssal–Zylic (alku 12.00)", "vedot: WRAITH PCIFIC–ex-Copenhagen Wolves (alku 13.30)", "vedot: FURIA Esports–1w Team (alku 13.30)", "vedot: Aurora Gaming–100 Thieves (alku 13.30)", "vedot: Xept–SökerOrg (alku 14.00)", "vedot: BIG–Nexus Gaming (alku 14.00)", "vedot: megoshort–Crown City Esport (alku 14.00)", "vedot: BET-M 33–Hype Tech (alku 14.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-04T11:21Z", "klo": "13.21", "syyt": ["sulkukertoimet: WRAITH PCIFIC–ex-Copenhagen Wolves (alku 13.30)", "sulkukertoimet: FURIA Esports–1w Team (alku 13.30)", "sulkukertoimet: Aurora Gaming–100 Thieves (alku 13.30)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-04T11:51Z", "klo": "13.51", "syyt": ["sulkukertoimet: Xept–SökerOrg (alku 14.00)", "sulkukertoimet: BIG–Nexus Gaming (alku 14.00)", "sulkukertoimet: megoshort–Crown City Esport (alku 14.00)", "sulkukertoimet: BET-M 33–Hype Tech (alku 14.00)", "vedot: Johnny Speeds–SAW Youngsters (alku 16.00)", "vedot: Private–MOUZ NXT (alku 16.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-04T13:51Z", "klo": "15.51", "syyt": ["sulkukertoimet: Johnny Speeds–SAW Youngsters (alku 16.00)", "sulkukertoimet: Private–MOUZ NXT (alku 16.00)", "vedot: Team Envy–SAW (alku 17.00)", "vedot: UNiTY Esports–Team Spirit Academy (alku 17.00)"]},
@@ -122,6 +121,7 @@
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T08:51Z", "klo": "10.51", "syyt": ["sulkukertoimet: GenOne–Leo Team (alku 11.00)", "sulkukertoimet: Teletubisie–Inner Circle Academy (alku 11.00)", "vedot: Fnatic–BIG (alku 13.00)", "vedot: Aurora Gaming–Team Falcons (alku 13.00)", "vedot: G2 Esports–Team Spirit (alku 13.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T10:51Z", "klo": "12.51", "syyt": ["sulkukertoimet: Fnatic–BIG (alku 13.00)", "sulkukertoimet: Aurora Gaming–Team Falcons (alku 13.00)", "sulkukertoimet: G2 Esports–Team Spirit (alku 13.00)", "vedot: LUNTIKI–FORZE Reload (alku 14.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T11:51Z", "klo": "13.51", "syyt": ["sulkukertoimet: LUNTIKI–FORZE Reload (alku 14.00)", "vedot: SAW–B8 (alku 16.00)", "vedot: Johnny Speeds–Inner Circle Academy (alku 16.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T13:15Z", "klo": "15.15", "syyt": ["vedot: SAW–B8 (alku 16.00)", "vedot: Johnny Speeds–Inner Circle Academy (alku 16.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T13:51Z", "klo": "15.51", "syyt": ["sulkukertoimet: SAW–B8 (alku 16.00)", "sulkukertoimet: Johnny Speeds–Inner Circle Academy (alku 16.00)", "vedot: BASEMENT BOYS–Spectre (alku 17.00)", "vedot: Nuclear TigeRES–MAYBE (alku 17.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T14:51Z", "klo": "16.51", "syyt": ["sulkukertoimet: BASEMENT BOYS–Spectre (alku 17.00)", "sulkukertoimet: Nuclear TigeRES–MAYBE (alku 17.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T17:15Z", "klo": "19.15", "syyt": ["vedot: FORZE Reload–Donstu Esports (alku 20.00)", "vedot: Infinite Gaming–Noir Verse (alku 20.00)"]},
