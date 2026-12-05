@@ -1,8 +1,8 @@
 name: pregame
 
-# Ennen ottelua: kertoimet seuraavalle 4 tunnille, ESPN-kokoonpanot, ennusteet (myös pelaajavedot, kun kokoonpano
-# on vahvistettu), arvovetojen kirjaus, sulkukertoimet ja CLV, Telegram. Kokoonpanot julkaistaan noin tunti ennen
-# alkua, joten ajo on noin 42 min ennen jokaista aloitusaikaa (saman aikaan alkavat ottelut yhdellä ajolla).
+# Ennen ottelua: kertoimet seuraavalle 4 tunnille, ennusteet, joukkuemarkkinoiden arvovetojen kirjaus,
+# sulkukertoimet ja CLV, Telegram. Pelaajamarkkinoita ei hinnoitella (vain joukkuevedot 30.11. alkaen).
+# Ajo on noin 42 min ennen jokaista aloitusaikaa (samaan aikaan alkavat ottelut yhdellä ajolla).
 on:
   # Ajastus: Google Apps Script "Malliajastin" käynnistää ajon workflow_dispatchilla aikataulun
   # config/ajastus.json mukaan; ajosuunnittelija (fbmodel/suunnittelu.py) kirjoittaa sinne ajot otteluaikojen
@@ -37,7 +37,7 @@ jobs:
           cache: pip
       - run: pip install -q -r requirements.txt
       - run: bash ops/fetch_data.sh
-      - run: python scripts/run.py --odds --hours 4 --lineups --predict --log-bets --closing
+      - run: python scripts/run.py --odds --hours 4 --predict --log-bets --closing
       - if: always()
         run: bash ops/publish_data.sh pregame
       - name: Telegram-hälytys

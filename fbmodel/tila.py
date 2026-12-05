@@ -294,6 +294,8 @@ def tallenna(ctx: dict) -> None:
             tila["paperivedot"] = _paperivedot()
         except Exception as e:  # noqa: BLE001
             tila["paperivedot"] = {"virhe": str(e)[:200]}
+        # Arviointi (vedot, varjovedot, linjaliike, tarkkuus): tämä ajo tai edellinen (arviointi.py)
+        tila["arviointi"] = ctx.get("arviointi") or (ed.get("arviointi") if isinstance(ed, dict) else None)
         tila["data"] = _data()
         try:
             # Kaikkien mallien yhteinen aikataulu (Malliajastin lukee saman tiedoston): paneeli laskee siitä

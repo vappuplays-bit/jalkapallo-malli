@@ -361,6 +361,9 @@ def katsaus(tila: dict, laji: str, nyt: dt.datetime, lisa: list[str] | None = No
         peruttu = sum(1 for r in hist if r.get("tulos") == "cancelled")
         out.append(f"⚙️ Ajot 24 h: {ok} onnistui" + (f", {len(virhe)} epäonnistui" if virhe else "")
                    + (f", {peruttu} peruttu" if peruttu else ""))
+    rivi = arviointirivi(tila)
+    if rivi:
+        out.append(rivi)
     for r in lisa or []:
         out.append(r)
     if tila.get("raportti_url"):
@@ -439,6 +442,14 @@ def ilmoita(data_dir: Path, malli: str, laji: str, paivan_katsaus: bool = False,
         if paivan_katsaus and not tg.on_lahetetty(avain):
             if tg.laheta(katsaus(tila, laji, nyt, lisa)):
                 tg.merkitse(avain)
+        if paivan_katsaus:
+            vuosi, viikko, _ = nyt.astimezone(HELSINKI).isocalendar()
+            vk = f"viikko|{vuosi}-W{viikko:02d}"
+            eka = not any(str(a).startswith("viikko|") for a in tg.tila["lahetetyt"])
+            if (eka or nyt.astimezone(HELSINKI).weekday() == 0) and not tg.on_lahetetty(vk):
+                teksti = viikkoraportti(tila, nyt)
+                if teksti and tg.laheta(teksti):
+                    tg.merkitse(vk)
     except Exception as ex:  # noqa: BLE001
         tg.virhe = f"{type(ex).__name__}: {ex}"
     tg.tallenna()
@@ -479,3 +490,65 @@ def tyonkulun_halytys(data_dir: Path, malli: str, workflow: str, run_id: str | N
         tg.tila["kasitellyt_ajot"][str(run_id)] = nyt.isoformat(timespec="seconds")
     tg.tallenna()
     return ok
+
+
+# ------------------------------------------------------------------ arviointi (arviointi.py)
+
+def _vetorivi(d: dict | None) -> str:
+    """Vetotilasto yhdelle riville: kirjatut, ratkaistut, tulos, ROI ja CLV."""
+    if not d or not d.get("kirjattu"):
+        return "ei kirjattuja"
+    s = f"{d['kirjattu']} kirjattu"
+    if d.get("ratkaistu"):
+        s += (f", {d['ratkaistu']} ratkaistu ({d.get('voitot', 0)}–{d.get('tappiot', 0)}), {_u(d.get('tulos_u'))}, "
+              f"ROI {_pros(d.get('roi'))}")
+    for col, kirja in (("clv_pin", "Pinnacle"), ("clv_pm", "Polymarket"), ("clv", "Unibet")):
+        if d.get(f"{col}_n"):
+            s += (f" · CLV {kirja} {_pros(d.get(f'{col}_ka'))} (n={d[f'{col}_n']}, "
+                  f"{_pros(d.get(f'{col}_pos'), 0, False)} positiivisia)")
+    return s
+
+
+def arviointirivi(tila: dict) -> str | None:
+    """Päivän katsaukseen yksi rivi varjovedoista (7 pv)."""
+    a = tila.get("arviointi") or {}
+    v = (a.get("varjovedot") or {}).get("7pv") or {}
+    if not v.get("kirjattu"):
+        return None
+    return f"🧪 Varjovedot 7 pv (seuranta, ei vetoja): {e(_vetorivi(v))}"
+
+
+def viikkoraportti(tila: dict, nyt: dt.datetime) -> str | None:
+    """Viikkoraportti: vedot, varjovedot, linjaliiketesti, ennustetarkkuus ja tulkinta (tila.json: arviointi)."""
+    a = tila.get("arviointi")
+    if not a:
+        return None
+    nimi = tila.get("nimi") or "Malli"
+    vk = nyt.astimezone(HELSINKI).isocalendar()[1]
+    out = [f"📊 <b>{e(nimi)} · viikkoraportti vko {vk}</b> (malli {e(a.get('versio'))})"]
+    v = a.get("vedot") or {}
+    out.append(f"🎯 <b>Vedot</b>\n7 pv: {e(_vetorivi(v.get('7pv')))}\nKaikki: {e(_vetorivi(v.get('kaikki')))}")
+    w = a.get("varjovedot") or {}
+    out.append("🧪 <b>Varjovedot</b> (arvio 4–6, vain seurantaan)\n"
+               f"7 pv: {e(_vetorivi(w.get('7pv')))}\nKaikki: {e(_vetorivi(w.get('kaikki')))}")
+    ll = (a.get("linjaliike") or {}).get("7pv") or {}
+    rivit = []
+    for ryhma, x in ll.items():
+        if x.get("n_iso") and x.get("kohti_pp") is not None:
+            pp = f"{x['kohti_pp']:+.2f}".replace("-", "−")
+            osuus = f", {_pros(x['osuus'], 0, False)} liikkeistä mallin suuntaan" if x.get("osuus") is not None else ""
+            rivit.append(f"{ryhma}: {pp} pp (n={x['n_iso']}{osuus})")
+    if rivit:
+        out.append("📈 <b>Linjaliiketesti 7 pv</b> (kun malli eroaa kirjasta yli 3 pp: paljonko sulkuhinta liikkui "
+                   "mallin suuntaan)\n" + "\n".join(e(r) for r in rivit[:7]))
+    t = a.get("tarkkuus") or {}
+    if t:
+        rivit = []
+        for m, x in t.items():
+            sulku = f" · sulku {x['sulku']:.3f}" if x.get("sulku") is not None else ""
+            rivit.append(f"{m}: malli {x['malli']:.3f} · yhdistelmä {x['yhdistelma']:.3f} · Unibet {x['kirja']:.3f}"
+                         f"{sulku} (n={x['n']})")
+        out.append("🎯 <b>Ennustetarkkuus 7 pv</b> (log loss, pienempi on parempi)\n" + "\n".join(e(r) for r in rivit))
+    if a.get("tulkinta"):
+        out.append(f"💡 {e(a['tulkinta'])}")
+    return "\n\n".join(out)

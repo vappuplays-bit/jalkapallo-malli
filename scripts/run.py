@@ -23,7 +23,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import pandas as pd  # noqa: E402
 
-from fbmodel import bets, config, espn, footballdata, kambi, marketstrength, predict, report, store, tila, tracking  # noqa: E402
+from fbmodel import arviointi, bets, config, espn, footballdata, kambi, marketstrength, predict, report, store, tila, tracking  # noqa: E402
 from fbmodel.config import DATA_DIR, FIRST_SEASON, HELSINKI, LEAGUES, REPORT_DIR, current_season_start  # noqa: E402
 from fbmodel.players import PlayerModel  # noqa: E402
 
@@ -149,6 +149,10 @@ def fetch_lineups(odds: pd.DataFrame, hours_ahead: float = 2.5) -> tuple[dict, d
     return ids, lineups
 
 
+class _OhitaPelaajat(Exception):
+    """Pelaajamarkkinoiden hinnoittelu ohitetaan tässä ajossa."""
+
+
 def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
     hist = store.read("hist/matches")
     if hist is None or hist.empty:
@@ -164,9 +168,13 @@ def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
     ev = predict.attach_lambdas(ev, hist, store.read("live/fixtures"))
     pred = predict.team_predictions(ev, models)
     value = predict.price_team_markets(odds, pred, models)
-    # pelaajat (virhe pelaajaosassa ei kaada joukkue-ennusteita)
+    # pelaajat (virhe pelaajaosassa ei kaada joukkue-ennusteita). Pelaajavetoja ei kirjata (config.PELAAJAVEDOT),
+    # joten pelaajamarkkinat hinnoitellaan seurantaan vain aamuajossa: muut ajot ovat näin noin puolet nopeampia.
     pv = pd.DataFrame()
+    pelaajat = config.PELAAJAVEDOT or os.environ.get("GITHUB_WORKFLOW") == "daily" or with_lineups
     try:
+        if not pelaajat:
+            raise _OhitaPelaajat
         tm_hist = store.read("hist/espn_teams")
         pm_hist = espn.player_matches(store.read("hist/espn_players"), tm_hist)
         if len(pm_hist):
@@ -183,6 +191,8 @@ def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
             pv = predict.price_player_markets(odds, pred, pmodel, pm_hist, lineups, ids)
             log(f"Pelaajamalli: {pm_hist['player_key'].nunique()} pelaajaa historiassa, "
                 f"{len(pv)} pelaajariviä hinnoiteltu, laukausasteikko {scale}")
+    except _OhitaPelaajat:
+        pass
     except Exception:  # noqa: BLE001
         traceback.print_exc()
         log("Pelaajaosa epäonnistui – joukkue-ennusteet jatkuvat")
@@ -209,6 +219,25 @@ def run_predict(odds: pd.DataFrame, with_lineups: bool) -> pd.DataFrame:
     (REPORT_DIR / "viimeisin.md").write_text(md, encoding="utf-8")
     log(f"Raportti: {info}")
     return allv
+
+
+def varjossa(fn, *args, **kw):
+    """Sama vetokirjanpito varjovedoille (logs/shadow_bets): lähes-vedot (arvio 4–6, vain joukkuemarkkinat),
+    joita ei lähetetä eikä lyödä, mutta joiden CLV ja tulos kertovat mallin edusta nopeammin (fbmodel/arviointi.py)."""
+    vanha = bets.LOG
+    bets.LOG = arviointi.VARJO_LOG
+    try:
+        return fn(*args, **kw)
+    finally:
+        bets.LOG = vanha
+
+
+def arvioi() -> dict:
+    """Vedot, varjovedot ja linjaliiketesti tila.json-tiedostoon (viikkoraportti Telegramiin)."""
+    a = arviointi.arvioi(store.read(bets.LOG), store.read(arviointi.VARJO_LOG), config.MODEL_VERSION,
+                         store.read("logs/line_moves"))
+    CTX["arviointi"] = a
+    return a
 
 
 def suunnittele():
@@ -309,6 +338,8 @@ def main():
         hist = store.read("hist/matches")
         pm = espn.player_matches(store.read("hist/espn_players"), store.read("hist/espn_teams"))
         n = step("settle", bets.settle, hist, pm) if hist is not None else 0
+        if hist is not None:
+            step("settle_varjo", varjossa, bets.settle, hist, pm)
         log(f"Ratkaistu {n or 0} vetoa")
     odds = pd.DataFrame()
     if a.odds:
@@ -325,13 +356,16 @@ def main():
     new = pd.DataFrame()
     if a.log_bets and len(value):
         new = step("log", bets.log_value_bets, value)
-        log(f"Kirjattu {0 if new is None else len(new)} uutta paperivetoa")
+        nv = step("log_varjo", varjossa, bets.log_value_bets, arviointi.varjoehdokkaat(value))
+        log(f"Kirjattu {0 if new is None else len(new)} uutta paperivetoa ja {0 if nv is None else len(nv)} varjovetoa")
     if a.closing and len(odds):
         n = step("closing", bets.record_closing, odds)
+        step("closing_varjo", varjossa, bets.record_closing, odds)
         c = step("closing_snap", tracking.save_closing_snapshot, odds, today_str())
         log(f"Sulkukertoimet: {n or 0} vetoa, {c or 0} kerroinriviä linjaliiketestiin")
         step("line_moves", tracking.update_line_moves)
     prune_live()
+    step("arviointi", arvioi)
     if not a.ei_suunnittelua:
         step("suunnittelu", suunnittele)
     (DATA_DIR / "status.json").write_text(json.dumps({"utc": dt.datetime.now(dt.timezone.utc).isoformat(), **status}),
