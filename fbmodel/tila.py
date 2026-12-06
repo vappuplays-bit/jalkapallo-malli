@@ -207,6 +207,59 @@ def kortti(r: dict) -> dict:
             "p": _num(r.get("p_final")), "p_malli": _num(r.get("p_model")), "p_kirja": _num(r.get("p_book")), "kirja": _txt(r.get("book")) or "unibet", "huom": huom}
 
 
+HYLATYT_MAX = 10
+
+
+def syyt(r: dict) -> list[str]:
+    """Miksi kohde ei kelpaa vedoksi (samat säännöt kuin market.value_table)."""
+    from . import market
+    m = str(r.get("market"))
+    thr = market.EV_THRESHOLD.get(m, market.EV_DEFAULT)
+    cap = market.MAX_GAP.get(m, market.MAX_GAP_DEFAULT)
+    out = []
+    try:
+        ev, odds, p = float(r["ev"]), float(r["odds"]), float(r["p_final"])
+        pm, pb = float(r["p_model"]), float(r["p_book"])
+    except (KeyError, TypeError, ValueError):
+        return ["arvio jäi alle 7"]
+    gap = pm - pb
+    if ev < thr:
+        mo = _num(r.get("min_odds"), 2)
+        out.append(f"EV {100 * ev:+.1f} % on alle kynnyksen {100 * thr:.0f} %"
+                   + (f" (kelpaisi kertoimella {mo:.2f} tai yli)" if mo and mo < 50 else ""))
+    if odds > market.MAX_ODDS:
+        out.append(f"kerroin {odds:.2f} on yli rajan {market.MAX_ODDS:.2f}")
+    if p <= market.MIN_P:
+        out.append(f"osuma {100 * p:.0f} %, pitää olla yli {100 * market.MIN_P:.0f} %")
+    if abs(gap) > cap:
+        out.append(f"malli {100 * pm:.0f} % vs kirja {100 * pb:.0f} %: ero {100 * gap:+.0f} pp, sallittu ±{100 * cap:.0f} pp"
+                   " (näin iso ero kertoo yleensä mallilta puuttuvasta tiedosta)")
+    if not (0.03 <= pm <= 0.97) or ev > market.MAX_SANE_EV:
+        out.append("epäuskottava luku (todennäköisyys äärilaidalla tai EV yli 35 %): todennäköinen datavirhe")
+    return out or ["arvio jäi alle 7"]
+
+
+def hylatyt(V: pd.DataFrame) -> list[dict]:
+    """Kohteet, joista malli pitää (mallin oma EV > 0), mutta jotka eivät ole vetoja. Ei pelaajamarkkinoita."""
+    if V is None or not len(V) or "value" not in V.columns:
+        return []
+    evm = pd.to_numeric(V["ev_model"] if "ev_model" in V.columns else V["ev"], errors="coerce")
+    h = V[(~V["value"].astype(bool)) & (evm > 0) & ~V["market"].astype(str).str.startswith("player_")].copy()
+    if not len(h):
+        return []
+    sort = [c for c in ("rating", "ev") if c in h.columns]
+    h = h.sort_values(sort, ascending=False)
+    kl = [c for c in ("event_id", "market") if c in h.columns]
+    if kl:
+        h = h.drop_duplicates(kl)
+    out = []
+    for r in h.head(HYLATYT_MAX).to_dict("records"):
+        k = kortti(r)
+        k["syyt"] = syyt(r)
+        out.append(k)
+    return out
+
+
 def _paperivedot() -> dict:
     from . import bets
     B = store.read(bets.LOG)
@@ -286,10 +339,12 @@ def tallenna(ctx: dict) -> None:
                 ehd = ehd.sort_values(["rating", "ev"], ascending=False).head(6)
             tila.update({"ennuste_aika": aika(nyt), "ottelut": _tulevat(ott, nyt)[:40],
                          "vedot": _tulevat(vedot, nyt),
-                         "ehdokkaat": _tulevat([kortti(r) for r in ehd.to_dict("records")], nyt)})
+                         "ehdokkaat": _tulevat([kortti(r) for r in ehd.to_dict("records")], nyt),
+                         "hylatyt": _tulevat(hylatyt(V), nyt)})
         else:
             tila.update({"ennuste_aika": ed.get("ennuste_aika"), "ottelut": _tulevat(ed.get("ottelut"), nyt),
-                         "vedot": _tulevat(ed.get("vedot"), nyt), "ehdokkaat": _tulevat(ed.get("ehdokkaat"), nyt)})
+                         "vedot": _tulevat(ed.get("vedot"), nyt), "ehdokkaat": _tulevat(ed.get("ehdokkaat"), nyt),
+                         "hylatyt": _tulevat(ed.get("hylatyt"), nyt)})
         try:
             tila["paperivedot"] = _paperivedot()
         except Exception as e:  # noqa: BLE001

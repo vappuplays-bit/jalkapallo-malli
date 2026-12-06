@@ -437,6 +437,7 @@ def ilmoita(data_dir: Path, malli: str, laji: str, paivan_katsaus: bool = False,
     try:
         tg.chat_id()   # keskustelu talteen heti (getUpdates säilyttää /start-viestin vain vuorokauden)
         uudet_vedot(tg, tila, laji, nyt)
+        hylatyt(tg, tila, laji, nyt)
         halytykset(tg, tila, nyt)
         avain = f"katsaus|{nyt.astimezone(HELSINKI).date().isoformat()}"
         if paivan_katsaus and not tg.on_lahetetty(avain):
@@ -554,3 +555,41 @@ def viikkoraportti(tila: dict, nyt: dt.datetime) -> str | None:
     if a.get("tulkinta"):
         out.append(f"💡 {e(a['tulkinta'])}")
     return "\n\n".join(out)
+
+
+# ------------------------------------------------------------------ hylätyt kohteet (käyttäjän pyyntö 6.12.)
+
+def _hylatty_avain(k: dict) -> str:
+    return "hylatty|" + "|".join(str(k.get(x)) for x in ("ottelu", "alku", "markkina", "valinta"))
+
+
+def hylatty_kortti(k: dict, laji: str) -> str:
+    rivit = [f"{laji} <b>{e(k.get('ottelu'))}</b> · {klo(k.get('alku'), paiva=True)}",
+             f"🎯 {e(k.get('valinta'))} @ {_num(k.get('kerroin'), '.2f')} · {e(k.get('markkina'))}",
+             f"📊 Arvio <b>{e(k.get('arvio') or '–')}/10</b> · EV {_pros(k.get('ev'))} · osuma {_pros(k.get('p'), 0, False)}"]
+    peruste = perustelu(k)
+    if peruste:
+        rivit.append(f"🧠 {peruste}")
+    for s in (k.get("syyt") or [])[:5]:
+        rivit.append(f"❌ {e(s)}")
+    return "\n".join(rivit)
+
+
+def hylatyt(tg: Telegram, tila: dict, laji: str, nyt: dt.datetime) -> int:
+    """Kohteet, joista malli pitää, mutta jotka eivät täytä vetosääntöjä, syineen. Kukin kerran per ottelu."""
+    uudet = []
+    for k in tila.get("hylatyt") or []:
+        alku = _aika(k.get("alku"))
+        if alku is None or alku <= nyt or tg.on_lahetetty(_hylatty_avain(k)):
+            continue
+        uudet.append(k)
+    if not uudet:
+        return 0
+    otsikko = (f"🚫 <b>{e(tila.get('nimi') or tg.malli)} · {len(uudet)} kohdetta, jotka eivät kelvanneet</b>\n"
+               "EI VETOJA: malli pitää näistä, mutta säännöt eivät täyty. Syyt alla.")
+    teksti = "\n\n".join([otsikko, *(hylatty_kortti(k, laji) for k in uudet)])
+    if tg.laheta(teksti):
+        for k in uudet:
+            tg.merkitse(_hylatty_avain(k))
+        return len(uudet)
+    return 0
