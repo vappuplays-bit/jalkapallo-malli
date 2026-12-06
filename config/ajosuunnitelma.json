@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-06T10:35:35Z",
+  "paivitetty": "2026-12-06T11:20:43Z",
   "huomiot": {
     "jalkapallo-malli": [
       "06.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet"
@@ -33,8 +33,8 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 12,
-    "jalkapallo-malli": 35,
+    "cs2-malli": 11,
+    "jalkapallo-malli": 33,
     "nhl-malli": 16
   },
   "ajot": [
@@ -111,7 +111,6 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-07T19:33Z", "klo": "21.33", "syyt": ["kokoonpanot ja vedot: Alverca–Moreirense (alku 22.15)", "sulkukertoimet: Fiorentina–Cagliari (alku 21.45)", "sulkukertoimet: Rodez–Reims (alku 21.45)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-07T19:51Z", "klo": "21.51", "syyt": ["sulkukertoimet: Hibernian–Rangers FC (alku 22.00)", "sulkukertoimet: Sevilla–Málaga (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-07T20:06Z", "klo": "22.06", "syyt": ["sulkukertoimet: Alverca–Moreirense (alku 22.15)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T08:51Z", "klo": "10.51", "syyt": ["sulkukertoimet: GenOne–Leo Team (alku 11.00)", "sulkukertoimet: Teletubisie–Inner Circle Academy (alku 11.00)", "vedot: Fnatic–BIG (alku 13.00)", "vedot: Aurora Gaming–Team Falcons (alku 13.00)", "vedot: G2 Esports–Team Spirit (alku 13.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T10:51Z", "klo": "12.51", "syyt": ["sulkukertoimet: Fnatic–BIG (alku 13.00)", "sulkukertoimet: Aurora Gaming–Team Falcons (alku 13.00)", "sulkukertoimet: G2 Esports–Team Spirit (alku 13.00)", "vedot: LUNTIKI–FORZE Reload (alku 14.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T11:51Z", "klo": "13.51", "syyt": ["sulkukertoimet: LUNTIKI–FORZE Reload (alku 14.00)", "vedot: SAW–B8 (alku 16.00)", "vedot: Johnny Speeds–Inner Circle Academy (alku 16.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T13:15Z", "klo": "15.15", "syyt": ["vedot: SAW–B8 (alku 16.00)", "vedot: Johnny Speeds–Inner Circle Academy (alku 16.00)"]},
