@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-06T14:36:11Z",
+  "paivitetty": "2026-12-06T15:06:13Z",
   "huomiot": {
     "jalkapallo-malli": [
       "06.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet"
@@ -33,8 +33,8 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 8,
-    "jalkapallo-malli": 24,
+    "cs2-malli": 7,
+    "jalkapallo-malli": 23,
     "nhl-malli": 18
   },
   "ajot": [
@@ -133,8 +133,8 @@
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T14:51Z", "klo": "16.51", "syyt": ["sulkukertoimet: Nuclear TigeRES–BET-M 33 (alku 17.00)", "sulkukertoimet: Phantom–Hype Tech (alku 17.00)", "sulkukertoimet: Fire Flux Esports–WRAITH PCIFIC (alku 17.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T17:15Z", "klo": "19.15", "syyt": ["vedot: Infinite Gaming–UNiTY Esports (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Infinite Gaming–UNiTY Esports (alku 20.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T21:15Z", "klo": "23.15", "syyt": ["vedot: BARCA–Procyon (alku 00.00)", "vedot: AXORFY–Alka (alku 00.00)", "vedot: paiN Gaming–Turma do Pagode (alku 00.00)", "vedot: DENDELE CS–ShindeN (alku 00.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T21:51Z", "klo": "23.51", "syyt": ["sulkukertoimet: BARCA–Procyon (alku 00.00)", "sulkukertoimet: AXORFY–Alka (alku 00.00)", "sulkukertoimet: paiN Gaming–Turma do Pagode (alku 00.00)", "sulkukertoimet: DENDELE CS–ShindeN (alku 00.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T21:15Z", "klo": "23.15", "syyt": ["vedot: DENDELE CS–ShindeN (alku 00.00)", "vedot: BARCA–Procyon (alku 00.00)", "vedot: AXORFY–Alka (alku 00.00)", "vedot: paiN Gaming–Turma do Pagode (alku 00.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T21:51Z", "klo": "23.51", "syyt": ["sulkukertoimet: DENDELE CS–ShindeN (alku 00.00)", "sulkukertoimet: BARCA–Procyon (alku 00.00)", "sulkukertoimet: AXORFY–Alka (alku 00.00)", "sulkukertoimet: paiN Gaming–Turma do Pagode (alku 00.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T01:15Z", "klo": "03.15", "syyt": ["vedot: LAG Gaming–Without a Roof (alku 04.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T01:51Z", "klo": "03.51", "syyt": ["sulkukertoimet: LAG Gaming–Without a Roof (alku 04.00)"]}
   ]
