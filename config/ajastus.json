@@ -2,14 +2,14 @@
   "_ohje": "GENEROITU – älä muokkaa käsin. Muokkaa config/ajastus_pohja.json; ajojen syyt: config/ajosuunnitelma.json. Malliajastin (ops/malliajastin.gs) lukee tämän. Ajat UTC.",
   "omistaja": "vappuplays-bit",
   "aikavyohyke": "UTC",
-  "paivitetty": "2026-12-06T15:06:13Z",
+  "paivitetty": "2026-12-06T15:35:41Z",
   "ajot": [
     {"repo": "cs2-malli", "workflow": "daily.yml", "cron": ["12 5 * * *"]},
     {"repo": "jalkapallo-malli", "workflow": "daily.yml", "cron": ["36 7 * * *"]},
     {"repo": "nhl-malli", "workflow": "daily.yml", "cron": ["22 9 * * *"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "cron": ["51 14 6 12 *", "15 17 6 12 *", "51 17 6 12 *", "15 21 6 12 *", "51 21 6 12 *", "15 1 7 12 *", "51 1 7 12 *"], "suunniteltu": true},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "cron": ["15 17 6 12 *", "51 17 6 12 *", "15 21 6 12 *", "51 21 6 12 *", "15 1 7 12 *", "51 1 7 12 *"], "suunniteltu": true},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "cron": ["6 15 7 12 *", "21 17 7 12 *", "51 19 7 12 *", "6 20 7 12 *"], "suunniteltu": true},
-    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "cron": ["3 15 6 12 *", "33 15 6 12 *", "18 16 6 12 *", "48 16 6 12 *", "18 17 6 12 *", "48 17 6 12 *", "3 19 6 12 *", "48 19 6 12 *", "33 14 7 12 *", "18 16 7 12 *", "48 16 7 12 *", "3 19 7 12 *", "33 19 7 12 *"], "suunniteltu": true},
+    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "cron": ["33 15 6 12 *", "18 16 6 12 *", "48 16 6 12 *", "18 17 6 12 *", "48 17 6 12 *", "3 19 6 12 *", "48 19 6 12 *", "33 14 7 12 *", "18 16 7 12 *", "48 16 7 12 *", "3 19 7 12 *", "33 19 7 12 *"], "suunniteltu": true},
     {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "cron": ["48 1 7 12 *", "36 13 7 12 *"], "suunniteltu": true},
     {"repo": "nhl-malli", "workflow": "closing.yml", "cron": ["51 19 6 12 *", "51 21 6 12 *", "51 23 6 12 *", "51 0 7 12 *", "51 17 7 12 *", "51 23 7 12 *", "51 1 8 12 *"], "suunniteltu": true},
     {"repo": "nhl-malli", "workflow": "pregame.yml", "cron": ["0 16 6 12 *", "55 18 6 12 *", "55 20 6 12 *", "55 22 6 12 *", "55 23 6 12 *", "0 14 7 12 *", "55 16 7 12 *", "0 20 7 12 *", "55 22 7 12 *", "55 0 8 12 *"], "suunniteltu": true}
