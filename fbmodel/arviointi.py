@@ -30,7 +30,7 @@ def varjoehdokkaat(value: pd.DataFrame | None) -> pd.DataFrame | None:
         return value
     v = value.copy()
     ehto = ~v["value"].astype(bool)
-    for col, f in (("rating", lambda s: s >= VARJO_MIN_ARVIO), ("odds", lambda s: s <= 2.50),
+    for col, f in (("rating", lambda s: s >= VARJO_MIN_ARVIO), ("odds", lambda s: (s >= 1.50) & (s <= 2.50)),
                    ("p_final", lambda s: s > 0.5), ("ev", lambda s: s > 0)):
         if col in v.columns:
             ehto &= f(pd.to_numeric(v[col], errors="coerce")).fillna(False).astype(bool)

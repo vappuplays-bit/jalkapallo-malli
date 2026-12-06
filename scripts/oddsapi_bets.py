@@ -28,6 +28,7 @@ API = "https://api.oddspapi.io/v4"
 MIN_EV = 0.02
 MIN_P = 0.50
 MAX_ODDS = 2.00
+MIN_ODDS = 1.50          # käyttäjän rajaus 6.12.
 MAX_MATCHES = 20          # korkeintaan näin monta ottelua per skannaus
 BOOK = "pinnacle"
 WAIT = 2.2                # v4:n minimiväli samaan endpointtiin
@@ -285,7 +286,7 @@ def main() -> int:
         ev = p * float(r.odds) - 1
         row = {"home": r.home_name, "away": r.away_name, "pick": _pick(r),
                "odds": float(r.odds), "p": p, "ev": ev}
-        if ev >= MIN_EV and p > MIN_P and float(r.odds) <= MAX_ODDS:
+        if ev >= MIN_EV and p > MIN_P and MIN_ODDS <= float(r.odds) <= MAX_ODDS:
             rows.append(row)
         elif p > MIN_P:
             near.append(row)

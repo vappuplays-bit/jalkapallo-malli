@@ -19,6 +19,7 @@ from . import dist
 from .config import ROOT
 
 MAX_ODDS = 2.50
+MIN_ODDS = 1.50   # käyttäjän rajaus 6.12. (sama kuin CS2:ssa)
 MIN_P = 0.50
 RATING_BET_MIN = 7
 
@@ -275,7 +276,7 @@ def apply_rules(df: pd.DataFrame) -> pd.DataFrame:
     d["ev_model"] = d["p_model"] * d["odds"] - 1
     thr = d["market"].map(EV_THRESHOLD).fillna(EV_DEFAULT)
     # Pyöristys ylöspäin sentin tarkkuuteen: näytetty alin kerroin täyttää kynnyksen aina (1.562 → 1.57, ei 1.56).
-    d["min_odds"] = np.ceil((1 + thr) / d["p_final"] * 100 - 1e-9) / 100
+    d["min_odds"] = np.maximum(MIN_ODDS, np.ceil((1 + thr) / d["p_final"] * 100 - 1e-9) / 100)
     d["gap"] = d["p_model"] - d["p_book"]
     cap = d["market"].map(MAX_GAP).fillna(MAX_GAP_DEFAULT)
     if "lineup_ok" not in d.columns:
@@ -284,7 +285,7 @@ def apply_rules(df: pd.DataFrame) -> pd.DataFrame:
     # Pelaajavetoja ei lyödä ennen kuin kokoonpano on vahvistettu (minuutit ovat suurin epävarmuus)
     # epäuskottavat rivit (luokitteluvirhe, jakauman häntä) eivät koskaan ole arvovetoja
     sane = d["p_model"].between(0.03, 0.97) & (d["ev"] <= MAX_SANE_EV)
-    d["value"] = ((d["ev"] >= thr) & (d["odds"] <= MAX_ODDS) & (d["p_final"] > MIN_P) & (d["gap"].abs() <= cap)
+    d["value"] = ((d["ev"] >= thr) & (d["odds"] <= MAX_ODDS) & (d["odds"] >= MIN_ODDS) & (d["p_final"] > MIN_P) & (d["gap"].abs() <= cap)
                   & (~player | d["lineup_ok"]) & sane)
     d["check"] = (((d["gap"].abs() > cap) & (d["ev_model"] > 0)) | ~sane) & (d["odds"] <= MAX_ODDS) & (d["ev_model"] > 0)
     d["rating"] = [rating(e, m, g, bool(v), bool(lo)) for e, m, g, v, lo in
