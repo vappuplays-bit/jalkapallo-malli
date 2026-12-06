@@ -245,6 +245,11 @@ def hylatyt(V: pd.DataFrame) -> list[dict]:
         return []
     evm = pd.to_numeric(V["ev_model"] if "ev_model" in V.columns else V["ev"], errors="coerce")
     h = V[(~V["value"].astype(bool)) & (evm > 0) & ~V["market"].astype(str).str.startswith("player_")].copy()
+    # Käyttäjän rajaus 6.12.: vain kertoimet 1,50–2,50 ja osuma yli 50 % (muuten veto olisi ok, mutta esim. EV
+    # ei riitä tai ero kirjaan on liian iso).
+    h = h[pd.to_numeric(h["odds"], errors="coerce").between(1.50, 2.50)
+          & (pd.to_numeric(h["p_final"], errors="coerce") > 0.5)
+          & (pd.to_numeric(h["ev"], errors="coerce") > 0)]
     if not len(h):
         return []
     sort = [c for c in ("rating", "ev") if c in h.columns]
