@@ -3,13 +3,76 @@
   "_ohje_ajastus": "GENEROITU TIEDOSTO – älä muokkaa käsin, muokkaa config/ajastus_pohja.json. Ajosuunnittelija (fbmodel/suunnittelu.py) kirjoittaa tämän jokaisen jalkapallomallin ajon lopussa. Malliajastin (Google Apps Script, ops/malliajastin.gs) lukee tiedoston enintään tunnin välimuistilla ja käynnistää erääntyneet ajot workflow_dispatchilla viiden minuutin tarkkuudella. Kiinteät ajot toistuvat cronin mukaan (UTC). Suunnitellut ajot (suunniteltu: true) ovat kertaluonteisia ('M H PV KK *', UTC), ne on sidottu otteluiden alkuaikoihin ja syyt-kenttä kertoo miksi; uusia lisätään vasta vähintään 70 min päähän, koska Malliajastin voi käyttää vanhaa tiedostoa vielä tunnin.",
   "omistaja": "vappuplays-bit",
   "kiinteat": [
-    {"repo": "cs2-malli", "workflow": "daily.yml", "cron": ["12 5 * * *"], "syy": "aamuajo: tulokset, vetojen ratkaisu, ennusteet ja vedot, päivän katsaus Telegramiin"},
-    {"repo": "jalkapallo-malli", "workflow": "daily.yml", "cron": ["36 7 * * *"], "syy": "aamuajo: tulokset, ESPN-data, vetojen ratkaisu, päivän joukkuevedot, ajosuunnitelma, päivän katsaus Telegramiin"},
-    {"repo": "nhl-malli", "workflow": "daily.yml", "cron": ["22 9 * * *"], "syy": "aamuajo: kauden data, tulokset, vetojen ratkaisu, päivän ennusteet, päivän katsaus Telegramiin"},
-    {"repo": "nhl-malli", "workflow": "pregame.yml", "cron": ["47 18,21 * * *"], "asti": "2026-11-29T21:00:00Z", "syy": "siirtymä vanhasta kiinteästä aikataulusta"},
-    {"repo": "nhl-malli", "workflow": "closing.yml", "cron": ["20,48 18-20 * * *"], "asti": "2026-11-29T21:00:00Z", "syy": "siirtymä vanhasta kiinteästä aikataulusta"},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "cron": ["37 18,20 * * *"], "asti": "2026-11-29T21:00:00Z", "syy": "siirtymä vanhasta kiinteästä aikataulusta"},
-    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "cron": ["48 18,19 * * *"], "asti": "2026-11-29T21:00:00Z", "syy": "siirtymä vanhasta kiinteästä aikataulusta"}
+    {
+      "repo": "cs2-malli",
+      "workflow": "daily.yml",
+      "cron": [
+        "12 5 * * *"
+      ],
+      "syy": "aamuajo: tulokset, vetojen ratkaisu, ennusteet ja vedot, päivän katsaus Telegramiin"
+    },
+    {
+      "repo": "jalkapallo-malli",
+      "workflow": "daily.yml",
+      "cron": [
+        "36 7 * * *"
+      ],
+      "syy": "aamuajo: tulokset, ESPN-data, vetojen ratkaisu, päivän joukkuevedot, ajosuunnitelma, päivän katsaus Telegramiin"
+    },
+    {
+      "repo": "nhl-malli",
+      "workflow": "daily.yml",
+      "cron": [
+        "22 9 * * *"
+      ],
+      "syy": "aamuajo: kauden data, tulokset, vetojen ratkaisu, päivän ennusteet, päivän katsaus Telegramiin"
+    },
+    {
+      "repo": "nhl-malli",
+      "workflow": "pregame.yml",
+      "cron": [
+        "47 18,21 * * *"
+      ],
+      "asti": "2026-11-29T21:00:00Z",
+      "syy": "siirtymä vanhasta kiinteästä aikataulusta"
+    },
+    {
+      "repo": "nhl-malli",
+      "workflow": "closing.yml",
+      "cron": [
+        "20,48 18-20 * * *"
+      ],
+      "asti": "2026-11-29T21:00:00Z",
+      "syy": "siirtymä vanhasta kiinteästä aikataulusta"
+    },
+    {
+      "repo": "cs2-malli",
+      "workflow": "cycle.yml",
+      "cron": [
+        "37 18,20 * * *"
+      ],
+      "asti": "2026-11-29T21:00:00Z",
+      "syy": "siirtymä vanhasta kiinteästä aikataulusta"
+    },
+    {
+      "repo": "jalkapallo-malli",
+      "workflow": "pregame.yml",
+      "cron": [
+        "48 18,19 * * *"
+      ],
+      "asti": "2026-11-29T21:00:00Z",
+      "syy": "siirtymä vanhasta kiinteästä aikataulusta"
+    },
+    {
+      "repo": "jalkapallo-malli",
+      "workflow": "oddsapi_bets.yml",
+      "cron": [
+        "45 13 * * 0,6",
+        "15 16 * * 0,6",
+        "15 18 * * 1-5"
+      ],
+      "syy": "Pinnacle-skanneri (OddsPapi): kulma- ja laukausvedot Pinnaclen hintaa vastaan ottelupäivien vilkkaimpiin aikoihin"
+    }
   ],
   "suunnittelu": {
     "etukateen_min": 70,
@@ -19,31 +82,119 @@
     "paivitys_workflow": "suunnittelu.yml",
     "mallit": {
       "nhl-malli": {
-        "kesto_min": {"daily.yml": 2, "pregame.yml": 2, "closing.yml": 1},
-        "jarjestys": ["pregame.yml", "closing.yml"],
+        "kesto_min": {
+          "daily.yml": 2,
+          "pregame.yml": 2,
+          "closing.yml": 1
+        },
+        "jarjestys": [
+          "pregame.yml",
+          "closing.yml"
+        ],
         "paivabudjetti_min": 24,
         "tarpeet": [
-          {"nimi": "maalivahdit ja vedot", "workflow": "pregame.yml", "ikkuna_min": [-115, -65], "prioriteetti": 1},
-          {"nimi": "sulkukertoimet", "workflow": "closing.yml", "kattaa": ["pregame.yml"], "ikkuna_min": [-17, -9], "prioriteetti": 2},
-          {"nimi": "aikaiset vedot", "workflow": "pregame.yml", "ikkuna_min": [-360, -240], "prioriteetti": 3}
+          {
+            "nimi": "maalivahdit ja vedot",
+            "workflow": "pregame.yml",
+            "ikkuna_min": [
+              -115,
+              -65
+            ],
+            "prioriteetti": 1
+          },
+          {
+            "nimi": "sulkukertoimet",
+            "workflow": "closing.yml",
+            "kattaa": [
+              "pregame.yml"
+            ],
+            "ikkuna_min": [
+              -17,
+              -9
+            ],
+            "prioriteetti": 2
+          },
+          {
+            "nimi": "aikaiset vedot",
+            "workflow": "pregame.yml",
+            "ikkuna_min": [
+              -360,
+              -240
+            ],
+            "prioriteetti": 3
+          }
         ]
       },
       "jalkapallo-malli": {
-        "kesto_min": {"daily.yml": 4, "pregame.yml": 2, "closing.yml": 1, "suunnittelu.yml": 1},
-        "jarjestys": ["pregame.yml", "closing.yml"],
+        "kesto_min": {
+          "daily.yml": 4,
+          "pregame.yml": 2,
+          "closing.yml": 1,
+          "suunnittelu.yml": 1
+        },
+        "jarjestys": [
+          "pregame.yml",
+          "closing.yml"
+        ],
         "paivabudjetti_min": 40,
         "tarpeet": [
-          {"nimi": "kokoonpanot ja vedot", "workflow": "pregame.yml", "ikkuna_min": [-58, -42], "prioriteetti": 1},
-          {"nimi": "sulkukertoimet", "workflow": "closing.yml", "kattaa": ["pregame.yml"], "ikkuna_min": [-17, -9], "prioriteetti": 2}
+          {
+            "nimi": "kokoonpanot ja vedot",
+            "workflow": "pregame.yml",
+            "ikkuna_min": [
+              -58,
+              -42
+            ],
+            "prioriteetti": 1
+          },
+          {
+            "nimi": "sulkukertoimet",
+            "workflow": "closing.yml",
+            "kattaa": [
+              "pregame.yml"
+            ],
+            "ikkuna_min": [
+              -17,
+              -9
+            ],
+            "prioriteetti": 2
+          }
         ]
       },
       "cs2-malli": {
-        "kesto_min": {"daily.yml": 1, "cycle.yml": 1},
-        "jarjestys": ["cycle.yml"],
+        "kesto_min": {
+          "daily.yml": 1,
+          "cycle.yml": 1
+        },
+        "jarjestys": [
+          "cycle.yml"
+        ],
         "paivabudjetti_min": 16,
         "tarpeet": [
-          {"nimi": "vedot", "workflow": "cycle.yml", "kattaa": ["daily.yml"], "ikkuna_min": [-150, -45], "prioriteetti": 1},
-          {"nimi": "sulkukertoimet", "workflow": "cycle.yml", "kattaa": ["daily.yml"], "ikkuna_min": [-17, -9], "prioriteetti": 2}
+          {
+            "nimi": "vedot",
+            "workflow": "cycle.yml",
+            "kattaa": [
+              "daily.yml"
+            ],
+            "ikkuna_min": [
+              -150,
+              -45
+            ],
+            "prioriteetti": 1
+          },
+          {
+            "nimi": "sulkukertoimet",
+            "workflow": "cycle.yml",
+            "kattaa": [
+              "daily.yml"
+            ],
+            "ikkuna_min": [
+              -17,
+              -9
+            ],
+            "prioriteetti": 2
+          }
         ]
       }
     }

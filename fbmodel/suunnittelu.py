@@ -332,6 +332,9 @@ def _kiinteat_pisteet(rivit: list[dict], repo: str, alku: dt.datetime, loppu: dt
 SUUNNITTELIJA_REPO = "jalkapallo-malli"   # jokainen tämän repon ajo päivittää suunnitelman
 
 
+EI_SUUNNITTELUA = {"oddsapi_bets.yml"}
+
+
 def _paivitysajot(s: dict, pisteet: list[Ajo], nyt: dt.datetime, raja: dt.datetime) -> list[Ajo]:
     """Varmistaa, että suunnitelma päivittyy vähintään paivitys_vali_h tunnin välein (uudet ottelut, muuttuneet
     alkuajat): jos jalkapallomallilla ei ole ajoa tarpeeksi usein, lisätään kevyt suunnitteluajo."""
@@ -388,8 +391,10 @@ def rakenna(pohja: dict, vanha: dict | None, ottelut: dict[str, list[Ottelu] | N
             if h:
                 huomiot.setdefault(repo, []).extend(h)
         if repo == SUUNNITTELIJA_REPO:
-            uudet = [*uudet, *_paivitysajot(s, [*_kiinteat_pisteet(kiinteat, repo, nyt, loppu), *lukitut, *uudet],
-                                            nyt, raja)]
+            # Vain ajot, jotka päivittävät suunnitelman (esim. Pinnacle-skanneri ei päivitä)
+            pist = [p for p in [*_kiinteat_pisteet(kiinteat, repo, nyt, loppu), *lukitut, *uudet]
+                    if p.workflow not in EI_SUUNNITTELUA]
+            uudet = [*uudet, *_paivitysajot(s, pist, nyt, raja)]
         for a in sorted([*historia_ajot, *lukitut, *uudet], key=lambda a: a.aika):
             rivit.append(_rivi(a))
     out = {

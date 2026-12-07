@@ -1,12 +1,9 @@
-﻿name: oddsapi-bets
+name: oddsapi-bets
 
 # Pinnacle-ankkuri (OddsPapi v4): kulmat ja laukaukset. Lahettaa Unibetia vastaan syntyvat vedot
-# Telegramiin. Kaynnistyy ajastuksella, ops/oddsapi_bets.txt muutoksesta tai kasin.
+# Telegramiin. Kaynnistyy Malliajastimella (config/ajastus_pohja.json), ops/oddsapi_bets.txt muutoksesta tai kasin.
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 12 * * *"    # 14:00 Suomen aikaa
-    - cron: "30 16 * * *"   # 18:30 Suomen aikaa
   push:
     branches: [main]
     paths:
