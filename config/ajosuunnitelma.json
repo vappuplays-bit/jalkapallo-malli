@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-07T19:05:24Z",
+  "paivitetty": "2026-12-07T19:35:40Z",
   "huomiot": {},
   "kiinteat": [
     {
@@ -30,7 +30,7 @@
   ],
   "arvio_min_vrk": {
     "cs2-malli": 10,
-    "jalkapallo-malli": 23,
+    "jalkapallo-malli": 21,
     "nhl-malli": 10
   },
   "ajot": [
@@ -59,7 +59,6 @@
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-09T00:51Z", "klo": "02.51", "syyt": ["sulkukertoimet: STL–COL (alku 03.00)", "sulkukertoimet: CGY–NSH (alku 03.00)", "sulkukertoimet: MIN–EDM (alku 03.00)"]},
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-09T01:55Z", "klo": "03.55", "syyt": ["maalivahdit ja vedot: SJS–SEA (alku 05.00)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-09T02:51Z", "klo": "04.51", "syyt": ["sulkukertoimet: SJS–SEA (alku 05.00)"]},
-    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T17:18Z", "klo": "19.18", "syyt": ["kokoonpanot ja vedot: Estoril–Vitoria Guimarães (alku 20.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T17:48Z", "klo": "19.48", "syyt": ["kokoonpanot ja vedot: Virtus Entella–Empoli (alku 20.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T19:03Z", "klo": "21.03", "syyt": ["kokoonpanot ja vedot: AC Milan–Parma (alku 21.45)", "kokoonpanot ja vedot: Marseille–Nice (alku 21.45)", "kokoonpanot ja vedot: Atlético Madrid–Real Betis (alku 22.00)", "kokoonpanot ja vedot: Girona–Valladolid (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T19:48Z", "klo": "21.48", "syyt": ["kokoonpanot ja vedot: Famalicão–Académico Viseu (alku 22.30)"]},
@@ -87,7 +86,6 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-08T19:03Z", "klo": "21.03", "syyt": ["kokoonpanot ja vedot: Blackburn Rovers–Norwich City (alku 21.45)", "kokoonpanot ja vedot: Queens Park Rangers–Wolves (alku 21.45)", "kokoonpanot ja vedot: Wrexham–Charlton Athletic (alku 21.45)", "kokoonpanot ja vedot: Millwall–Sheffield United (alku 21.45)", "kokoonpanot ja vedot: West Bromwich–Cardiff City (alku 21.45)", "kokoonpanot ja vedot: Swansea City–Bolton (alku 21.45)", "kokoonpanot ja vedot: Birmingham–Watford (alku 22.00)", "kokoonpanot ja vedot: West Ham–Middlesbrough (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-08T19:36Z", "klo": "21.36", "syyt": ["sulkukertoimet: Blackburn Rovers–Norwich City (alku 21.45)", "sulkukertoimet: Queens Park Rangers–Wolves (alku 21.45)", "sulkukertoimet: Wrexham–Charlton Athletic (alku 21.45)", "sulkukertoimet: Millwall–Sheffield United (alku 21.45)", "sulkukertoimet: West Bromwich–Cardiff City (alku 21.45)", "sulkukertoimet: Swansea City–Bolton (alku 21.45)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-08T19:51Z", "klo": "21.51", "syyt": ["sulkukertoimet: Birmingham–Watford (alku 22.00)", "sulkukertoimet: West Ham–Middlesbrough (alku 22.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T17:15Z", "klo": "19.15", "syyt": ["vedot: Infinite Gaming–UNiTY Esports (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Infinite Gaming–UNiTY Esports (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T18:01Z", "klo": "20.01", "syyt": ["sulkukertoimet: Infinite Gaming–UNiTY Esports (alku 20.10)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T21:15Z", "klo": "23.15", "syyt": ["vedot: BARCA–Procyon (alku 00.00)", "vedot: AXORFY–Alka (alku 00.00)", "vedot: paiN Gaming–Turma do Pagode (alku 00.00)", "vedot: DENDELE CS–ShindeN (alku 00.00)"]},
