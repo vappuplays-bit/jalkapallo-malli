@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-07T14:36:03Z",
+  "paivitetty": "2026-12-07T15:10:17Z",
   "huomiot": {},
   "kiinteat": [
     {
@@ -29,8 +29,8 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 10,
-    "jalkapallo-malli": 23,
+    "cs2-malli": 9,
+    "jalkapallo-malli": 22,
     "nhl-malli": 13
   },
   "ajot": [
@@ -53,12 +53,13 @@
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-08T00:55Z", "klo": "02.55", "syyt": ["maalivahdit ja vedot: VAN–WSH (alku 04.00)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-08T01:51Z", "klo": "03.51", "syyt": ["sulkukertoimet: VAN–WSH (alku 04.00)"]},
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-08T20:00Z", "klo": "22.00", "syyt": ["aikaiset vedot: MTL–VGK (alku 02.00)", "aikaiset vedot: OTT–ANA (alku 02.00)", "aikaiset vedot: FLA–BOS (alku 02.00)", "aikaiset vedot: CAR–NYR (alku 02.00)", "aikaiset vedot: WPG–PHI (alku 02.00)", "aikaiset vedot: PIT–CHI (alku 02.30)", "aikaiset vedot: STL–COL (alku 03.00)", "aikaiset vedot: CGY–NSH (alku 03.00)", "aikaiset vedot: MIN–EDM (alku 03.00)"]},
-    {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-08T22:55Z", "klo": "00.55", "syyt": ["maalivahdit ja vedot: MTL–VGK (alku 02.00)", "maalivahdit ja vedot: OTT–ANA (alku 02.00)", "maalivahdit ja vedot: FLA–BOS (alku 02.00)", "maalivahdit ja vedot: CAR–NYR (alku 02.00)", "maalivahdit ja vedot: WPG–PHI (alku 02.00)", "maalivahdit ja vedot: PIT–CHI (alku 02.30)"]},
+    {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-08T22:55Z", "klo": "00.55", "syyt": ["maalivahdit ja vedot: MTL–VGK (alku 02.00)", "maalivahdit ja vedot: OTT–ANA (alku 02.00)", "maalivahdit ja vedot: FLA–BOS (alku 02.00)", "maalivahdit ja vedot: CAR–NYR (alku 02.00)", "maalivahdit ja vedot: WPG–PHI (alku 02.00)", "aikaiset vedot: SJS–SEA (alku 05.00)", "maalivahdit ja vedot: PIT–CHI (alku 02.30)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-08T23:51Z", "klo": "01.51", "syyt": ["sulkukertoimet: MTL–VGK (alku 02.00)", "sulkukertoimet: OTT–ANA (alku 02.00)", "sulkukertoimet: FLA–BOS (alku 02.00)", "sulkukertoimet: CAR–NYR (alku 02.00)", "sulkukertoimet: WPG–PHI (alku 02.00)"]},
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-08T23:55Z", "klo": "01.55", "syyt": ["maalivahdit ja vedot: STL–COL (alku 03.00)", "maalivahdit ja vedot: CGY–NSH (alku 03.00)", "maalivahdit ja vedot: MIN–EDM (alku 03.00)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-09T00:21Z", "klo": "02.21", "syyt": ["sulkukertoimet: PIT–CHI (alku 02.30)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-09T00:51Z", "klo": "02.51", "syyt": ["sulkukertoimet: STL–COL (alku 03.00)", "sulkukertoimet: CGY–NSH (alku 03.00)", "sulkukertoimet: MIN–EDM (alku 03.00)"]},
-    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T12:48Z", "klo": "14.48", "syyt": ["kokoonpanot ja vedot: Go Ahead Eagles–FC Twente (alku 15.30)", "kokoonpanot ja vedot: Ajax–FC Utrecht (alku 15.30)"]},
+    {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-09T01:55Z", "klo": "03.55", "syyt": ["maalivahdit ja vedot: SJS–SEA (alku 05.00)"]},
+    {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-09T02:51Z", "klo": "04.51", "syyt": ["sulkukertoimet: SJS–SEA (alku 05.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T13:18Z", "klo": "15.18", "syyt": ["kokoonpanot ja vedot: Newcastle United–Sunderland (alku 16.00)", "kokoonpanot ja vedot: Everton–Fulham (alku 16.00)", "kokoonpanot ja vedot: Lazio–Atalanta (alku 16.00)", "kokoonpanot ja vedot: Cremonese–Catanzaro (alku 16.00)", "kokoonpanot ja vedot: Avellino–Südtirol (alku 16.00)", "kokoonpanot ja vedot: Troyes–Lyon (alku 16.00)", "kokoonpanot ja vedot: Asteras Tripolis–Kifisias (alku 16.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T13:48Z", "klo": "15.48", "syyt": ["kokoonpanot ja vedot: FC Schalke 04–Borussia Dortmund (alku 16.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T14:33Z", "klo": "16.33", "syyt": ["kokoonpanot ja vedot: Athletic Bilbao–Real Madrid (alku 17.15)", "kokoonpanot ja vedot: CD Castellon–Almeria (alku 17.15)", "kokoonpanot ja vedot: Rio Ave–Casa Pia (alku 17.30)", "kokoonpanot ja vedot: CF Estrela–Gil Vicente (alku 17.30)", "kokoonpanot ja vedot: Panathinaikos–Aris Thessaloniki (alku 17.30)"]},
