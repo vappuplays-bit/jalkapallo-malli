@@ -1,11 +1,7 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-06T20:25:47Z",
-  "huomiot": {
-    "cs2-malli": [
-      "06.12.: arvio 17 min ylittää päiväbudjetin 16 min, mutta jäljellä ovat vain tärkeimmät tarpeet"
-    ]
-  },
+  "paivitetty": "2026-12-07T02:29:59Z",
+  "huomiot": {},
   "kiinteat": [
     {
       "repo": "cs2-malli",
@@ -33,19 +29,11 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 7,
+    "cs2-malli": 5,
     "jalkapallo-malli": 20,
-    "nhl-malli": 18
+    "nhl-malli": 15
   },
   "ajot": [
-    {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-05T18:51Z", "klo": "20.51", "syyt": ["sulkukertoimet: NSH–CBJ (alku 21.00)"]},
-    {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-05T18:55Z", "klo": "20.55", "syyt": ["maalivahdit ja vedot: PIT–NJD (alku 22.00)", "maalivahdit ja vedot: CGY–WSH (alku 22.30)", "aikaiset vedot: OTT–TBL (alku 02.00)", "aikaiset vedot: NYR–COL (alku 02.00)", "aikaiset vedot: CAR–TOR (alku 02.00)", "aikaiset vedot: VGK–WPG (alku 02.00)"]},
-    {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-05T19:51Z", "klo": "21.51", "syyt": ["sulkukertoimet: PIT–NJD (alku 22.00)"]},
-    {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-05T20:21Z", "klo": "22.21", "syyt": ["sulkukertoimet: CGY–WSH (alku 22.30)"]},
-    {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-05T21:00Z", "klo": "23.00", "syyt": ["aikaiset vedot: MIN–PHI (alku 03.00)"]},
-    {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-05T22:55Z", "klo": "00.55", "syyt": ["maalivahdit ja vedot: OTT–TBL (alku 02.00)", "maalivahdit ja vedot: NYR–COL (alku 02.00)", "maalivahdit ja vedot: CAR–TOR (alku 02.00)", "maalivahdit ja vedot: VGK–WPG (alku 02.00)", "aikaiset vedot: LAK–UTA (alku 05.00)", "aikaiset vedot: VAN–DAL (alku 05.00)"]},
-    {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-05T23:51Z", "klo": "01.51", "syyt": ["sulkukertoimet: OTT–TBL (alku 02.00)", "sulkukertoimet: NYR–COL (alku 02.00)", "sulkukertoimet: CAR–TOR (alku 02.00)", "sulkukertoimet: VGK–WPG (alku 02.00)"]},
-    {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-05T23:55Z", "klo": "01.55", "syyt": ["maalivahdit ja vedot: MIN–PHI (alku 03.00)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-06T00:51Z", "klo": "02.51", "syyt": ["sulkukertoimet: MIN–PHI (alku 03.00)"]},
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-06T01:55Z", "klo": "03.55", "syyt": ["maalivahdit ja vedot: LAK–UTA (alku 05.00)", "maalivahdit ja vedot: VAN–DAL (alku 05.00)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-06T02:51Z", "klo": "04.51", "syyt": ["sulkukertoimet: LAK–UTA (alku 05.00)", "sulkukertoimet: VAN–DAL (alku 05.00)"]},
@@ -67,10 +55,6 @@
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-07T23:51Z", "klo": "01.51", "syyt": ["sulkukertoimet: TBL–CBJ (alku 02.00)", "sulkukertoimet: NYR–NJD (alku 02.00)"]},
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-08T00:55Z", "klo": "02.55", "syyt": ["maalivahdit ja vedot: VAN–WSH (alku 04.00)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-08T01:51Z", "klo": "03.51", "syyt": ["sulkukertoimet: VAN–WSH (alku 04.00)"]},
-    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-05T18:48Z", "klo": "20.48", "syyt": ["kokoonpanot ja vedot: Hannover 96–Hertha BSC (alku 21.30)", "kokoonpanot ja vedot: Napoli–Lecce (alku 21.45)", "kokoonpanot ja vedot: Paris FC–Le Mans (alku 21.45)", "kokoonpanot ja vedot: AS Monaco–Angers (alku 21.45)", "kokoonpanot ja vedot: Lens–Le Havre (alku 21.45)", "kokoonpanot ja vedot: Strasbourg–Lorient (alku 21.45)", "kokoonpanot ja vedot: Saint-Étienne–Nancy (alku 21.45)"]},
-    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-05T19:18Z", "klo": "21.18", "syyt": ["kokoonpanot ja vedot: Brentford–Manchester City (alku 22.00)", "kokoonpanot ja vedot: FC Barcelona–Celta Vigo (alku 22.00)", "kokoonpanot ja vedot: CD Tenerife–CD Eldense (alku 22.00)", "kokoonpanot ja vedot: Fortuna Sittard–PEC Zwolle (alku 22.00)"]},
-    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-05T19:48Z", "klo": "21.48", "syyt": ["kokoonpanot ja vedot: S.C. Braga–Arouca (alku 22.30)"]},
-    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-05T20:21Z", "klo": "22.21", "syyt": ["sulkukertoimet: S.C. Braga–Arouca (alku 22.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "aika": "2026-12-06T02:25Z", "klo": "04.25", "syyt": ["ajosuunnitelman päivitys (jalkapallomallilla ei muuta ajoa 6 tuntiin)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T09:48Z", "klo": "11.48", "syyt": ["kokoonpanot ja vedot: Erzurumspor–Kocaelispor (alku 12.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-06T10:33Z", "klo": "12.33", "syyt": ["kokoonpanot ja vedot: SC Heerenveen–Cambuur Leeuwarden (alku 13.15)", "kokoonpanot ja vedot: Genoa–Torino (alku 13.30)"]},
@@ -101,10 +85,13 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-07T19:33Z", "klo": "21.33", "syyt": ["kokoonpanot ja vedot: Alverca–Moreirense (alku 22.15)", "sulkukertoimet: Fiorentina–Cagliari (alku 21.45)", "sulkukertoimet: Rodez–Reims (alku 21.45)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-07T19:51Z", "klo": "21.51", "syyt": ["sulkukertoimet: Hibernian–Rangers FC (alku 22.00)", "sulkukertoimet: Sevilla–Málaga (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-07T20:06Z", "klo": "22.06", "syyt": ["sulkukertoimet: Alverca–Moreirense (alku 22.15)"]},
+    {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "aika": "2026-12-08T02:06Z", "klo": "04.06", "syyt": ["ajosuunnitelman päivitys (jalkapallomallilla ei muuta ajoa 6 tuntiin)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-08T10:48Z", "klo": "12.48", "syyt": ["kokoonpanot ja vedot: Benevento–Padova (alku 13.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-08T11:21Z", "klo": "13.21", "syyt": ["sulkukertoimet: Benevento–Padova (alku 13.30)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T21:15Z", "klo": "23.15", "syyt": ["vedot: Galorys–Alka (alku 00.00)", "vedot: BESTIA–AXORFY (alku 00.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-05T21:51Z", "klo": "23.51", "syyt": ["sulkukertoimet: Galorys–Alka (alku 00.00)", "sulkukertoimet: BESTIA–AXORFY (alku 00.00)"]},
+    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-08T13:18Z", "klo": "15.18", "syyt": ["kokoonpanot ja vedot: Carrarese–Pisa (alku 16.00)", "kokoonpanot ja vedot: Vicenza–Mantova (alku 16.00)"]},
+    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-08T13:51Z", "klo": "15.51", "syyt": ["sulkukertoimet: Carrarese–Pisa (alku 16.00)", "sulkukertoimet: Vicenza–Mantova (alku 16.00)"]},
+    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-08T15:33Z", "klo": "17.33", "syyt": ["kokoonpanot ja vedot: Ascoli–Juve Stabia (alku 18.15)"]},
+    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-08T16:06Z", "klo": "18.06", "syyt": ["sulkukertoimet: Ascoli–Juve Stabia (alku 18.15)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T01:15Z", "klo": "03.15", "syyt": ["vedot: Detonate–EMPIRE (alku 04.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T01:51Z", "klo": "03.51", "syyt": ["sulkukertoimet: Detonate–EMPIRE (alku 04.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-06T05:51Z", "klo": "07.51", "syyt": ["sulkukertoimet: Ninjas in Pyjamas–Legacy (alku 08.00)"]},
@@ -124,6 +111,8 @@
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T01:15Z", "klo": "03.15", "syyt": ["vedot: Team Voca–Overtake Sector (alku 04.00)", "vedot: Marsborne–Detonate (alku 04.00)", "vedot: LAG Gaming–Without a Roof (alku 04.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T01:51Z", "klo": "03.51", "syyt": ["sulkukertoimet: Team Voca–Overtake Sector (alku 04.00)", "sulkukertoimet: Marsborne–Detonate (alku 04.00)", "sulkukertoimet: LAG Gaming–Without a Roof (alku 04.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T08:15Z", "klo": "10.15", "syyt": ["vedot: Walczaki–Noir Verse (alku 11.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T08:51Z", "klo": "10.51", "syyt": ["sulkukertoimet: Walczaki–Noir Verse (alku 11.00)"]}
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T08:51Z", "klo": "10.51", "syyt": ["sulkukertoimet: Walczaki–Noir Verse (alku 11.00)", "vedot: MarkandLarry–Zylic (alku 12.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T09:51Z", "klo": "11.51", "syyt": ["sulkukertoimet: MarkandLarry–Zylic (alku 12.00)", "vedot: xmeta–Nuclear TigeRES (alku 13.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T10:51Z", "klo": "12.51", "syyt": ["sulkukertoimet: xmeta–Nuclear TigeRES (alku 13.00)"]}
   ]
 }
