@@ -93,6 +93,17 @@ def _kickoff(value) -> pd.Timestamp | None:
     return t.tz_localize("UTC") if t.tzinfo is None else t.tz_convert("UTC")
 
 
+EI_ALKAMATON = ("live", "finish", "ended", "cancel", "postpon", "interrupt", "abandon", "suspend", "1st", "2nd",
+                "half", "break")
+
+
+def _ennen_alkua(f: dict) -> bool:
+    """Alkamaton ottelu. OddsPapin tilanimi on vaihdellut ("pre-game", "Not started", "Scheduled"...), joten
+    hylätään vain selvästi alkaneet tai päättyneet."""
+    st = str(f.get("statusName") or "").lower()
+    return not any(x in st for x in EI_ALKAMATON)
+
+
 def _fixture_for(ev, fixtures: list[dict]) -> dict | None:
     """Valitse ottelu, jonka molemmat nimet täsmäävät ja joka alkaa samaan aikaan."""
     t0 = _kickoff(getattr(ev, "start", None))
@@ -100,7 +111,7 @@ def _fixture_for(ev, fixtures: list[dict]) -> dict | None:
     for f in fixtures:
         if not f.get("hasOdds"):
             continue
-        if str(f.get("statusName") or "").lower() != "pre-game":
+        if not _ennen_alkua(f):
             continue
         a, b = f.get("participant1Name"), f.get("participant2Name")
         if not a or not b:
@@ -276,10 +287,11 @@ def main() -> int:
                 f"OddsPapi vastasi virheellä: {exc}. Tarkista avain ja aja uudelleen. Ei vetoja tänään.")
         return 1
     n_odds = sum(1 for f in fixtures if f.get("hasOdds"))
-    n_pre = sum(1 for f in fixtures if f.get("hasOdds") and str(f.get("statusName") or "").lower() == "pre-game")
+    n_pre = sum(1 for f in fixtures if f.get("hasOdds") and _ennen_alkua(f))
+    tilat = sorted({str(f.get("statusName")) for f in fixtures})
     turn = sorted({str(f.get("tournamentName") or f.get("tournamentId")) for f in fixtures})
     print(f"OddsPapi fixtures: {len(fixtures)}, kertoimia {n_odds}, pre-game {n_pre}; sarjoja {len(turn)}: "
-          f"{', '.join(turn[:25])}", flush=True)
+          f"{', '.join(turn[:25])}; tilat {tilat}", flush=True)
     sharp = _sharp_map(o, fixtures, markets)
     rows = []
     near = []
