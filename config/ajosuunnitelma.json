@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-08T19:05:40Z",
+  "paivitetty": "2026-12-08T19:40:42Z",
   "huomiot": {},
   "kiinteat": [
     {
@@ -66,7 +66,6 @@
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-10T00:21Z", "klo": "02.21", "syyt": ["sulkukertoimet: DAL–TOR (alku 02.30)"]},
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-10T01:25Z", "klo": "03.25", "syyt": ["maalivahdit ja vedot: LAK–SJS (alku 04.30)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-10T02:21Z", "klo": "04.21", "syyt": ["sulkukertoimet: LAK–SJS (alku 04.30)"]},
-    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-07T17:21Z", "klo": "19.21", "syyt": ["sulkukertoimet: Venezia–Sassuolo (alku 19.30)", "sulkukertoimet: Córdoba CF–UD Las Palmas (alku 19.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-07T19:03Z", "klo": "21.03", "syyt": ["kokoonpanot ja vedot: Fiorentina–Cagliari (alku 21.45)", "kokoonpanot ja vedot: Rodez–Reims (alku 21.45)", "kokoonpanot ja vedot: Hibernian–Rangers FC (alku 22.00)", "kokoonpanot ja vedot: Sevilla–Málaga (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-07T19:33Z", "klo": "21.33", "syyt": ["kokoonpanot ja vedot: Alverca–Moreirense (alku 22.15)", "sulkukertoimet: Fiorentina–Cagliari (alku 21.45)", "sulkukertoimet: Rodez–Reims (alku 21.45)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-07T19:51Z", "klo": "21.51", "syyt": ["sulkukertoimet: Hibernian–Rangers FC (alku 22.00)", "sulkukertoimet: Sevilla–Málaga (alku 22.00)"]},
@@ -92,7 +91,6 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-09T19:03Z", "klo": "21.03", "syyt": ["kokoonpanot ja vedot: Preston North End–Portsmouth (alku 21.45)", "kokoonpanot ja vedot: Lincoln City–Stoke City (alku 21.45)", "kokoonpanot ja vedot: Derby County–Bristol City (alku 21.45)", "kokoonpanot ja vedot: Southampton–Burnley (alku 22.00)", "kokoonpanot ja vedot: CD Castellon–Eibar (alku 22.00)", "kokoonpanot ja vedot: FC Andorra–Mallorca (alku 22.00)", "kokoonpanot ja vedot: Granada–CD Tenerife (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-09T19:36Z", "klo": "21.36", "syyt": ["sulkukertoimet: Preston North End–Portsmouth (alku 21.45)", "sulkukertoimet: Lincoln City–Stoke City (alku 21.45)", "sulkukertoimet: Derby County–Bristol City (alku 21.45)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-09T19:51Z", "klo": "21.51", "syyt": ["sulkukertoimet: Southampton–Burnley (alku 22.00)", "sulkukertoimet: CD Castellon–Eibar (alku 22.00)", "sulkukertoimet: FC Andorra–Mallorca (alku 22.00)", "sulkukertoimet: Granada–CD Tenerife (alku 22.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T17:15Z", "klo": "19.15", "syyt": ["vedot: FORZE Reload–BASEMENT BOYS (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: FORZE Reload–BASEMENT BOYS (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T18:01Z", "klo": "20.01", "syyt": ["sulkukertoimet: FORZE Reload–BASEMENT BOYS (alku 20.10)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-07T21:15Z", "klo": "23.15", "syyt": ["vedot: Turma do Pagode–BARCA (alku 00.00)", "vedot: DENDELE CS–Alka (alku 00.00)"]},
