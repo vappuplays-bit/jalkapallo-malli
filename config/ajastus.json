@@ -2,7 +2,7 @@
   "_ohje": "GENEROITU – älä muokkaa käsin. Muokkaa config/ajastus_pohja.json; ajojen syyt: config/ajosuunnitelma.json. Malliajastin (ops/malliajastin.gs) lukee tämän. Ajat UTC.",
   "omistaja": "vappuplays-bit",
   "aikavyohyke": "UTC",
-  "paivitetty": "2026-12-08T19:40:42Z",
+  "paivitetty": "2026-12-08T19:56:07Z",
   "ajot": [
     {"repo": "cs2-malli", "workflow": "daily.yml", "cron": ["12 5 * * *"]},
     {"repo": "jalkapallo-malli", "workflow": "daily.yml", "cron": ["36 7 * * *"]},
@@ -11,7 +11,7 @@
     {"repo": "cs2-malli", "workflow": "cycle.yml", "cron": ["15 21 8 12 *", "51 21 8 12 *", "15 1 9 12 *", "51 1 9 12 *"], "suunniteltu": true},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "cron": ["36 19 8 12 *", "51 19 8 12 *", "51 17 9 12 *", "51 18 9 12 *", "36 19 9 12 *", "51 19 9 12 *"], "suunniteltu": true},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "cron": ["18 17 9 12 *", "11 18 9 12 *", "3 19 9 12 *"], "suunniteltu": true},
-    {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "cron": ["51 1 9 12 *", "36 13 9 12 *"], "suunniteltu": true},
+    {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "cron": ["56 1 9 12 *", "36 13 9 12 *"], "suunniteltu": true},
     {"repo": "nhl-malli", "workflow": "closing.yml", "cron": ["51 23 8 12 *", "21 0 9 12 *", "51 0 9 12 *", "51 2 9 12 *", "51 23 9 12 *", "21 0 10 12 *", "21 2 10 12 *"], "suunniteltu": true},
     {"repo": "nhl-malli", "workflow": "pregame.yml", "cron": ["0 20 8 12 *", "55 22 8 12 *", "55 23 8 12 *", "55 1 9 12 *", "0 20 9 12 *", "30 22 9 12 *", "25 23 9 12 *", "25 1 10 12 *"], "suunniteltu": true}
   ]
