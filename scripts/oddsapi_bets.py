@@ -1,4 +1,4 @@
-﻿"""Pinnacle-ankkuri jalkapallon kulma- ja laukausmarkkinoille (OddsPapi v4).
+"""Pinnacle-ankkuri jalkapallon kulma- ja laukausmarkkinoille (OddsPapi v4).
 
 Hakee OddsPapin ilmaisella avaimella Pinnaclen kertoimet, devigaa ne ja vertaa Kambin/Unibetin
 hintoihin. Veto syntyy vain, jos Pinnaclen reilu todennäköisyys antaa Unibetin kertoimella vähintään
@@ -275,6 +275,11 @@ def main() -> int:
         _status("⚽ <b>Pinnacle-ankkuri ei ole käytössä</b>\n\n"
                 f"OddsPapi vastasi virheellä: {exc}. Tarkista avain ja aja uudelleen. Ei vetoja tänään.")
         return 1
+    n_odds = sum(1 for f in fixtures if f.get("hasOdds"))
+    n_pre = sum(1 for f in fixtures if f.get("hasOdds") and str(f.get("statusName") or "").lower() == "pre-game")
+    turn = sorted({str(f.get("tournamentName") or f.get("tournamentId")) for f in fixtures})
+    print(f"OddsPapi fixtures: {len(fixtures)}, kertoimia {n_odds}, pre-game {n_pre}; sarjoja {len(turn)}: "
+          f"{', '.join(turn[:25])}", flush=True)
     sharp = _sharp_map(o, fixtures, markets)
     rows = []
     near = []
