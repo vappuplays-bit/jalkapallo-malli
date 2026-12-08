@@ -2,7 +2,7 @@
 
 Hakee OddsPapin ilmaisella avaimella Pinnaclen kertoimet, devigaa ne ja vertaa Kambin/Unibetin
 hintoihin. Veto syntyy vain, jos Pinnaclen reilu todennäköisyys antaa Unibetin kertoimella vähintään
-2 % EV:n, osuma on yli 50 % ja kerroin enintään 2,00.
+2 % EV:n, osuma on yli 50 % ja kerroin 1,50–2,50.
 
 Ottelut yhdistetään sekä nimillä että alkamisajalla, jotta esim. eri sarjojen samannimiset
 joukkueet tai simulaatiosarjat (SRL) eivät sekoitu keskenään. Kertoimet haetaan kerralla koko
@@ -27,7 +27,7 @@ from fbmodel.telegram import Telegram  # noqa: E402
 API = "https://api.oddspapi.io/v4"
 MIN_EV = 0.02
 MIN_P = 0.50
-MAX_ODDS = 2.00
+MAX_ODDS = 2.50          # käyttäjän raja 1,50–2,50 (8.12.)
 MIN_ODDS = 1.50          # käyttäjän rajaus 6.12.
 MAX_MATCHES = 20          # korkeintaan näin monta ottelua per skannaus
 BOOK = "pinnacle"
