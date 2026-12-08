@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-08T16:51:54Z",
+  "paivitetty": "2026-12-08T17:50:42Z",
   "huomiot": {},
   "kiinteat": [
     {
@@ -39,7 +39,7 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 7,
+    "cs2-malli": 6,
     "jalkapallo-malli": 14,
     "nhl-malli": 14
   },
@@ -67,7 +67,6 @@
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-10T00:21Z", "klo": "02.21", "syyt": ["sulkukertoimet: DAL–TOR (alku 02.30)"]},
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-10T01:25Z", "klo": "03.25", "syyt": ["maalivahdit ja vedot: LAK–SJS (alku 04.30)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-10T02:21Z", "klo": "04.21", "syyt": ["sulkukertoimet: LAK–SJS (alku 04.30)"]},
-    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-07T15:06Z", "klo": "17.06", "syyt": ["sulkukertoimet: Burgos–Cadiz (alku 17.15)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-07T16:18Z", "klo": "18.18", "syyt": ["kokoonpanot ja vedot: Kasımpaşa–Göztepe (alku 19.00)", "kokoonpanot ja vedot: Panetolikos Agrinio–Atromitos Athens (alku 19.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-07T16:48Z", "klo": "18.48", "syyt": ["kokoonpanot ja vedot: Venezia–Sassuolo (alku 19.30)", "kokoonpanot ja vedot: Córdoba CF–UD Las Palmas (alku 19.30)", "sulkukertoimet: Kasımpaşa–Göztepe (alku 19.00)", "sulkukertoimet: Panetolikos Agrinio–Atromitos Athens (alku 19.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-07T17:21Z", "klo": "19.21", "syyt": ["sulkukertoimet: Venezia–Sassuolo (alku 19.30)", "sulkukertoimet: Córdoba CF–UD Las Palmas (alku 19.30)"]},
@@ -113,8 +112,8 @@
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-08T14:51Z", "klo": "16.51", "syyt": ["sulkukertoimet: Hype Tech–Spectre (alku 17.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-08T17:15Z", "klo": "19.15", "syyt": ["vedot: Butterfly–Donstu Esports (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-08T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Butterfly–Donstu Esports (alku 20.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-08T21:15Z", "klo": "23.15", "syyt": ["vedot: ShindeN–paiN Gaming (alku 00.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-08T21:51Z", "klo": "23.51", "syyt": ["sulkukertoimet: ShindeN–paiN Gaming (alku 00.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-08T21:15Z", "klo": "23.15", "syyt": ["vedot: ShindeN–paiN Gaming (alku 00.00)", "vedot: DENDELE CS–BARCA (alku 00.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-08T21:51Z", "klo": "23.51", "syyt": ["sulkukertoimet: ShindeN–paiN Gaming (alku 00.00)", "sulkukertoimet: DENDELE CS–BARCA (alku 00.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-09T01:15Z", "klo": "03.15", "syyt": ["vedot: Team Voca–LAG Gaming (alku 04.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-09T01:51Z", "klo": "03.51", "syyt": ["sulkukertoimet: Team Voca–LAG Gaming (alku 04.00)"]}
   ]
