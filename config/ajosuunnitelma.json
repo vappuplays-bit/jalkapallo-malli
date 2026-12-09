@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-09T17:55:41Z",
+  "paivitetty": "2026-12-09T18:15:36Z",
   "huomiot": {},
   "kiinteat": [
     {
@@ -40,7 +40,7 @@
   ],
   "arvio_min_vrk": {
     "cs2-malli": 9,
-    "jalkapallo-malli": 14,
+    "jalkapallo-malli": 12,
     "nhl-malli": 13
   },
   "ajot": [
@@ -65,7 +65,6 @@
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-11T00:55Z", "klo": "02.55", "syyt": ["maalivahdit ja vedot: UTA–STL (alku 04.00)", "maalivahdit ja vedot: VAN–NSH (alku 04.00)", "maalivahdit ja vedot: SEA–WSH (alku 04.30)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-11T01:51Z", "klo": "03.51", "syyt": ["sulkukertoimet: UTA–STL (alku 04.00)", "sulkukertoimet: VAN–NSH (alku 04.00)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-11T02:21Z", "klo": "04.21", "syyt": ["sulkukertoimet: SEA–WSH (alku 04.30)"]},
-    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-08T16:06Z", "klo": "18.06", "syyt": ["sulkukertoimet: Ascoli–Juve Stabia (alku 18.15)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-08T17:48Z", "klo": "19.48", "syyt": ["kokoonpanot ja vedot: Sampdoria–Modena (alku 20.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-08T18:21Z", "klo": "20.21", "syyt": ["sulkukertoimet: Sampdoria–Modena (alku 20.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-08T19:03Z", "klo": "21.03", "syyt": ["kokoonpanot ja vedot: Blackburn Rovers–Norwich City (alku 21.45)", "kokoonpanot ja vedot: Queens Park Rangers–Wolves (alku 21.45)", "kokoonpanot ja vedot: Wrexham–Charlton Athletic (alku 21.45)", "kokoonpanot ja vedot: Millwall–Sheffield United (alku 21.45)", "kokoonpanot ja vedot: West Bromwich–Cardiff City (alku 21.45)", "kokoonpanot ja vedot: Swansea City–Bolton (alku 21.45)", "kokoonpanot ja vedot: Birmingham–Watford (alku 22.00)", "kokoonpanot ja vedot: West Ham–Middlesbrough (alku 22.00)"]},
