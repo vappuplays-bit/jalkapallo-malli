@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-11T18:15:08Z",
+  "paivitetty": "2026-12-11T18:50:27Z",
   "huomiot": {
     "jalkapallo-malli": [
       "12.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet",
@@ -45,7 +45,7 @@
   ],
   "arvio_min_vrk": {
     "cs2-malli": 6,
-    "jalkapallo-malli": 42,
+    "jalkapallo-malli": 44,
     "nhl-malli": 15
   },
   "ajot": [
@@ -106,6 +106,8 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-12T18:48Z", "klo": "20.48", "syyt": ["kokoonpanot ja vedot: Dynamo Dresden–Energie Cottbus (alku 21.30)", "kokoonpanot ja vedot: Como–Bologna (alku 21.45)", "kokoonpanot ja vedot: Angers–Strasbourg (alku 21.45)", "kokoonpanot ja vedot: Le Havre–Le Mans (alku 21.45)", "kokoonpanot ja vedot: Brest–Troyes (alku 21.45)", "kokoonpanot ja vedot: Nice–Lens (alku 21.45)", "kokoonpanot ja vedot: SK Beveren–Cercle Brugge (alku 21.45)", "kokoonpanot ja vedot: Zulte Waregem–Standard de Liège (alku 21.45)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-12T19:18Z", "klo": "21.18", "syyt": ["kokoonpanot ja vedot: Real Betis–Racing Santander (alku 22.00)", "kokoonpanot ja vedot: UD Las Palmas–Celta Vigo B (alku 22.00)", "kokoonpanot ja vedot: PEC Zwolle–Excelsior Rotterdam (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-12T19:48Z", "klo": "21.48", "syyt": ["kokoonpanot ja vedot: Gil Vicente–Sporting Lisbon (alku 22.30)"]},
+    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T09:48Z", "klo": "11.48", "syyt": ["kokoonpanot ja vedot: Kocaelispor–Gençlerbirliği SK (alku 12.30)"]},
+    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-13T10:21Z", "klo": "12.21", "syyt": ["sulkukertoimet: Kocaelispor–Gençlerbirliği SK (alku 12.30)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-10T17:15Z", "klo": "19.15", "syyt": ["vedot: Betclic–ex-ASTRAL (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-10T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Betclic–ex-ASTRAL (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-10T21:15Z", "klo": "23.15", "syyt": ["vedot: ShindeN–DENDELE CS (alku 00.00)"]},
