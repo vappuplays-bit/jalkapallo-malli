@@ -2,17 +2,17 @@
   "_ohje": "GENEROITU – älä muokkaa käsin. Muokkaa config/ajastus_pohja.json; ajojen syyt: config/ajosuunnitelma.json. Malliajastin (ops/malliajastin.gs) lukee tämän. Ajat UTC.",
   "omistaja": "vappuplays-bit",
   "aikavyohyke": "UTC",
-  "paivitetty": "2026-12-11T07:42:31Z",
+  "paivitetty": "2026-12-11T13:44:56Z",
   "ajot": [
     {"repo": "cs2-malli", "workflow": "daily.yml", "cron": ["12 5 * * *"]},
     {"repo": "jalkapallo-malli", "workflow": "daily.yml", "cron": ["36 7 * * *"]},
     {"repo": "nhl-malli", "workflow": "daily.yml", "cron": ["22 9 * * *"]},
     {"repo": "jalkapallo-malli", "workflow": "oddsapi_bets.yml", "cron": ["45 13 * * 0,6", "15 16 * * 0,6", "15 18 * * 1-5"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "cron": ["15 8 11 12 *", "51 8 11 12 *", "51 9 11 12 *", "21 11 11 12 *", "51 11 11 12 *", "15 14 11 12 *", "51 14 11 12 *", "15 17 11 12 *", "51 17 11 12 *", "15 8 12 12 *", "51 8 12 12 *", "45 10 12 12 *", "21 11 12 12 *"], "suunniteltu": true},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "cron": ["15 14 11 12 *", "51 14 11 12 *", "15 17 11 12 *", "51 17 11 12 *", "15 8 12 12 *", "51 8 12 12 *", "45 10 12 12 *", "21 11 12 12 *"], "suunniteltu": true},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "cron": ["21 17 11 12 *", "36 19 11 12 *", "51 19 11 12 *", "6 20 11 12 *"], "suunniteltu": true},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "cron": ["18 16 11 12 *", "48 16 11 12 *", "11 18 11 12 *", "48 18 11 12 *", "18 19 11 12 *", "48 9 12 12 *", "18 11 12 12 *", "48 11 12 12 *", "18 12 12 12 *", "18 13 12 12 *", "41 13 12 12 *", "18 14 12 12 *", "48 14 12 12 *", "18 15 12 12 *", "48 15 12 12 *", "11 16 12 12 *", "33 16 12 12 *", "3 17 12 12 *", "48 17 12 12 *", "18 18 12 12 *", "48 18 12 12 *", "18 19 12 12 *", "48 19 12 12 *"], "suunniteltu": true},
     {"repo": "jalkapallo-malli", "workflow": "suunnittelu.yml", "cron": ["42 13 11 12 *", "6 2 12 12 *"], "suunniteltu": true},
-    {"repo": "nhl-malli", "workflow": "closing.yml", "cron": ["51 23 11 12 *", "51 2 12 12 *", "51 17 12 12 *"], "suunniteltu": true},
-    {"repo": "nhl-malli", "workflow": "pregame.yml", "cron": ["0 20 11 12 *", "55 22 11 12 *", "55 1 12 12 *", "0 14 12 12 *", "55 16 12 12 *"], "suunniteltu": true}
+    {"repo": "nhl-malli", "workflow": "closing.yml", "cron": ["51 23 11 12 *", "51 2 12 12 *", "51 17 12 12 *", "21 20 12 12 *", "51 23 12 12 *", "51 0 13 12 *"], "suunniteltu": true},
+    {"repo": "nhl-malli", "workflow": "pregame.yml", "cron": ["0 20 11 12 *", "55 22 11 12 *", "55 1 12 12 *", "0 14 12 12 *", "30 16 12 12 *", "25 19 12 12 *", "55 22 12 12 *", "55 23 12 12 *"], "suunniteltu": true}
   ]
 }
