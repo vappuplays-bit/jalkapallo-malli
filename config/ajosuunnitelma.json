@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-11T19:40:12Z",
+  "paivitetty": "2026-12-11T19:55:00Z",
   "huomiot": {
     "jalkapallo-malli": [
       "12.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet",
@@ -45,7 +45,7 @@
   ],
   "arvio_min_vrk": {
     "cs2-malli": 6,
-    "jalkapallo-malli": 43,
+    "jalkapallo-malli": 44,
     "nhl-malli": 17
   },
   "ajot": [
@@ -111,7 +111,6 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T10:33Z", "klo": "12.33", "syyt": ["kokoonpanot ja vedot: PSV Eindhoven–SC Telstar (alku 13.15)", "kokoonpanot ja vedot: Lazio–Roma (alku 13.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-13T11:06Z", "klo": "13.06", "syyt": ["sulkukertoimet: PSV Eindhoven–SC Telstar (alku 13.15)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-13T11:21Z", "klo": "13.21", "syyt": ["sulkukertoimet: Lazio–Roma (alku 13.30)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-10T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Betclic–ex-ASTRAL (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-10T21:15Z", "klo": "23.15", "syyt": ["vedot: ShindeN–DENDELE CS (alku 00.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-10T21:51Z", "klo": "23.51", "syyt": ["sulkukertoimet: ShindeN–DENDELE CS (alku 00.00)", "vedot: Marsborne–Detonate (alku 01.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-10T22:51Z", "klo": "00.51", "syyt": ["sulkukertoimet: Marsborne–Detonate (alku 01.00)"]},
