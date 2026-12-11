@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-11T19:20:12Z",
+  "paivitetty": "2026-12-11T19:40:12Z",
   "huomiot": {
     "jalkapallo-malli": [
       "12.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet",
@@ -45,8 +45,8 @@
   ],
   "arvio_min_vrk": {
     "cs2-malli": 6,
-    "jalkapallo-malli": 44,
-    "nhl-malli": 15
+    "jalkapallo-malli": 43,
+    "nhl-malli": 17
   },
   "ajot": [
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-10T20:00Z", "klo": "22.00", "syyt": ["aikaiset vedot: BUF–EDM (alku 02.00)", "aikaiset vedot: MTL–ANA (alku 02.00)", "aikaiset vedot: OTT–VGK (alku 02.00)", "aikaiset vedot: TBL–BOS (alku 02.00)", "aikaiset vedot: FLA–PIT (alku 02.00)", "aikaiset vedot: NYI–CGY (alku 02.00)", "aikaiset vedot: CBJ–MIN (alku 02.00)", "aikaiset vedot: WPG–CHI (alku 02.00)", "aikaiset vedot: UTA–STL (alku 04.00)", "aikaiset vedot: VAN–NSH (alku 04.00)"]},
@@ -108,8 +108,9 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-12T19:48Z", "klo": "21.48", "syyt": ["kokoonpanot ja vedot: Gil Vicente–Sporting Lisbon (alku 22.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T09:48Z", "klo": "11.48", "syyt": ["kokoonpanot ja vedot: Kocaelispor–Gençlerbirliği SK (alku 12.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-13T10:21Z", "klo": "12.21", "syyt": ["sulkukertoimet: Kocaelispor–Gençlerbirliği SK (alku 12.30)"]},
-    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T10:33Z", "klo": "12.33", "syyt": ["kokoonpanot ja vedot: PSV Eindhoven–SC Telstar (alku 13.15)"]},
+    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T10:33Z", "klo": "12.33", "syyt": ["kokoonpanot ja vedot: PSV Eindhoven–SC Telstar (alku 13.15)", "kokoonpanot ja vedot: Lazio–Roma (alku 13.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-13T11:06Z", "klo": "13.06", "syyt": ["sulkukertoimet: PSV Eindhoven–SC Telstar (alku 13.15)"]},
+    {"repo": "jalkapallo-malli", "workflow": "closing.yml", "aika": "2026-12-13T11:21Z", "klo": "13.21", "syyt": ["sulkukertoimet: Lazio–Roma (alku 13.30)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-10T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Betclic–ex-ASTRAL (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-10T21:15Z", "klo": "23.15", "syyt": ["vedot: ShindeN–DENDELE CS (alku 00.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-10T21:51Z", "klo": "23.51", "syyt": ["sulkukertoimet: ShindeN–DENDELE CS (alku 00.00)", "vedot: Marsborne–Detonate (alku 01.00)"]},
