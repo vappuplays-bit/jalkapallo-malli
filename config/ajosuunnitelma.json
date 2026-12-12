@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-12T11:20:25Z",
+  "paivitetty": "2026-12-12T11:50:40Z",
   "huomiot": {
     "nhl-malli": [
       "13.12.: päiväbudjetti 24 min – pois jätetty: aikaiset vedot"
@@ -49,7 +49,7 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 3,
+    "cs2-malli": 6,
     "jalkapallo-malli": 43,
     "nhl-malli": 22
   },
@@ -136,6 +136,10 @@
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T08:51Z", "klo": "10.51", "syyt": ["sulkukertoimet: Nuclear TigeRES–Acend (alku 11.00)", "sulkukertoimet: G2 Esports–Natus Vincere (alku 11.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T10:45Z", "klo": "12.45", "syyt": ["vedot: G2 Ares–Prestige Esport (alku 13.30)", "vedot: Team Envy–UNiTY Esports (alku 14.00)", "vedot: FURIA Esports–1w Team (alku 14.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T11:21Z", "klo": "13.21", "syyt": ["sulkukertoimet: G2 Ares–Prestige Esport (alku 13.30)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T11:51Z", "klo": "13.51", "syyt": ["sulkukertoimet: Team Envy–UNiTY Esports (alku 14.00)", "sulkukertoimet: FURIA Esports–1w Team (alku 14.00)"]}
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T11:51Z", "klo": "13.51", "syyt": ["sulkukertoimet: Team Envy–UNiTY Esports (alku 14.00)", "sulkukertoimet: FURIA Esports–1w Team (alku 14.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T14:15Z", "klo": "16.15", "syyt": ["vedot: Betclic–ex-RUSTEC (alku 17.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T14:51Z", "klo": "16.51", "syyt": ["sulkukertoimet: Betclic–ex-RUSTEC (alku 17.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T17:15Z", "klo": "19.15", "syyt": ["vedot: Metizport–Infinite Gaming (alku 20.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Metizport–Infinite Gaming (alku 20.00)"]}
   ]
 }
