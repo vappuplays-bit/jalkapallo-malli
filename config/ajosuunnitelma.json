@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-12T14:20:54Z",
+  "paivitetty": "2026-12-12T14:50:49Z",
   "huomiot": {
     "nhl-malli": [
       "13.12.: päiväbudjetti 24 min – pois jätetty: aikaiset vedot"
@@ -49,7 +49,7 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 6,
+    "cs2-malli": 7,
     "jalkapallo-malli": 45,
     "nhl-malli": 20
   },
@@ -142,6 +142,7 @@
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T14:51Z", "klo": "16.51", "syyt": ["sulkukertoimet: Betclic–ex-RUSTEC (alku 17.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T17:15Z", "klo": "19.15", "syyt": ["vedot: Metizport–Infinite Gaming (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Metizport–Infinite Gaming (alku 20.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T06:21Z", "klo": "08.21", "syyt": ["sulkukertoimet: 1w Team–G2 Esports (alku 08.30)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T09:15Z", "klo": "11.15", "syyt": ["vedot: FURIA Esports–Natus Vincere (alku 12.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T09:51Z", "klo": "11.51", "syyt": ["sulkukertoimet: FURIA Esports–Natus Vincere (alku 12.00)"]}
   ]
