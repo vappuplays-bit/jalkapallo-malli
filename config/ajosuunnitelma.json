@@ -1,12 +1,11 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-12T18:50:44Z",
+  "paivitetty": "2026-12-12T19:20:48Z",
   "huomiot": {
     "nhl-malli": [
       "13.12.: päiväbudjetti 24 min – pois jätetty: aikaiset vedot"
     ],
     "jalkapallo-malli": [
-      "12.12.: arvio 44 min ylittää päiväbudjetin 40 min, mutta jäljellä ovat vain tärkeimmät tarpeet",
       "13.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet",
       "13.12.: arvio 42 min ylittää päiväbudjetin 40 min, mutta jäljellä ovat vain tärkeimmät tarpeet"
     ]
@@ -50,7 +49,7 @@
   "arvio_min_vrk": {
     "cs2-malli": 4,
     "jalkapallo-malli": 44,
-    "nhl-malli": 20
+    "nhl-malli": 22
   },
   "ajot": [
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-11T20:00Z", "klo": "22.00", "syyt": ["aikaiset vedot: DET–NYR (alku 02.00)", "aikaiset vedot: PHI–CGY (alku 02.00)", "aikaiset vedot: CAR–NYI (alku 02.00)"]},
@@ -126,7 +125,6 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T18:18Z", "klo": "20.18", "syyt": ["kokoonpanot ja vedot: Crystal Palace–Manchester United (alku 21.00)", "kokoonpanot ja vedot: Ajax–Cambuur Leeuwarden (alku 21.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T19:03Z", "klo": "21.03", "syyt": ["kokoonpanot ja vedot: Napoli–AC Milan (alku 21.45)", "kokoonpanot ja vedot: Lyon–Marseille (alku 21.45)", "kokoonpanot ja vedot: Real Madrid–Osasuna (alku 22.00)", "kokoonpanot ja vedot: Valladolid–CD Tenerife (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T19:48Z", "klo": "21.48", "syyt": ["kokoonpanot ja vedot: FC Porto–CF Estrela (alku 22.30)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-11T17:15Z", "klo": "19.15", "syyt": ["vedot: Metizport–Donstu Esports (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-11T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Metizport–Donstu Esports (alku 20.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T08:15Z", "klo": "10.15", "syyt": ["vedot: Nuclear TigeRES–Acend (alku 11.00)", "vedot: G2 Esports–Natus Vincere (alku 11.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T08:51Z", "klo": "10.51", "syyt": ["sulkukertoimet: Nuclear TigeRES–Acend (alku 11.00)", "sulkukertoimet: G2 Esports–Natus Vincere (alku 11.00)"]},
