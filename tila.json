@@ -1,0 +1,1651 @@
+{
+ "skeema": 1,
+ "malli": "jalkapallo",
+ "nimi": "Jalkapallo",
+ "versio": "1.0",
+ "paivitetty": "2026-12-12T19:20:51Z",
+ "ajo": {
+  "tyonkulku": "pregame",
+  "tapahtuma": "workflow_dispatch",
+  "run_id": 49015377590,
+  "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/49015377590",
+  "liput": [
+   "odds",
+   "predict",
+   "log_bets",
+   "closing"
+  ],
+  "alku": "2026-12-12T19:19:50Z",
+  "kesto_s": 60.1,
+  "tulos": "ok"
+ },
+ "vaiheet": [
+  {
+   "nimi": "odds",
+   "tila": "ok",
+   "viesti": null
+  },
+  {
+   "nimi": "predict",
+   "tila": "ok",
+   "viesti": null
+  },
+  {
+   "nimi": "log",
+   "tila": "ok",
+   "viesti": null
+  },
+  {
+   "nimi": "log_varjo",
+   "tila": "ok",
+   "viesti": null
+  },
+  {
+   "nimi": "closing",
+   "tila": "ok",
+   "viesti": null
+  },
+  {
+   "nimi": "closing_varjo",
+   "tila": "ok",
+   "viesti": null
+  },
+  {
+   "nimi": "closing_snap",
+   "tila": "ok",
+   "viesti": null
+  },
+  {
+   "nimi": "line_moves",
+   "tila": "ok",
+   "viesti": null
+  },
+  {
+   "nimi": "arviointi",
+   "tila": "ok",
+   "viesti": null
+  },
+  {
+   "nimi": "suunnittelu",
+   "tila": "ok",
+   "viesti": null
+  }
+ ],
+ "varoitukset": [],
+ "varoituksia_lisaa": 0,
+ "luvut": {
+  "kerroinrivit": 1678,
+  "ottelut": 12,
+  "hinnoiteltu": 727,
+  "arvovedot": 0
+ },
+ "ennuste_aika": "2026-12-12T19:20:51Z",
+ "ottelut": [
+  {
+   "ottelu": "Dynamo Dresden–Energie Cottbus",
+   "alku": "2026-12-12T19:30:00Z",
+   "sarja": "2. Bundesliiga",
+   "lisa": "kulmat 6.5–4.9 · SOT 6.0–4.2"
+  },
+  {
+   "ottelu": "Como–Bologna",
+   "alku": "2026-12-12T19:45:00Z",
+   "sarja": "Serie A",
+   "lisa": "kulmat 5.8–3.3 · SOT 5.8–3.2"
+  },
+  {
+   "ottelu": "Angers–Strasbourg",
+   "alku": "2026-12-12T19:45:00Z",
+   "sarja": "Ligue 1",
+   "lisa": "kulmat 4.3–4.7 · SOT 4.0–5.2"
+  },
+  {
+   "ottelu": "Le Havre–Le Mans",
+   "alku": "2026-12-12T19:45:00Z",
+   "sarja": "Ligue 1",
+   "lisa": "kulmat 4.6–4.4 · SOT 4.3–4.3"
+  },
+  {
+   "ottelu": "Brest–Troyes",
+   "alku": "2026-12-12T19:45:00Z",
+   "sarja": "Ligue 1",
+   "lisa": "kulmat 4.8–4.1 · SOT 5.3–3.4"
+  },
+  {
+   "ottelu": "Nice–Lens",
+   "alku": "2026-12-12T19:45:00Z",
+   "sarja": "Ligue 1",
+   "lisa": "kulmat 5.3–4.9 · SOT 5.1–4.5"
+  },
+  {
+   "ottelu": "SK Beveren–Cercle Brugge",
+   "alku": "2026-12-12T19:45:00Z",
+   "sarja": "Belgian Pro League",
+   "lisa": "kulmat 5.6–4.8 · SOT 4.8–4.5"
+  },
+  {
+   "ottelu": "Zulte Waregem–Standard de Liège",
+   "alku": "2026-12-12T19:45:00Z",
+   "sarja": "Belgian Pro League",
+   "lisa": "kulmat 5.4–4.7 · SOT 4.7–4.4"
+  },
+  {
+   "ottelu": "Real Betis–Racing Santander",
+   "alku": "2026-12-12T20:00:00Z",
+   "sarja": "LaLiga",
+   "lisa": "kulmat 7.4–4.6 · SOT 7.7–4.5"
+  },
+  {
+   "ottelu": "UD Las Palmas–Celta Vigo B",
+   "alku": "2026-12-12T20:00:00Z",
+   "sarja": "LaLiga 2",
+   "lisa": "kulmat 6.0–3.7 · SOT 6.1–3.6"
+  },
+  {
+   "ottelu": "PEC Zwolle–Excelsior Rotterdam",
+   "alku": "2026-12-12T20:00:00Z",
+   "sarja": "Eredivisie",
+   "lisa": "kulmat 5.0–4.6 · SOT 4.7–4.4"
+  },
+  {
+   "ottelu": "Gil Vicente–Sporting Lisbon",
+   "alku": "2026-12-12T20:30:00Z",
+   "sarja": "Liga Portugal",
+   "lisa": "kulmat 3.9–5.2 · SOT 3.3–5.0"
+  }
+ ],
+ "vedot": [],
+ "ehdokkaat": [
+  {
+   "ottelu": "Real Betis–Racing Santander",
+   "sarja": "LaLiga",
+   "alku": "2026-12-12T20:00:00Z",
+   "markkina": "Joukkueen kulmat",
+   "valinta": "Racing Santander: kulmat yli 3.5",
+   "kerroin": 1.76,
+   "alin": 1.79,
+   "panos_u": 0.0,
+   "arvio": 3,
+   "ev": 0.0361,
+   "p": 0.5887,
+   "p_malli": 0.6334,
+   "p_kirja": 0.5217,
+   "kirja": "unibet",
+   "huom": null
+  },
+  {
+   "ottelu": "Real Betis–Racing Santander",
+   "sarja": "LaLiga",
+   "alku": "2026-12-12T20:00:00Z",
+   "markkina": "Joukkueen kulmat",
+   "valinta": "Racing Santander: kulmat yli 2.5",
+   "kerroin": 1.34,
+   "alin": 1.5,
+   "panos_u": 0.0,
+   "arvio": 1,
+   "ev": 0.0023,
+   "p": 0.748,
+   "p_malli": 0.7907,
+   "p_kirja": 0.684,
+   "kirja": "unibet",
+   "huom": null
+  },
+  {
+   "ottelu": "SK Beveren–Cercle Brugge",
+   "sarja": "Belgian Pro League",
+   "alku": "2026-12-12T19:45:00Z",
+   "markkina": "Joukkueen laukaukset maalia kohti",
+   "valinta": "SK Beveren: laukaukset maalia kohti yli 4.5",
+   "kerroin": 2.0,
+   "alin": 2.1,
+   "panos_u": 0.0,
+   "arvio": 1,
+   "ev": 0.0002,
+   "p": 0.5001,
+   "p_malli": 0.5263,
+   "p_kirja": 0.4608,
+   "kirja": "unibet",
+   "huom": null
+  }
+ ],
+ "hylatyt": [
+  {
+   "ottelu": "Real Betis–Racing Santander",
+   "sarja": "LaLiga",
+   "alku": "2026-12-12T20:00:00Z",
+   "markkina": "Joukkueen kulmat",
+   "valinta": "Racing Santander: kulmat yli 3.5",
+   "kerroin": 1.76,
+   "alin": 1.79,
+   "panos_u": 0.0,
+   "arvio": 3,
+   "ev": 0.0361,
+   "p": 0.5887,
+   "p_malli": 0.6334,
+   "p_kirja": 0.5217,
+   "kirja": "unibet",
+   "huom": null,
+   "syyt": [
+    "EV +3.6 % on alle kynnyksen 5 % (kelpaisi kertoimella 1.79 tai yli)",
+    "malli 63 % vs kirja 52 %: ero +11 pp, sallittu ±10 pp (näin iso ero kertoo yleensä mallilta puuttuvasta tiedosta)"
+   ]
+  },
+  {
+   "ottelu": "SK Beveren–Cercle Brugge",
+   "sarja": "Belgian Pro League",
+   "alku": "2026-12-12T19:45:00Z",
+   "markkina": "Joukkueen laukaukset maalia kohti",
+   "valinta": "SK Beveren: laukaukset maalia kohti yli 4.5",
+   "kerroin": 2.0,
+   "alin": 2.1,
+   "panos_u": 0.0,
+   "arvio": 1,
+   "ev": 0.0002,
+   "p": 0.5001,
+   "p_malli": 0.5263,
+   "p_kirja": 0.4608,
+   "kirja": "unibet",
+   "huom": null,
+   "syyt": [
+    "EV +0.0 % on alle kynnyksen 5 % (kelpaisi kertoimella 2.10 tai yli)"
+   ]
+  }
+ ],
+ "paperivedot": {
+  "versio": "1.0",
+  "yhteenveto": {
+   "kirjattu": 12,
+   "ratkaistu": 10,
+   "voitot": 5,
+   "tulos_u": -1.86,
+   "panokset_u": 22.25,
+   "roi": -0.0837,
+   "clv_ka": 0.0253,
+   "clv_n": 11,
+   "clv_pos": 0.364
+  },
+  "avoimet": [
+   {
+    "ottelu": "Villarreal–Rayo Vallecano",
+    "sarja": "LaLiga",
+    "alku": "2026-12-12T15:15:00Z",
+    "markkina": "Joukkueen laukaukset",
+    "valinta": "Rayo Vallecano: laukaukset yli 11.5",
+    "kerroin": 1.88,
+    "alin": 1.87,
+    "panos_u": 1.5,
+    "arvio": 7,
+    "ev": 0.0567,
+    "p": 0.5621,
+    "p_malli": 0.5972,
+    "p_kirja": 0.5094,
+    "kirja": "unibet",
+    "huom": null,
+    "kirjattu": "2026-12-12T07:59:56Z",
+    "sulku": 1.7,
+    "clv": 0.1059,
+    "tulos": null,
+    "tulos_u": null
+   },
+   {
+    "ottelu": "AZ Alkmaar–NEC Nijmegen",
+    "sarja": "Eredivisie",
+    "alku": "2026-12-13T15:45:00Z",
+    "markkina": "Joukkueen laukaukset maalia kohti",
+    "valinta": "AZ Alkmaar: laukaukset maalia kohti yli 5.5",
+    "kerroin": 1.83,
+    "alin": 1.82,
+    "panos_u": 1.75,
+    "arvio": 7,
+    "ev": 0.0596,
+    "p": 0.579,
+    "p_malli": 0.6045,
+    "p_kirja": 0.5407,
+    "kirja": "unibet",
+    "huom": null,
+    "kirjattu": "2026-12-12T07:59:56Z",
+    "sulku": null,
+    "clv": null,
+    "tulos": null,
+    "tulos_u": null
+   }
+  ],
+  "ratkaistut": [
+   {
+    "ottelu": "AZ Alkmaar–PSV Eindhoven",
+    "sarja": "Eredivisie",
+    "alku": "2026-12-05T19:00:00Z",
+    "markkina": "Joukkueen laukaukset maalia kohti",
+    "valinta": "PSV Eindhoven: laukaukset maalia kohti yli 5.5",
+    "kerroin": 2.08,
+    "alin": 2.04,
+    "panos_u": 1.75,
+    "arvio": 8,
+    "ev": 0.0758,
+    "p": 0.5172,
+    "p_malli": 0.5464,
+    "p_kirja": 0.4734,
+    "kirja": "unibet",
+    "huom": null,
+    "kirjattu": "2026-12-04T07:41:48Z",
+    "sulku": 1.86,
+    "clv": 0.1183,
+    "tulos": "loss",
+    "tulos_u": -1.75
+   },
+   {
+    "ottelu": "Beşiktaş–Galatasaray",
+    "sarja": "Süper Lig",
+    "alku": "2026-11-30T18:00:00Z",
+    "markkina": "Joukkueen laukaukset maalia kohti",
+    "valinta": "Beşiktaş: laukaukset maalia kohti yli 4.5",
+    "kerroin": 1.65,
+    "alin": 1.63,
+    "panos_u": 2.75,
+    "arvio": 7,
+    "ev": 0.069,
+    "p": 0.6479,
+    "p_malli": 0.6736,
+    "p_kirja": 0.6093,
+    "kirja": "unibet",
+    "huom": null,
+    "kirjattu": "2026-11-30T07:41:40Z",
+    "sulku": 1.62,
+    "clv": 0.0185,
+    "tulos": "win",
+    "tulos_u": 1.79
+   },
+   {
+    "ottelu": "Como–Juventus",
+    "sarja": "Serie A",
+    "alku": "2026-11-29T19:45:00Z",
+    "markkina": "Pelaajan laukaukset",
+    "valinta": "Luis Milla: laukaukset yli 0.5",
+    "kerroin": 1.83,
+    "alin": 1.78,
+    "panos_u": 3.0,
+    "arvio": 8,
+    "ev": 0.1052,
+    "p": 0.6039,
+    "p_malli": 0.6336,
+    "p_kirja": 0.5595,
+    "kirja": "unibet",
+    "huom": "kokoonpano vahvistettu",
+    "kirjattu": "2026-11-29T19:05:12Z",
+    "sulku": 1.85,
+    "clv": -0.0108,
+    "tulos": "win",
+    "tulos_u": 2.49
+   },
+   {
+    "ottelu": "NEC Nijmegen–FC Twente",
+    "sarja": "Eredivisie",
+    "alku": "2026-11-29T19:00:00Z",
+    "markkina": "Pelaajan laukaukset",
+    "valinta": "Mitchel Bakker: laukaukset yli 0.5",
+    "kerroin": 1.9,
+    "alin": 1.87,
+    "panos_u": 2.5,
+    "arvio": 8,
+    "ev": 0.0908,
+    "p": 0.5741,
+    "p_malli": 0.6004,
+    "p_kirja": 0.5346,
+    "kirja": "unibet",
+    "huom": "kokoonpano vahvistettu",
+    "kirjattu": "2026-11-29T18:50:19Z",
+    "sulku": 1.9,
+    "clv": 0.0,
+    "tulos": "loss",
+    "tulos_u": -2.5
+   },
+   {
+    "ottelu": "Roma–Monza",
+    "sarja": "Serie A",
+    "alku": "2026-11-29T17:00:00Z",
+    "markkina": "Joukkueen laukaukset maalia kohti",
+    "valinta": "Roma: laukaukset maalia kohti yli 7.5",
+    "kerroin": 2.04,
+    "alin": 2.02,
+    "panos_u": 1.5,
+    "arvio": 7,
+    "ev": 0.0634,
+    "p": 0.5213,
+    "p_malli": 0.5435,
+    "p_kirja": 0.488,
+    "kirja": "unibet",
+    "huom": null,
+    "kirjattu": "2026-11-29T15:50:39Z",
+    "sulku": 1.95,
+    "clv": 0.0462,
+    "tulos": "win",
+    "tulos_u": 1.56
+   },
+   {
+    "ottelu": "Hearts–Celtic",
+    "sarja": "Skotlannin Valioliiga",
+    "alku": "2026-11-29T15:00:00Z",
+    "markkina": "Pelaajan laukaukset maalia kohti",
+    "valinta": "James Forrest: laukaukset maalia kohti yli 0.5",
+    "kerroin": 2.18,
+    "alin": 2.12,
+    "panos_u": 2.25,
+    "arvio": 9,
+    "ev": 0.1018,
+    "p": 0.5054,
+    "p_malli": 0.5264,
+    "p_kirja": 0.474,
+    "kirja": "unibet",
+    "huom": "kokoonpano vahvistettu",
+    "kirjattu": "2026-11-29T14:50:43Z",
+    "sulku": 2.18,
+    "clv": 0.0,
+    "tulos": "loss",
+    "tulos_u": -2.25
+   },
+   {
+    "ottelu": "SC Freiburg–RB Leipzig",
+    "sarja": "Bundesliiga",
+    "alku": "2026-11-29T14:30:00Z",
+    "markkina": "Pelaajan laukaukset",
+    "valinta": "Benjamin Henrichs: laukaukset yli 0.5",
+    "kerroin": 2.0,
+    "alin": 2.0,
+    "panos_u": 1.75,
+    "arvio": 8,
+    "ev": 0.0735,
+    "p": 0.5368,
+    "p_malli": 0.5546,
+    "p_kirja": 0.51,
+    "kirja": "unibet",
+    "huom": "kokoonpano vahvistettu",
+    "kirjattu": "2026-11-29T13:51:54Z",
+    "sulku": 2.0,
+    "clv": 0.0,
+    "tulos": "win",
+    "tulos_u": 1.75
+   },
+   {
+    "ottelu": "Sassuolo–Napoli",
+    "sarja": "Serie A",
+    "alku": "2026-11-29T14:00:00Z",
+    "markkina": "Pelaajan laukaukset",
+    "valinta": "Mathías Olivera: laukaukset yli 0.5",
+    "kerroin": 2.0,
+    "alin": 1.94,
+    "panos_u": 2.75,
+    "arvio": 8,
+    "ev": 0.1053,
+    "p": 0.5526,
+    "p_malli": 0.581,
+    "p_kirja": 0.51,
+    "kirja": "unibet",
+    "huom": "kokoonpano vahvistettu",
+    "kirjattu": "2026-11-29T13:51:54Z",
+    "sulku": 2.0,
+    "clv": 0.0,
+    "tulos": "loss",
+    "tulos_u": -2.75
+   },
+   {
+    "ottelu": "Sassuolo–Napoli",
+    "sarja": "Serie A",
+    "alku": "2026-11-29T14:00:00Z",
+    "markkina": "Pelaajan laukaukset",
+    "valinta": "Leonardo Spinazzola: laukaukset yli 0.5",
+    "kerroin": 1.85,
+    "alin": 1.85,
+    "panos_u": 2.0,
+    "arvio": 7,
+    "ev": 0.0708,
+    "p": 0.5788,
+    "p_malli": 0.6042,
+    "p_kirja": 0.5408,
+    "kirja": "unibet",
+    "huom": "kokoonpano vahvistettu",
+    "kirjattu": "2026-11-29T13:51:54Z",
+    "sulku": 1.85,
+    "clv": 0.0,
+    "tulos": "loss",
+    "tulos_u": -2.0
+   },
+   {
+    "ottelu": "Sassuolo–Napoli",
+    "sarja": "Serie A",
+    "alku": "2026-11-29T14:00:00Z",
+    "markkina": "Pelaajan laukaukset",
+    "valinta": "Amir Rrahmani: laukaukset yli 0.5",
+    "kerroin": 1.9,
+    "alin": 1.9,
+    "panos_u": 2.0,
+    "arvio": 8,
+    "ev": 0.0724,
+    "p": 0.5644,
+    "p_malli": 0.5843,
+    "p_kirja": 0.5346,
+    "kirja": "unibet",
+    "huom": "kokoonpano vahvistettu",
+    "kirjattu": "2026-11-29T13:51:54Z",
+    "sulku": 1.9,
+    "clv": 0.0,
+    "tulos": "win",
+    "tulos_u": 1.8
+   }
+  ]
+ },
+ "arviointi": {
+  "paivitetty": "2026-12-12T19:20:48Z",
+  "versio": "1.0",
+  "vedot": {
+   "7pv": {
+    "kirjattu": 2,
+    "ratkaistu": 0,
+    "clv_ka": 0.1059,
+    "clv_n": 1,
+    "clv_pos": 1.0
+   },
+   "kaikki": {
+    "kirjattu": 12,
+    "ratkaistu": 10,
+    "voitot": 5,
+    "tappiot": 5,
+    "tulos_u": -1.86,
+    "panokset_u": 22.25,
+    "roi": -0.0837,
+    "clv_ka": 0.0253,
+    "clv_n": 11,
+    "clv_pos": 0.364
+   }
+  },
+  "varjovedot": {
+   "7pv": {
+    "kirjattu": 24,
+    "ratkaistu": 2,
+    "voitot": 0,
+    "tappiot": 2,
+    "tulos_u": -2.0,
+    "panokset_u": 2.0,
+    "roi": -1.0,
+    "clv_ka": 0.0505,
+    "clv_n": 17,
+    "clv_pos": 0.529
+   },
+   "kaikki": {
+    "kirjattu": 26,
+    "ratkaistu": 4,
+    "voitot": 2,
+    "tappiot": 2,
+    "tulos_u": -0.45,
+    "panokset_u": 4.0,
+    "roi": -0.1125,
+    "clv_ka": 0.0481,
+    "clv_n": 19,
+    "clv_pos": 0.526
+   }
+  },
+  "linjaliike": {
+   "7pv": {
+    "kaikki": {
+     "n": 13913,
+     "n_iso": 9625,
+     "kohti_pp": 0.07,
+     "osuus": 0.507,
+     "kulma": 0.008
+    },
+    "kulmat": {
+     "n": 6903,
+     "n_iso": 3532,
+     "kohti_pp": 0.34,
+     "osuus": 0.591,
+     "kulma": 0.07
+    },
+    "vedot maalia kohti": {
+     "n": 3782,
+     "n_iso": 3115,
+     "kohti_pp": 0.03,
+     "osuus": 0.455,
+     "kulma": 0.024
+    },
+    "laukaukset": {
+     "n": 3228,
+     "n_iso": 2978,
+     "kohti_pp": -0.21,
+     "osuus": 0.467,
+     "kulma": 0.027
+    }
+   },
+   "kaikki": {
+    "kaikki": {
+     "n": 31950,
+     "n_iso": 23073,
+     "kohti_pp": 0.27,
+     "osuus": 0.56,
+     "kulma": 0.017
+    },
+    "kulmat": {
+     "n": 14280,
+     "n_iso": 7556,
+     "kohti_pp": 0.44,
+     "osuus": 0.61,
+     "kulma": 0.083
+    },
+    "vedot maalia kohti": {
+     "n": 8891,
+     "n_iso": 7478,
+     "kohti_pp": 0.27,
+     "osuus": 0.527,
+     "kulma": 0.02
+    },
+    "laukaukset": {
+     "n": 8779,
+     "n_iso": 8039,
+     "kohti_pp": 0.11,
+     "osuus": 0.548,
+     "kulma": 0.027
+    }
+   }
+  },
+  "tulkinta": "Varjovedot: CLV +4.8 % (Unibet) vasta 19 vedosta – liian pieni otos; Vedot: CLV +2.5 % (Unibet) vasta 11 vedosta – liian pieni otos; linjat liikkuvat keskimäärin 0.27 pp mallin suuntaan (n=23073)"
+ },
+ "data": [
+  {
+   "nimi": "football-data.co.uk: viimeisin ottelu",
+   "viimeisin": "2026-12-09T00:00:00Z",
+   "ika_varoitus_h": 144
+  },
+  {
+   "nimi": "ESPN: viimeisin pelaajadata",
+   "viimeisin": "2026-12-11T20:15:00Z",
+   "ika_varoitus_h": 72
+  }
+ ],
+ "ajastus": {
+  "_ohje": "GENEROITU – älä muokkaa käsin. Muokkaa config/ajastus_pohja.json; ajojen syyt: config/ajosuunnitelma.json. Malliajastin (ops/malliajastin.gs) lukee tämän. Ajat UTC.",
+  "omistaja": "vappuplays-bit",
+  "aikavyohyke": "UTC",
+  "paivitetty": "2026-12-12T19:20:48Z",
+  "ajot": [
+   {
+    "repo": "cs2-malli",
+    "workflow": "daily.yml",
+    "cron": [
+     "12 5 * * *"
+    ]
+   },
+   {
+    "repo": "jalkapallo-malli",
+    "workflow": "daily.yml",
+    "cron": [
+     "36 7 * * *"
+    ]
+   },
+   {
+    "repo": "nhl-malli",
+    "workflow": "daily.yml",
+    "cron": [
+     "22 9 * * *"
+    ]
+   },
+   {
+    "repo": "jalkapallo-malli",
+    "workflow": "oddsapi_bets.yml",
+    "cron": [
+     "45 13 * * 0,6",
+     "15 16 * * 0,6",
+     "15 18 * * 1-5"
+    ]
+   },
+   {
+    "repo": "cs2-malli",
+    "workflow": "cycle.yml",
+    "cron": [
+     "21 6 13 12 *",
+     "15 9 13 12 *",
+     "51 9 13 12 *"
+    ],
+    "suunniteltu": true
+   },
+   {
+    "repo": "jalkapallo-malli",
+    "workflow": "closing.yml",
+    "cron": [
+     "21 20 12 12 *"
+    ],
+    "suunniteltu": true
+   },
+   {
+    "repo": "jalkapallo-malli",
+    "workflow": "pregame.yml",
+    "cron": [
+     "18 19 12 12 *",
+     "48 19 12 12 *",
+     "48 9 13 12 *",
+     "33 10 13 12 *",
+     "48 11 13 12 *",
+     "18 12 13 12 *",
+     "48 12 13 12 *",
+     "18 13 13 12 *",
+     "41 13 13 12 *",
+     "18 14 13 12 *",
+     "48 14 13 12 *",
+     "18 15 13 12 *",
+     "48 15 13 12 *",
+     "11 16 13 12 *",
+     "48 16 13 12 *",
+     "18 17 13 12 *",
+     "48 17 13 12 *",
+     "18 18 13 12 *",
+     "3 19 13 12 *",
+     "48 19 13 12 *"
+    ],
+    "suunniteltu": true
+   },
+   {
+    "repo": "jalkapallo-malli",
+    "workflow": "suunnittelu.yml",
+    "cron": [
+     "21 2 13 12 *"
+    ],
+    "suunniteltu": true
+   },
+   {
+    "repo": "nhl-malli",
+    "workflow": "closing.yml",
+    "cron": [
+     "21 20 12 12 *",
+     "51 23 12 12 *",
+     "51 0 13 12 *",
+     "51 1 13 12 *",
+     "51 2 13 12 *",
+     "51 17 13 12 *",
+     "51 22 13 12 *",
+     "51 23 13 12 *",
+     "51 0 14 12 *"
+    ],
+    "suunniteltu": true
+   },
+   {
+    "repo": "nhl-malli",
+    "workflow": "pregame.yml",
+    "cron": [
+     "25 19 12 12 *",
+     "55 22 12 12 *",
+     "55 23 12 12 *",
+     "55 0 13 12 *",
+     "55 1 13 12 *",
+     "55 16 13 12 *",
+     "0 19 13 12 *",
+     "55 21 13 12 *",
+     "55 22 13 12 *",
+     "55 23 13 12 *"
+    ],
+    "suunniteltu": true
+   }
+  ]
+ },
+ "suunnitelma": {
+  "tulevat": {
+   "cs2-malli": 4,
+   "jalkapallo-malli": 23,
+   "nhl-malli": 14
+  },
+  "lista": {
+   "cs2-malli": [
+    {
+     "aika": "2026-12-13T05:12Z",
+     "klo": "07.12",
+     "workflow": "daily.yml",
+     "syyt": [
+      "aamuajo: tulokset, vetojen ratkaisu, ennusteet ja vedot, päivän katsaus Telegramiin"
+     ]
+    },
+    {
+     "aika": "2026-12-13T06:21Z",
+     "klo": "08.21",
+     "workflow": "cycle.yml",
+     "syyt": [
+      "sulkukertoimet: 1w Team–G2 Esports (alku 08.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T09:15Z",
+     "klo": "11.15",
+     "workflow": "cycle.yml",
+     "syyt": [
+      "vedot: FURIA Esports–Natus Vincere (alku 12.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T09:51Z",
+     "klo": "11.51",
+     "workflow": "cycle.yml",
+     "syyt": [
+      "sulkukertoimet: FURIA Esports–Natus Vincere (alku 12.00)"
+     ]
+    }
+   ],
+   "jalkapallo-malli": [
+    {
+     "aika": "2026-12-12T19:48Z",
+     "klo": "21.48",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Gil Vicente–Sporting Lisbon (alku 22.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-12T20:21Z",
+     "klo": "22.21",
+     "workflow": "closing.yml",
+     "syyt": [
+      "sulkukertoimet: Gil Vicente–Sporting Lisbon (alku 22.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T02:21Z",
+     "klo": "04.21",
+     "workflow": "suunnittelu.yml",
+     "syyt": [
+      "ajosuunnitelman päivitys (jalkapallomallilla ei muuta ajoa 6 tuntiin)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T07:36Z",
+     "klo": "09.36",
+     "workflow": "daily.yml",
+     "syyt": [
+      "aamuajo: tulokset, ESPN-data, vetojen ratkaisu, päivän joukkuevedot, ajosuunnitelma, päivän katsaus Telegramiin"
+     ]
+    },
+    {
+     "aika": "2026-12-13T09:48Z",
+     "klo": "11.48",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Kocaelispor–Gençlerbirliği SK (alku 12.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T10:33Z",
+     "klo": "12.33",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: PSV Eindhoven–SC Telstar (alku 13.15)",
+      "kokoonpanot ja vedot: Lazio–Roma (alku 13.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T11:48Z",
+     "klo": "13.48",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Greuther Fürth–VfL Wolfsburg (alku 14.30)",
+      "kokoonpanot ja vedot: VfL Bochum–1. FC Heidenheim (alku 14.30)",
+      "kokoonpanot ja vedot: VfL Osnabrück–FC St. Pauli (alku 14.30)",
+      "kokoonpanot ja vedot: Anderlecht–Sporting de Charleroi (alku 14.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T12:18Z",
+     "klo": "14.18",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Atlético Madrid–Valencia (alku 15.00)",
+      "kokoonpanot ja vedot: Eibar–Sporting de Gijón (alku 15.00)",
+      "kokoonpanot ja vedot: Göztepe–Konyaspor (alku 15.00)",
+      "kokoonpanot ja vedot: Çaykur Rizespor–İstanbul Başakşehir (alku 15.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T12:48Z",
+     "klo": "14.48",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Willem II–ADO Den Haag (alku 15.30)",
+      "kokoonpanot ja vedot: FC Groningen–Feyenoord (alku 15.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T13:18Z",
+     "klo": "15.18",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Arsenal–Bournemouth (alku 16.00)",
+      "kokoonpanot ja vedot: Brighton–Everton (alku 16.00)",
+      "kokoonpanot ja vedot: Sunderland–Nottingham Forest (alku 16.00)",
+      "kokoonpanot ja vedot: Lincoln City–Norwich City (alku 16.00)",
+      "kokoonpanot ja vedot: Inter–Torino (alku 16.00)",
+      "kokoonpanot ja vedot: Cremonese–Carrarese (alku 16.00)",
+      "kokoonpanot ja vedot: Virtus Entella–Arezzo (alku 16.00)",
+      "kokoonpanot ja vedot: Südtirol–Hellas Verona (alku 16.00)",
+      "kokoonpanot ja vedot: Lorient–Lille (alku 16.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T13:41Z",
+     "klo": "15.41",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Mainz 05–SC Freiburg (alku 16.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T13:45Z",
+     "klo": "15.45",
+     "workflow": "oddsapi_bets.yml",
+     "syyt": [
+      "Pinnacle-skanneri (OddsPapi): kulma- ja laukausvedot Pinnaclen hintaa vastaan ottelupäivien vilkkaimpiin aikoihin"
+     ]
+    },
+    {
+     "aika": "2026-12-13T14:18Z",
+     "klo": "16.18",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Hearts–Motherwell (alku 17.00)",
+      "kokoonpanot ja vedot: Club Brugge–Westerlo (alku 17.00)",
+      "kokoonpanot ja vedot: Atromitos Athens–Olympiakos Piraeus (alku 17.00)",
+      "kokoonpanot ja vedot: Deportivo A Coruña–Athletic Bilbao (alku 17.15)",
+      "kokoonpanot ja vedot: Granada–Girona (alku 17.15)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T14:48Z",
+     "klo": "16.48",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Moreirense–Famalicão (alku 17.30)",
+      "kokoonpanot ja vedot: Casa Pia–Nacional Madeira (alku 17.30)",
+      "kokoonpanot ja vedot: AZ Alkmaar–NEC Nijmegen (alku 17.45)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T15:18Z",
+     "klo": "17.18",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Fenerbahçe–Trabzonspor (alku 18.00)",
+      "kokoonpanot ja vedot: Avellino–Empoli (alku 18.15)",
+      "kokoonpanot ja vedot: Rennes–AS Monaco (alku 18.15)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T15:48Z",
+     "klo": "17.48",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Coventry City–Aston Villa (alku 18.30)",
+      "kokoonpanot ja vedot: TSG Hoffenheim–Bayern Munich (alku 18.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T16:11Z",
+     "klo": "18.11",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Parma–Fiorentina (alku 19.00)",
+      "kokoonpanot ja vedot: AEK Athens–Volos NPS (alku 19.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T16:15Z",
+     "klo": "18.15",
+     "workflow": "oddsapi_bets.yml",
+     "syyt": [
+      "Pinnacle-skanneri (OddsPapi): kulma- ja laukausvedot Pinnaclen hintaa vastaan ottelupäivien vilkkaimpiin aikoihin"
+     ]
+    },
+    {
+     "aika": "2026-12-13T16:48Z",
+     "klo": "18.48",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Real Sociedad–Getafe (alku 19.30)",
+      "kokoonpanot ja vedot: Mallorca–Burgos (alku 19.30)",
+      "kokoonpanot ja vedot: Córdoba CF–CD Castellon (alku 19.30)",
+      "kokoonpanot ja vedot: KV Mechelen–Union Saint-Gilloise (alku 19.30)",
+      "kokoonpanot ja vedot: PAOK Thessaloniki–Panathinaikos (alku 19.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T17:18Z",
+     "klo": "19.18",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Vitoria Guimarães–Alverca (alku 20.00)",
+      "kokoonpanot ja vedot: KAA Gent–Sint-Truiden (alku 20.15)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T17:48Z",
+     "klo": "19.48",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Werder Bremen–Bayer Leverkusen (alku 20.30)",
+      "kokoonpanot ja vedot: Modena–Catanzaro (alku 20.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T18:18Z",
+     "klo": "20.18",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Crystal Palace–Manchester United (alku 21.00)",
+      "kokoonpanot ja vedot: Ajax–Cambuur Leeuwarden (alku 21.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T19:03Z",
+     "klo": "21.03",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "kokoonpanot ja vedot: Napoli–AC Milan (alku 21.45)",
+      "kokoonpanot ja vedot: Lyon–Marseille (alku 21.45)",
+      "kokoonpanot ja vedot: Real Madrid–Osasuna (alku 22.00)",
+      "kokoonpanot ja vedot: Valladolid–CD Tenerife (alku 22.00)"
+     ]
+    }
+   ],
+   "nhl-malli": [
+    {
+     "aika": "2026-12-12T19:25Z",
+     "klo": "21.25",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "maalivahdit ja vedot: TBL–PIT (alku 22.30)",
+      "maalivahdit ja vedot: MIN–WPG (alku 22.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-12T20:21Z",
+     "klo": "22.21",
+     "workflow": "closing.yml",
+     "syyt": [
+      "sulkukertoimet: TBL–PIT (alku 22.30)",
+      "sulkukertoimet: MIN–WPG (alku 22.30)"
+     ]
+    },
+    {
+     "aika": "2026-12-12T22:55Z",
+     "klo": "00.55",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "maalivahdit ja vedot: BUF–ANA (alku 02.00)",
+      "maalivahdit ja vedot: TOR–VGK (alku 02.00)",
+      "maalivahdit ja vedot: OTT–EDM (alku 02.00)",
+      "maalivahdit ja vedot: DET–FLA (alku 02.00)",
+      "maalivahdit ja vedot: CHI–UTA (alku 02.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-12T23:51Z",
+     "klo": "01.51",
+     "workflow": "closing.yml",
+     "syyt": [
+      "sulkukertoimet: BUF–ANA (alku 02.00)",
+      "sulkukertoimet: TOR–VGK (alku 02.00)",
+      "sulkukertoimet: OTT–EDM (alku 02.00)",
+      "sulkukertoimet: DET–FLA (alku 02.00)",
+      "sulkukertoimet: CHI–UTA (alku 02.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-12T23:55Z",
+     "klo": "01.55",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "maalivahdit ja vedot: DAL–STL (alku 03.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T00:51Z",
+     "klo": "02.51",
+     "workflow": "closing.yml",
+     "syyt": [
+      "sulkukertoimet: DAL–STL (alku 03.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T00:55Z",
+     "klo": "02.55",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "maalivahdit ja vedot: COL–WSH (alku 04.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T01:51Z",
+     "klo": "03.51",
+     "workflow": "closing.yml",
+     "syyt": [
+      "sulkukertoimet: COL–WSH (alku 04.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T01:55Z",
+     "klo": "03.55",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "maalivahdit ja vedot: LAK–VAN (alku 05.00)",
+      "maalivahdit ja vedot: SEA–NSH (alku 05.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T02:51Z",
+     "klo": "04.51",
+     "workflow": "closing.yml",
+     "syyt": [
+      "sulkukertoimet: LAK–VAN (alku 05.00)",
+      "sulkukertoimet: SEA–NSH (alku 05.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T09:22Z",
+     "klo": "11.22",
+     "workflow": "daily.yml",
+     "syyt": [
+      "aamuajo: kauden data, tulokset, vetojen ratkaisu, päivän ennusteet, päivän katsaus Telegramiin"
+     ]
+    },
+    {
+     "aika": "2026-12-13T16:55Z",
+     "klo": "18.55",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "maalivahdit ja vedot: CAR–BOS (alku 20.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T17:51Z",
+     "klo": "19.51",
+     "workflow": "closing.yml",
+     "syyt": [
+      "sulkukertoimet: CAR–BOS (alku 20.00)"
+     ]
+    },
+    {
+     "aika": "2026-12-13T19:00Z",
+     "klo": "21.00",
+     "workflow": "pregame.yml",
+     "syyt": [
+      "aikaiset vedot: NYR–CBJ (alku 01.00)",
+      "aikaiset vedot: TOR–ANA (alku 02.00)",
+      "aikaiset vedot: STL–TBL (alku 03.00)"
+     ]
+    }
+   ]
+  },
+  "huomiot": {
+   "nhl-malli": [
+    "13.12.: päiväbudjetti 24 min – pois jätetty: aikaiset vedot"
+   ],
+   "jalkapallo-malli": [
+    "13.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet",
+    "13.12.: arvio 42 min ylittää päiväbudjetin 40 min, mutta jäljellä ovat vain tärkeimmät tarpeet"
+   ]
+  },
+  "arvio_min_vrk": {
+   "cs2-malli": 4,
+   "jalkapallo-malli": 44,
+   "nhl-malli": 22
+  },
+  "muuttui": true,
+  "ottelut": {
+   "jalkapallo-malli": 66,
+   "nhl-malli": 15,
+   "cs2-malli": 2
+  },
+  "ajastus_tavua": 1931,
+  "paivitetty": "2026-12-12T19:20:48Z"
+ },
+ "raportti_url": "https://github.com/vappuplays-bit/jalkapallo-malli/blob/data/reports/viimeisin.md",
+ "ajohistoria": [
+  {
+   "id": 49015377590,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "in_progress",
+   "tulos": null,
+   "luotu": "2026-12-12T19:19:23Z",
+   "alku": "2026-12-12T19:19:23Z",
+   "paivitetty": "2026-12-12T19:19:28Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/49015377590"
+  },
+  {
+   "id": 49012311143,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T18:49:23Z",
+   "alku": "2026-12-12T18:49:23Z",
+   "paivitetty": "2026-12-12T18:50:56Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/49012311143"
+  },
+  {
+   "id": 49009190154,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T18:19:23Z",
+   "alku": "2026-12-12T18:19:23Z",
+   "paivitetty": "2026-12-12T18:20:48Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/49009190154"
+  },
+  {
+   "id": 49006107581,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T17:49:22Z",
+   "alku": "2026-12-12T17:49:22Z",
+   "paivitetty": "2026-12-12T17:50:48Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/49006107581"
+  },
+  {
+   "id": 49001438245,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T17:04:25Z",
+   "alku": "2026-12-12T17:04:25Z",
+   "paivitetty": "2026-12-12T17:05:36Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/49001438245"
+  },
+  {
+   "id": 48998359028,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T16:34:25Z",
+   "alku": "2026-12-12T16:34:25Z",
+   "paivitetty": "2026-12-12T16:36:03Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48998359028"
+  },
+  {
+   "id": 48996792181,
+   "nimi": "oddsapi-bets",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "failure",
+   "luotu": "2026-12-12T16:19:23Z",
+   "alku": "2026-12-12T16:19:23Z",
+   "paivitetty": "2026-12-12T16:21:37Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48996792181"
+  },
+  {
+   "id": 48996274048,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T16:14:23Z",
+   "alku": "2026-12-12T16:14:23Z",
+   "paivitetty": "2026-12-12T16:15:31Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48996274048"
+  },
+  {
+   "id": 48993734619,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T15:49:23Z",
+   "alku": "2026-12-12T15:49:23Z",
+   "paivitetty": "2026-12-12T15:50:35Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48993734619"
+  },
+  {
+   "id": 48990686375,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T15:19:22Z",
+   "alku": "2026-12-12T15:19:22Z",
+   "paivitetty": "2026-12-12T15:20:40Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48990686375"
+  },
+  {
+   "id": 48987654794,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T14:49:22Z",
+   "alku": "2026-12-12T14:49:22Z",
+   "paivitetty": "2026-12-12T14:50:59Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48987654794"
+  },
+  {
+   "id": 48984717431,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T14:19:24Z",
+   "alku": "2026-12-12T14:19:24Z",
+   "paivitetty": "2026-12-12T14:21:04Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48984717431"
+  },
+  {
+   "id": 48981823667,
+   "nimi": "oddsapi-bets",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "failure",
+   "luotu": "2026-12-12T13:49:23Z",
+   "alku": "2026-12-12T13:49:23Z",
+   "paivitetty": "2026-12-12T13:51:50Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48981823667"
+  },
+  {
+   "id": 48981356694,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T13:44:23Z",
+   "alku": "2026-12-12T13:44:23Z",
+   "paivitetty": "2026-12-12T13:46:25Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48981356694"
+  },
+  {
+   "id": 48979000032,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T13:19:23Z",
+   "alku": "2026-12-12T13:19:23Z",
+   "paivitetty": "2026-12-12T13:20:37Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48979000032"
+  },
+  {
+   "id": 48974306142,
+   "nimi": "probe-key",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T12:29:17Z",
+   "alku": "2026-12-12T12:29:17Z",
+   "paivitetty": "2026-12-12T12:29:41Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48974306142"
+  },
+  {
+   "id": 48973396235,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T12:19:25Z",
+   "alku": "2026-12-12T12:19:25Z",
+   "paivitetty": "2026-12-12T12:20:44Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48973396235"
+  },
+  {
+   "id": 48970665650,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T11:49:23Z",
+   "alku": "2026-12-12T11:49:23Z",
+   "paivitetty": "2026-12-12T11:50:52Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48970665650"
+  },
+  {
+   "id": 48967942227,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T11:19:23Z",
+   "alku": "2026-12-12T11:19:23Z",
+   "paivitetty": "2026-12-12T11:20:34Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48967942227"
+  },
+  {
+   "id": 48959771118,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T09:49:24Z",
+   "alku": "2026-12-12T09:49:24Z",
+   "paivitetty": "2026-12-12T09:50:16Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48959771118"
+  },
+  {
+   "id": 48948083367,
+   "nimi": "daily",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T07:39:23Z",
+   "alku": "2026-12-12T07:39:23Z",
+   "paivitetty": "2026-12-12T08:00:09Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48948083367"
+  },
+  {
+   "id": 48917924774,
+   "nimi": "suunnittelu",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-12T02:14:23Z",
+   "alku": "2026-12-12T02:14:23Z",
+   "paivitetty": "2026-12-12T02:15:08Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48917924774"
+  },
+  {
+   "id": 48865790814,
+   "nimi": "closing",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T20:09:23Z",
+   "alku": "2026-12-11T20:09:23Z",
+   "paivitetty": "2026-12-11T20:10:21Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48865790814"
+  },
+  {
+   "id": 48863128399,
+   "nimi": "closing",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T19:54:24Z",
+   "alku": "2026-12-11T19:54:24Z",
+   "paivitetty": "2026-12-11T19:55:12Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48863128399"
+  },
+  {
+   "id": 48860499102,
+   "nimi": "closing",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T19:39:23Z",
+   "alku": "2026-12-11T19:39:23Z",
+   "paivitetty": "2026-12-11T19:40:21Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48860499102"
+  },
+  {
+   "id": 48856928008,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T19:19:23Z",
+   "alku": "2026-12-11T19:19:23Z",
+   "paivitetty": "2026-12-11T19:20:24Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48856928008"
+  },
+  {
+   "id": 48851507122,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T18:49:23Z",
+   "alku": "2026-12-11T18:49:23Z",
+   "paivitetty": "2026-12-11T18:50:39Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48851507122"
+  },
+  {
+   "id": 48845988174,
+   "nimi": "oddsapi-bets",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T18:19:23Z",
+   "alku": "2026-12-11T18:19:23Z",
+   "paivitetty": "2026-12-11T18:20:06Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48845988174"
+  },
+  {
+   "id": 48845080649,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T18:14:23Z",
+   "alku": "2026-12-11T18:14:23Z",
+   "paivitetty": "2026-12-11T18:15:19Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48845080649"
+  },
+  {
+   "id": 48835876134,
+   "nimi": "closing",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T17:24:23Z",
+   "alku": "2026-12-11T17:24:23Z",
+   "paivitetty": "2026-12-11T17:25:20Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48835876134"
+  },
+  {
+   "id": 48829294829,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T16:49:23Z",
+   "alku": "2026-12-11T16:49:23Z",
+   "paivitetty": "2026-12-11T16:50:15Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48829294829"
+  },
+  {
+   "id": 48823615110,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T16:19:23Z",
+   "alku": "2026-12-11T16:19:23Z",
+   "paivitetty": "2026-12-11T16:20:18Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48823615110"
+  },
+  {
+   "id": 48795007889,
+   "nimi": "suunnittelu",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T13:44:23Z",
+   "alku": "2026-12-11T13:44:23Z",
+   "paivitetty": "2026-12-11T13:45:08Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48795007889"
+  },
+  {
+   "id": 48738109604,
+   "nimi": "daily",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T07:39:23Z",
+   "alku": "2026-12-11T07:39:23Z",
+   "paivitetty": "2026-12-11T07:42:49Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48738109604"
+  },
+  {
+   "id": 48694546796,
+   "nimi": "suunnittelu",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-11T01:59:23Z",
+   "alku": "2026-12-11T01:59:23Z",
+   "paivitetty": "2026-12-11T02:00:03Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48694546796"
+  },
+  {
+   "id": 48633654167,
+   "nimi": "closing",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-10T19:54:24Z",
+   "alku": "2026-12-10T19:54:24Z",
+   "paivitetty": "2026-12-10T19:55:35Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48633654167"
+  },
+  {
+   "id": 48626726587,
+   "nimi": "pregame",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-10T19:19:24Z",
+   "alku": "2026-12-10T19:19:24Z",
+   "paivitetty": "2026-12-10T19:20:31Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48626726587"
+  },
+  {
+   "id": 48614808704,
+   "nimi": "oddsapi-bets",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-10T18:19:24Z",
+   "alku": "2026-12-10T18:19:24Z",
+   "paivitetty": "2026-12-10T18:20:07Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48614808704"
+  },
+  {
+   "id": 48563425888,
+   "nimi": "suunnittelu",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-10T14:04:23Z",
+   "alku": "2026-12-10T14:04:23Z",
+   "paivitetty": "2026-12-10T14:05:06Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48563425888"
+  },
+  {
+   "id": 48497503127,
+   "nimi": "daily",
+   "tapahtuma": "workflow_dispatch",
+   "tila": "completed",
+   "tulos": "success",
+   "luotu": "2026-12-10T07:39:24Z",
+   "alku": "2026-12-10T07:39:24Z",
+   "paivitetty": "2026-12-10T07:57:08Z",
+   "url": "https://github.com/vappuplays-bit/jalkapallo-malli/actions/runs/48497503127"
+  }
+ ],
+ "ajohistoria_virhe": null,
+ "telegram": {
+  "kaytossa": true,
+  "keskustelu": true,
+  "lahetetty": 0,
+  "virhe": null
+ }
+}
