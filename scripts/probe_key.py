@@ -28,7 +28,8 @@ def get(path, **p):
 
 
 st, acc = get("account")
-print("account", st, json.dumps(acc)[:1500])
+subs = (acc.get("subscriptions") or [{}]) if isinstance(acc, dict) else [{}]
+print("account", st, "kirjoja tilauksessa", len((subs[0] or {}).get("bookmakers") or {}))   # ei sähköpostia lokiin
 st, bm = get("bookmakers")
 lst = bm if isinstance(bm, list) else (bm.get("bookmakers") or bm.get("data") or []) if isinstance(bm, dict) else []
 print("bookmakers", st, len(lst))
