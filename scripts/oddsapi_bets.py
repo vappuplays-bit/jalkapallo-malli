@@ -283,6 +283,10 @@ def main() -> int:
         markets = _markets()
     except Exception as exc:  # noqa: BLE001
         print(f"OddsPapi-haku epäonnistui: {exc}")
+        if "429" in str(exc):
+            # Ilmaiskiintiö täynnä: ei viestiä Telegramiin eikä kaatunutta ajoa, yritetään seuraavalla ajolla.
+            print("OddsPapin kiintiö täynnä (429) – ohitetaan hiljaa")
+            return 0
         _status("⚽ <b>Pinnacle-ankkuri ei ole käytössä</b>\n\n"
                 f"OddsPapi vastasi virheellä: {exc}. Tarkista avain ja aja uudelleen. Ei vetoja tänään.")
         return 1
