@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-12T13:46:15Z",
+  "paivitetty": "2026-12-12T14:20:54Z",
   "huomiot": {
     "nhl-malli": [
       "13.12.: päiväbudjetti 24 min – pois jätetty: aikaiset vedot"
@@ -49,9 +49,9 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 5,
+    "cs2-malli": 6,
     "jalkapallo-malli": 45,
-    "nhl-malli": 22
+    "nhl-malli": 20
   },
   "ajot": [
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-11T20:00Z", "klo": "22.00", "syyt": ["aikaiset vedot: DET–NYR (alku 02.00)", "aikaiset vedot: PHI–CGY (alku 02.00)", "aikaiset vedot: CAR–NYI (alku 02.00)"]},
@@ -116,7 +116,7 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T11:48Z", "klo": "13.48", "syyt": ["kokoonpanot ja vedot: Greuther Fürth–VfL Wolfsburg (alku 14.30)", "kokoonpanot ja vedot: VfL Bochum–1. FC Heidenheim (alku 14.30)", "kokoonpanot ja vedot: VfL Osnabrück–FC St. Pauli (alku 14.30)", "kokoonpanot ja vedot: Anderlecht–Sporting de Charleroi (alku 14.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T12:18Z", "klo": "14.18", "syyt": ["kokoonpanot ja vedot: Atlético Madrid–Valencia (alku 15.00)", "kokoonpanot ja vedot: Eibar–Sporting de Gijón (alku 15.00)", "kokoonpanot ja vedot: Göztepe–Konyaspor (alku 15.00)", "kokoonpanot ja vedot: Çaykur Rizespor–İstanbul Başakşehir (alku 15.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T12:48Z", "klo": "14.48", "syyt": ["kokoonpanot ja vedot: Willem II–ADO Den Haag (alku 15.30)", "kokoonpanot ja vedot: FC Groningen–Feyenoord (alku 15.30)"]},
-    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T13:18Z", "klo": "15.18", "syyt": ["kokoonpanot ja vedot: Sunderland–Nottingham Forest (alku 16.00)", "kokoonpanot ja vedot: Arsenal–Bournemouth (alku 16.00)", "kokoonpanot ja vedot: Brighton–Everton (alku 16.00)", "kokoonpanot ja vedot: Lincoln City–Norwich City (alku 16.00)", "kokoonpanot ja vedot: Inter–Torino (alku 16.00)", "kokoonpanot ja vedot: Virtus Entella–Arezzo (alku 16.00)", "kokoonpanot ja vedot: Südtirol–Hellas Verona (alku 16.00)", "kokoonpanot ja vedot: Cremonese–Carrarese (alku 16.00)", "kokoonpanot ja vedot: Lorient–Lille (alku 16.00)"]},
+    {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T13:18Z", "klo": "15.18", "syyt": ["kokoonpanot ja vedot: Sunderland–Nottingham Forest (alku 16.00)", "kokoonpanot ja vedot: Arsenal–Bournemouth (alku 16.00)", "kokoonpanot ja vedot: Brighton–Everton (alku 16.00)", "kokoonpanot ja vedot: Lincoln City–Norwich City (alku 16.00)", "kokoonpanot ja vedot: Inter–Torino (alku 16.00)", "kokoonpanot ja vedot: Cremonese–Carrarese (alku 16.00)", "kokoonpanot ja vedot: Virtus Entella–Arezzo (alku 16.00)", "kokoonpanot ja vedot: Südtirol–Hellas Verona (alku 16.00)", "kokoonpanot ja vedot: Lorient–Lille (alku 16.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T13:41Z", "klo": "15.41", "syyt": ["kokoonpanot ja vedot: Mainz 05–SC Freiburg (alku 16.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T14:18Z", "klo": "16.18", "syyt": ["kokoonpanot ja vedot: Hearts–Motherwell (alku 17.00)", "kokoonpanot ja vedot: Club Brugge–Westerlo (alku 17.00)", "kokoonpanot ja vedot: Atromitos Athens–Olympiakos Piraeus (alku 17.00)", "kokoonpanot ja vedot: Deportivo A Coruña–Athletic Bilbao (alku 17.15)", "kokoonpanot ja vedot: Granada–Girona (alku 17.15)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T14:48Z", "klo": "16.48", "syyt": ["kokoonpanot ja vedot: Moreirense–Famalicão (alku 17.30)", "kokoonpanot ja vedot: Casa Pia–Nacional Madeira (alku 17.30)", "kokoonpanot ja vedot: AZ Alkmaar–NEC Nijmegen (alku 17.45)"]},
@@ -129,7 +129,6 @@
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T18:18Z", "klo": "20.18", "syyt": ["kokoonpanot ja vedot: Crystal Palace–Manchester United (alku 21.00)", "kokoonpanot ja vedot: Ajax–Cambuur Leeuwarden (alku 21.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T19:03Z", "klo": "21.03", "syyt": ["kokoonpanot ja vedot: Napoli–AC Milan (alku 21.45)", "kokoonpanot ja vedot: Lyon–Marseille (alku 21.45)", "kokoonpanot ja vedot: Real Madrid–Osasuna (alku 22.00)", "kokoonpanot ja vedot: Valladolid–CD Tenerife (alku 22.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-13T19:48Z", "klo": "21.48", "syyt": ["kokoonpanot ja vedot: FC Porto–CF Estrela (alku 22.30)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-11T11:51Z", "klo": "13.51", "syyt": ["sulkukertoimet: FURIA Esports–Team Spirit (alku 14.00)", "sulkukertoimet: UNiTY Esports–Phantom (alku 14.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-11T14:15Z", "klo": "16.15", "syyt": ["vedot: Infinite Gaming–Hype Tech (alku 17.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-11T14:51Z", "klo": "16.51", "syyt": ["sulkukertoimet: Infinite Gaming–Hype Tech (alku 17.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-11T17:15Z", "klo": "19.15", "syyt": ["vedot: Metizport–Donstu Esports (alku 20.00)"]},
@@ -142,6 +141,8 @@
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T14:15Z", "klo": "16.15", "syyt": ["vedot: Betclic–ex-RUSTEC (alku 17.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T14:51Z", "klo": "16.51", "syyt": ["sulkukertoimet: Betclic–ex-RUSTEC (alku 17.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T17:15Z", "klo": "19.15", "syyt": ["vedot: Metizport–Infinite Gaming (alku 20.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Metizport–Infinite Gaming (alku 20.00)"]}
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-12T17:51Z", "klo": "19.51", "syyt": ["sulkukertoimet: Metizport–Infinite Gaming (alku 20.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T09:15Z", "klo": "11.15", "syyt": ["vedot: FURIA Esports–Natus Vincere (alku 12.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T09:51Z", "klo": "11.51", "syyt": ["sulkukertoimet: FURIA Esports–Natus Vincere (alku 12.00)"]}
   ]
 }
