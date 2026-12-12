@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-12T07:59:56Z",
+  "paivitetty": "2026-12-12T09:50:05Z",
   "huomiot": {
     "jalkapallo-malli": [
       "12.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet",
@@ -46,7 +46,7 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 6,
+    "cs2-malli": 4,
     "jalkapallo-malli": 43,
     "nhl-malli": 24
   },
