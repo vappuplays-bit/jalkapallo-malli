@@ -1,0 +1,2 @@
+event_id,league,home_name,away_name,start,home_key,away_key,k_h,k_d,k_a,k_o25,k_u25,lam_h,lam_a,strength_src,corners_mu_h,corners_mu_a,sot_mu_h,sot_mu_a,shots_mu_h,shots_mu_a,shots_mu_h_espn,shots_mu_a_espn
+1028072720,E0,Tottenham,Fulham,2026-12-03T20:00:00Z,ENG|Tottenham,ENG|Fulham,1.86,3.75,4.6,1.88,1.87,1.7819380191826464,0.990570645558246,kambi+betfair_ex,6.3603248546695825,4.136426776201361,4.996550065932691,3.195940257066029,14.50243888275999,10.303894859298284,14.504621177377814,10.305445366387186

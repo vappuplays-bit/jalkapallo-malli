@@ -1,0 +1,2 @@
+event_id,league,home_name,away_name,start,home_key,away_key,k_h,k_d,k_a,k_o25,k_u25,lam_h,lam_a,strength_src,corners_mu_h,corners_mu_a,sot_mu_h,sot_mu_a,shots_mu_h,shots_mu_a
+1028144129,E2,Leicester City,Sheffield Wednesday,2026-12-10T20:00:00Z,ENG|Leicester,ENG|Sheffield Weds,1.65,4.2,4.6,1.41,2.65,2.077119319591733,1.2081679900031166,kambi+betfair_ex,6.289681658080581,5.043811472212925,5.555695196632259,3.8229383614079473,16.309218288596007,12.161765322270396
