@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-13T07:42:07Z",
+  "paivitetty": "2026-12-13T09:50:24Z",
   "huomiot": {
     "jalkapallo-malli": [
       "13.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet",
@@ -44,8 +44,8 @@
     }
   ],
   "arvio_min_vrk": {
-    "cs2-malli": 7,
-    "jalkapallo-malli": 43,
+    "cs2-malli": 6,
+    "jalkapallo-malli": 41,
     "nhl-malli": 18
   },
   "ajot": [
@@ -136,8 +136,10 @@
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T09:01Z", "klo": "11.01", "syyt": ["sulkukertoimet: Noir Verse–Fire Flux Esports (alku 11.10)", "vedot: FURIA Esports–Natus Vincere (alku 12.00)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T09:51Z", "klo": "11.51", "syyt": ["sulkukertoimet: FURIA Esports–Natus Vincere (alku 12.00)", "vedot: ex-RUSTEC–Nuclear TigeRES (alku 13.00)", "vedot: Prestige Esport–Natus Vincere Junior (alku 13.30)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T10:51Z", "klo": "12.51", "syyt": ["sulkukertoimet: ex-RUSTEC–Nuclear TigeRES (alku 13.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T11:21Z", "klo": "13.21", "syyt": ["sulkukertoimet: Prestige Esport–Natus Vincere Junior (alku 13.30)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T11:01Z", "klo": "13.01", "syyt": ["sulkukertoimet: ex-RUSTEC–Nuclear TigeRES (alku 13.10)"]},
     {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T13:15Z", "klo": "15.15", "syyt": ["vedot: Team Envy–Infinite Gaming (alku 16.00)"]},
-    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T13:51Z", "klo": "15.51", "syyt": ["sulkukertoimet: Team Envy–Infinite Gaming (alku 16.00)"]}
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-13T13:51Z", "klo": "15.51", "syyt": ["sulkukertoimet: Team Envy–Infinite Gaming (alku 16.00)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-14T10:45Z", "klo": "12.45", "syyt": ["vedot: Prestige Esport–Natus Vincere Junior (alku 13.30)"]},
+    {"repo": "cs2-malli", "workflow": "cycle.yml", "aika": "2026-12-14T11:21Z", "klo": "13.21", "syyt": ["sulkukertoimet: Prestige Esport–Natus Vincere Junior (alku 13.30)"]}
   ]
 }
