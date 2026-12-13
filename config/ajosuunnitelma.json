@@ -1,6 +1,6 @@
 {
   "_ohje": "Ajosuunnittelijan (fbmodel/suunnittelu.py) yksityiskohtainen suunnitelma: jokaisen suunnitellun ajon aika ja syyt sekä edellisen vuorokauden ajot. Malliajastin lukee tiiviin version config/ajastus.json.",
-  "paivitetty": "2026-12-13T11:50:36Z",
+  "paivitetty": "2026-12-13T12:20:50Z",
   "huomiot": {
     "jalkapallo-malli": [
       "13.12.: päiväbudjetti 40 min – pois jätetty: sulkukertoimet",
@@ -45,7 +45,7 @@
   ],
   "arvio_min_vrk": {
     "cs2-malli": 5,
-    "jalkapallo-malli": 37,
+    "jalkapallo-malli": 35,
     "nhl-malli": 18
   },
   "ajot": [
@@ -76,6 +76,9 @@
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-14T15:00Z", "klo": "17.00", "syyt": ["aikaiset vedot: OTT–BUF (alku 21.00)"]},
     {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-14T17:55Z", "klo": "19.55", "syyt": ["maalivahdit ja vedot: OTT–BUF (alku 21.00)"]},
     {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-14T18:51Z", "klo": "20.51", "syyt": ["sulkukertoimet: OTT–BUF (alku 21.00)"]},
+    {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-14T20:00Z", "klo": "22.00", "syyt": ["aikaiset vedot: PHI–FLA (alku 02.00)"]},
+    {"repo": "nhl-malli", "workflow": "pregame.yml", "aika": "2026-12-14T22:55Z", "klo": "00.55", "syyt": ["maalivahdit ja vedot: PHI–FLA (alku 02.00)"]},
+    {"repo": "nhl-malli", "workflow": "closing.yml", "aika": "2026-12-14T23:51Z", "klo": "01.51", "syyt": ["sulkukertoimet: PHI–FLA (alku 02.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-12T11:18Z", "klo": "13.18", "syyt": ["kokoonpanot ja vedot: Hertha BSC–Darmstadt 98 (alku 14.00)", "kokoonpanot ja vedot: Eintracht Braunschweig–Karlsruher SC (alku 14.00)", "kokoonpanot ja vedot: Holstein Kiel–Hannover 96 (alku 14.00)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-12T11:48Z", "klo": "13.48", "syyt": ["kokoonpanot ja vedot: Queens Park Rangers–Watford (alku 14.30)", "kokoonpanot ja vedot: Preston North End–Middlesbrough (alku 14.30)", "kokoonpanot ja vedot: Stoke City–West Bromwich (alku 14.30)", "kokoonpanot ja vedot: Burton Albion–Reading (alku 14.30)", "kokoonpanot ja vedot: Stevenage FC–Stockport County (alku 14.30)", "kokoonpanot ja vedot: Tranmere Rovers–York City (alku 14.30)", "kokoonpanot ja vedot: Chesterfield–Grimsby Town (alku 14.30)"]},
     {"repo": "jalkapallo-malli", "workflow": "pregame.yml", "aika": "2026-12-12T12:18Z", "klo": "14.18", "syyt": ["kokoonpanot ja vedot: Levante–Alaves (alku 15.00)", "kokoonpanot ja vedot: Leganés–AD Ceuta FC (alku 15.00)", "kokoonpanot ja vedot: Pau–Saint-Étienne (alku 15.00)", "kokoonpanot ja vedot: Red Star FC–Grenoble (alku 15.00)", "kokoonpanot ja vedot: Alanyaspor–Samsunspor (alku 15.00)"]},
